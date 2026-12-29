@@ -1,0 +1,315 @@
+\section{Blocks of mass at least two thousand}
+We now prove the nonflat estimate of Section~10 for $d\ge2000$. Let $q$ count odd entries, $K_0=\max |k_i|$, $\ell=R-1$, $s=K_0^2/d$. Use
+\[
+ P=\kappa/\sqrt d,\qquad \E_1 Y=\E[Y\one_{H=0}]/P,\qquad
+ \E_0Y=\E[Y\mid H=0]\quad(p>0).
+\]
+The subscript one denotes a scaled integral, even if there are no ties. For $0<t\le1$ and a safe unit form $U$ of Section~1 put $D=d+t^2$, $x=(k+tu)/\sqrt D$. It suffices to find an applicable row of Lemma~\ref{lem:bend} and a number $J$ such that
+\[
+ M/P+t(C\cdot u/P+\E_1 fU)\ge\sqrt{dD}+J+.0001,\qquad
+ J\ge\gamma D V(x).
+\]
+Indeed divide by $\sqrt{dD}\le D$ to convert the extra terms to normalized correlation. The reserve $.0001/D$ exceeds $10^{-18}/d$.
+
+\step{Uniform control of the cubic}
+For $\widehat R\ge0$ let $dZ\ge\|k^{\circ3}-\widehat R k\|$, where powers are coordinatewise. The bound on the fourth sum and the sufficient charge are
+\[
+\begin{aligned}
+ D^2\sum x_i^4&\le Rd+4tdZ+t^2(6K_0^2+4tK_0+t^2),\\
+ J&=\gamma[(dZ+t(3K_0^2+\widehat R+3tK_0+t^2))/D]^2 .
+\end{aligned}
+\]
+Expand the fourth power using $k\cdot u=0$. For the second formula use $V(x)\le\|x^{\circ3}-\widehat R x/D\|^2$ and expand the cube, using $\|u^{\circ j}\|\le1$ for $j\ge1$.
+
+For $d\ge2000$ use $s\le S\le.061$, $Z\le1$, $\widehat R\le4$, $t\le.85$. Indeed $ds^2-s\le\ell\le7$ gives the size bound. Then $K_0/d\le.006$, $(K_0+t)^2/D\le.28^2$ and the fourth sum is at most $.08^2$ by substitution. We can use $\gamma=.073$ and the larger charge
+\[
+ J_*(S,Z,t)=.073[Z+t(3S+.002+3t\cdot.006+t^2/2000)]^2 .
+\]
+
+\step{Shift estimates}
+The normalized shifted integral in what follows
+is
+\[
+ J_z=\frac1{\pi P}\int_{-\pi/2}^{\pi/2}
+          \prod_i\cos(k_i y+z v_i)\,dy
+     =\E_1\cos(zV).
+\]
+Every value of $H$ is even, so the equality follows by integrating
+$\cos(yH+zV)$. In the variable $x=\sqrt d\,|y|$, use $\kappa$
+times the one-sided integral of the average of the two products.
+The inequality $1-\cos u\le.725|u|$ gives
+$\E_1|V|\ge(p/P-J_z)/(.725z)$ for $z>0$. We also use both
+two-frequency inequalities in the intermediate and small ratio
+arguments of \cite[Section~5]{P4}. A negative product can always be discarded
+in an upper bound.
+
+For clarity, here is the shift lemma used for these bounds. Let
+$b=k/\sqrt d$. For positive product take the nearest integer
+vector $l$ to $(xb+zv)/\pi$ (negate $v$ as needed on the other
+side). Its squared norm $j$ is even by the product sign. For
+$j>0$ let $h_j$ bound $2|b\cdot l|/j$ and set
+\[
+ \theta_j=\max_{\alpha^2+\beta^2\le j,\ \alpha\le jh_j/2}
+            (x\alpha+z\beta).
+\]
+With $\eta=xb+zv-\pi l$, minus twice the log of the product is at
+least $\|\eta\|^2+\sum\eta_i^4/6$ by the power series of log cosine.
+Since $\sum|l_i|^{4/3}\le\sum l_i^2=j$, Hölder's inequality gives
+$|\eta\cdot l|^4\le j^3\sum\eta_i^4$. Thus the lower bound is
+$x^2+z^2$ when $j=0$, and otherwise at least
+\[
+ x^2+z^2+p_-^2j-2p_+\theta_j+(p_- j-\theta_j)_+^4/(6j^3).
+\]
+Take $0<p_-\le\pi\le p_+$. This rounding is valid since $\theta_j\ge0$. The individual profile checks in Lean use $3.141592$ and $3.141593$. The uniform tables also admit the coarser lower bound $3.14159$ of~\cite[Lemma~5.2]{P4} with the projection comparison given there. The last two terms together decrease with $\theta_j$. To bound
+the product in an interval use the left endpoint of $x$ in the
+first square, the right in $\theta_j$. Terms with
+$\pi\sqrt j>2\sqrt{x^2+z^2}$ cannot lower the zero-vector bound.
+Also the triangle inequality gives the lower bound
+$(\sqrt{\sum_i\operatorname{dist}(k_i y,\pi\mathbb Z)^2}-z)_+^2$.
+These facts apply to the merged profiles as well.
+
+\step{Two odd entries}
+If the only odd entries are $i,j$ (denoting their
+weights), the two signs on ties obey $X_j=\sigma X_i$ with
+$\sigma=(-1)^{\sum k_i/2}$, by reduction modulo four. Use the
+null vector proportional to the projection of $(1,-\sigma)$
+off $k$. For $a=|i-\sigma j|$ the bound in the null test of Section~1 is
+$\epsilon=(1+a/d)/\sqrt{2-a^2/d}$ because $|H|\ge2$ off ties.
+Use this only when the projected length and merged mass are positive. On the event imposing this relation, of probability $1/2$, merge
+the two bits and divide the new block by two. This gives mass
+$d'=(d+2\sigma ij)/4$. Reflect the merged bit if necessary. For
+a transverse witness the two coefficients before merging are
+$\nu,\sigma\nu$. The squared norm increases by $2\nu^2$.
+The squared loss on projecting off the new block is
+$\nu^2(i+\sigma j)^2/(4d')\le\nu^2$. Indeed the old dot product
+was zero and the new one is $\nu(i+\sigma j)/2$.
+Thus for an absolute moment use the bound for a unit vector in
+the merged perpendicular space. The change in normalization for the
+cosine integral is $\sqrt{d/(4d')}$. If we omit the division by two, the mass is $d''=4d'$, the normalized integral doubles and the factor becomes $\tfrac12\sqrt{d/d''}$. This also proves
+the assertion about merging in Section~15.
+
+\step{Many odd entries at low and intermediate ratios}
+Suppose $q\ge24$ and $R\le4.2$. Use the central estimates of~\cite[Section~5, intermediate ratios]{P4}. There $k_{\max}\ge3$, $R\ge2.1$ and $16k_{\max}^2\le d$. The proof uses only $R\le4.2$, $d\ge162$ and a bound $m_*\ge3$ for the entries with $16m_*^2\le d$ and $m_*^2\le1.84\sqrt d$. In particular it covers $1\le R<2.1$ and blocks whose largest entry is two. We take $m_*^2=1.84\sqrt d$, also when the largest entry is two. This is allowed since $K_0^4-K_0^2\le3.2d$ and $16\cdot1.84\sqrt d\le d$. With $Z_1=\|k^{\circ3}-k\|/d$ they give, for every perpendicular unit $u$,
+\[
+ M/P\ge d-.2512+.0814\ell,\quad p/P\ge1-R/(2d)-.00002,\quad
+ |C\cdot u|/P\le.365 Z_1+.0006 .
+\]
+Take $t=.70$ and $\widehat R=1$. Since $Z_1^2\le s\ell$, the following table bounds the required $\E_1 fU$ by $y$. Intervals include both ends.
+\begin{center}\small
+\begin{tabular}{@{}ccccccc@{}}
+\toprule
+$l$&$r$&$S$&$Z$&$a$&$c$&$y$\\\midrule
+0&.25&.01144&.05348&.00318&.4325&.7115\\
+.25&.55&.01684&.09624&.01143&.2138&.703\\
+.55&1.1&.02371&.1615&.01684&.175&.687\\
+1.1&1.2&.02475&.17234&.0237&.1468&.6465\\
+1.2&1.4&.02671&.19338&.02475&.1436&.6465\\
+1.4&2&.03188&.25251&.02671&.1381&.637\\
+2&3.2&.04026&.35894&.03187&.1262&.637\\\bottomrule
+\end{tabular}
+\end{center}
+For $l\le\ell\le r$ check $2000S\ge1$, $2000S^2-S\ge r$, $Z^2\ge Sr$. A tighter bound for drift follows by $2000s^2\le\ell+s$, $(s-a)^2\ge0$ and arithmetic-geometric means,
+\[
+ Z_1\le T(\ell)=\tfrac12\left(c\ell+\frac{\ell+2000a^2}{(4000a-1)c}\right).
+\]
+Check at both endpoints that
+\[
+ .4963-.0814\ell+J_*(S,Z,.70)+.70(.365T(\ell)+.0006)\le.70 y .
+\]
+This suffices by $\sqrt{dD}\le d+t^2/2$.
+
+For $\ell\ge1.1$ use the radial test and the two frequencies $.6,2.05$ in~\cite[Section~5]{P4}. Up to $1.4$ the two largest entries sum to at most $.28\sqrt d$, and above it to at most $.35\sqrt d$. Indeed for the proposed cap $H$ check $\ell\le2(2000(H/2)^4-(H/2)^2)$ at the upper endpoint and use the fourth-moment budget on the two coordinates. The resulting bounds $\E_1|V|\ge\xi-1.16R/2000-.00005$ with $\xi=.648,.642$ respectively exceed $y$.
+
+For the first three rows, suppose no signed pair has scalar product above $1.115$ with $v$. A signed pair is a vector with two entries $\pm1$ and zeros elsewhere. Apply
+\[
+ 1-\cos(1.25u)+.135(1-\cos(3.6u))\le.9412|u|
+\]
+from~\cite[Section~5]{P4}. Here $p/P\ge.999455$ and $J_{1.25}\le.4584$. For $J_{3.6}$ the respective inputs and upper bounds are
+\[
+\begin{array}{c|ccc}
+ h_2&.181&.220&.260\\
+ h_{j\ge4}&.154&.190&.220\\[3pt]
+ \sqrt{\#\{i:k_i=1\}/d}\text{ lower bound}&.957&.900&.7958\\
+ J_{3.6}&.042&.058&.134
+\end{array}
+\]
+The first two bounds use the same fourth-moment budget with two and four entries respectively, as in~\cite[Section~5]{P4}. The third uses $1-\ell/3$ as a lower bound on the fraction of energy in ones. Apply the shift estimate with the extra constraint $\beta\le1.115$ for $j=2$. The three tables use 56 intervals through $x=7$, followed by the Gaussian bound from the ones. Now ${(1.135\cdot.999455-.4584-.135J_{3.6})}/.9412\ge y$.
+
+Otherwise project a signed pair off $k$. Its length is at least $1.39$ by $1.39^2+.26^2\le2$. Tilt toward its normalized direction with cosine $w=\min(\alpha,.9)$ as in Section~1. The cancellation and merged-slice estimates in~\cite[Section~5, small ratios]{P4} apply with covariance errors $.0068,.034$ and transverse contribution $.279$. In particular the mass after merging, without division by two, lies in $[.923d,1.077d]$, the bounds on $h_j$ and the square root of the ones fraction there are $.62$ above and $.76$ below, and the normalized tie probability is at least $.977$. The resulting lower bound
+\[
+ \tfrac{1.39}2\,[w-(1+w).0068/2-(1-w).034/2]+.279\sqrt{1-w^2}
+\]
+is concave. Check the required $y$ at $1.115/\sqrt2$ and $.9$.
+
+The small ratio arguments in~\cite{P4} are stated for $k_{\max}\ge3$ and $d\ge400$. They also hold when the largest entry is two. The bounds on $J_z$ and the two inequalities for cosines need no lower bound on $k_{\max}$. The covariance estimates use $k_{\max}$ only through the cut $|y|\le1.1/k_{\max}$ and $s=k_{\max}^2/d$. Here we can replace $k_{\max}$ by any larger number $m_*$ if the cut remains beyond $x=4.7$. By $K_0^4-K_0^2\le1.1d$ we can take $m_*^2=.024d$ for $d\ge2000$, which gives the errors above, and $m_*^2=.054d$ for $d\ge400$, which gives those of Section~12. The bound on the drift there does use $k_{\max}\ge3$, but we have replaced it, by $T(\ell)$ here and by the drift term of $Y$ in Section~12. Finally, if the largest entry is two, the merged block has entries at most four and at least $(1-\ell/3)d-2$ ones. This gives the bounds $.62$ and $.76$ for $d\ge400$.
+
+\step{Paying for the cubic in the other ranges}
+The remaining comparisons use the center drift allowance denoted by $B$ in~\cite[Section~5]{P4}. We write $B_0$ for it here and give its values in the last column of \code{drift.csv}. For $R\le r$ choose $c>0$, $e\ge0$ with $c^2+S\le1$ and $.16 S^3 r\le(e c^5)^2$. The center contribution on $0\le y\le.4$ to the normalized absolute drift is at most $Z/3+e+.0045$. This is the center lemma there, using $\sum k_i^{10}\le S^3 r d^4$. The comparison to check in each row is
+\[
+ J_*(S,Z,t)+.0001+t(Z/3+e+.0045)\le t B_0 .
+\]
+This pays for the new terms before using the unchanged exterior integrals. The table \code{drift.csv} gives the rational endpoints and witnesses for this inequality.
+
+For $q\ge24$ and $4.2\le R\le8$ use the nine high-ratio rows with $\widehat R=1$, $t=.70$, and the bounds $2000S^2-S\ge r-1$, $2000S\ge1$, $Z^2\ge S(r-1)$. For $q=2,4,6$ or $8\le q\le22$ take $Q=2,4,6,22$ respectively and the sparse comparisons starting at masses $800,600,350,308$. Use $\widehat R=4$, $W=r-4+3Q/2000$ and
+\[
+ 2000S\ge4,\qquad 2000S^2-4S\ge W,\qquad Z^2\ge SW+9Q/2000^2 .
+\]
+Indeed only ones give negative terms in $\sum k_i^2(k_i^2-4)$, contributing at worst $-3Q$. In the squared residual they contribute at most $9Q$. Use the null test at $t=.85$ for two odd entries with a tie, and the radial test at $.70$ otherwise. The sparse rows use the endpoint sine products of~\cite{P4}, at frequencies $1.3$ after merging, $1$ for four odd entries and $1.1$ for the other two ranges.
+
+The sparse comparisons and the no-tie comparison below are stated in~\cite[Proposition~5.3]{P4} for $k_{\max}\ge3$. Their proof does not use this condition. The entries enter it through upper bounds on $k_{\max}$, through $\Delta_i=k_i^4-4k_i^2+3\cdot\one_{k_i\,\mathrm{odd}}\ge0$ with $\sum\Delta_i=(R-4)d+3q$, and through inequalities for single integers and for their distance to $\pi\Z$ that hold for all integers. If the largest entry is two, then $\Delta_i=0$ for all $i$ and $R=4-3q/d$. At the starting masses and above, this ratio lies in the first interval of $R$ used there for each $q$. The bound $k_{\max}^2\le sd$ there has $s\ge4/d$ and remains true. In the Lean proof of~\cite{P4} the theorems for these rows have no condition on $k_{\max}$.
+
+When $q\le2$ and there is no tie, $S=.046$, $Z=.44$ suffice with $Q=2$, $r=8$. Use $.03$ for the cubic charge at $.70$. The no-tie comparison of~\cite[Section~5]{P4} gives $M/P\ge\sqrt{d(d+.49)}+.03+.0001+.70\cdot.85$ and absolute normalized drift at most $.85$. This includes $q=0$ after halving, since the sum of the halved entries is then odd.
+
+\section{Reducing the finite list}
+There are $11\,101\,619\,940$ nonempty multisets of positive integers of even mass below 2000 with $R\le8$, before any reductions. To count them multiply the ten geometric series for the steps $(i^2,(i^4-i^2)/12)$, $1\le i\le10$. Sum the coefficients at $(d,j)$ with $0<d<2000$ even and $12j\le7d$. This large count hides a much smaller number of distinct tests.
+
+For each mass $162\le d<2000$, largest entry $K_0$, odd count capped
+at 24 and $E=d(R-1)$, use $s=K_0^2/d$,
+$Z=\sqrt{(R-1)(K_0^2-R)/d}$. This last bound is the variance
+inequality of \cite[Section~5]{P4}, now with $\widehat R=R$, i.e.
+$\|k^{\circ3}-Rk\|\le d Z$. Set $t=.85$ at two odd entries,
+$.70$ otherwise. Use the following bounds for the normal of the test.
+\[
+ h_x\le(K_0+t)/\sqrt d,\qquad
+ b_x\le\sqrt{Rd+4tdZ+t^2(6K_0^2+4tK_0+t^2)}/d.
+\]
+
+Use an applicable rectangle of Lemma~\ref{lem:bend}, with rate $\gamma$. From here through Section~15 include the reserve in the charge,
+\[
+ J=.0001+\gamma[Z+t(3s+R/d+3tK_0/d+t^2/d)]^2 .
+\]
+This is sufficient by Section~11. A failed window or comparison passes the profile to the next test. We spell out the grouping used in the paper calculation. An interval check in the formal proof can handle several adjacent values of the excess $E$ at once.
+\begin{itemize}
+
+\item For $q\ge24$, $R\le4.2$, $16K_0^2\le d$, use the three central estimates of Section~11 with $m_*=\max(3,K_0)$, $l=R-1$ and
+  $Y=(.4962-.0814l+J)/.7+.365\sqrt{l(K_0^2-1)/d}+.0006$.
+  At $R>2.1$ use the two frequencies $.6,2.05$, with upper bound
+  $(K_0+K_2)/\sqrt d$ on the two largest sum, where $K_2\le K_0$
+  is the largest integer with $K_2^4-K_2^2\le E-(K_0^4-K_0^2)$.
+\item For $q\ge24$, $16K_0^2\le d$ and $R\le2.1$ use the pair argument only for $d\ge400$. Use a row
+  of the following table if both $h_2$ and the bound for $j\ge4$
+  are valid either trivially by $2K_0/\sqrt d$ or by the fourth-moment budget of~\cite{P4}.
+
+\begin{center}\small
+\begin{tabular}{cccc}\toprule
+$h_2$&$h_{j\ge4}$&$J_{3.6}$&Sufficient tie mean\\\midrule
+.200&.170&.045&.709\\
+.260&.220&.072&.705\\
+.310&.265&.113&.699\\
+.392&.332&.244&.680\\\bottomrule
+\end{tabular}
+\end{center}
+
+Here ``sufficient tie mean'' is the lower bound obtained for $\E_1 fU$
+with a safe witness, to be compared directly with $Y$. The paper calculation uses $\varpi=.795$ and covariance errors $\delta\le.011$,
+$\delta'\le.077$. Here $\varpi$ bounds the square root of the fraction of energy in ones from below. The formal tables take the ones and twos together, with $\varpi=.928$ on $|y|\le\pi/4$, and allow $.0001$ for the rest. Their sums are the values $J_{3.6}$ in the table.
+As in Section~11 the estimates also hold when the largest entry is two, here at $d\ge400$.
+The merged maximum is at most four and it retains at least
+$(1-1.1/3)d-2$ ones. In particular $s'\le16/392$,
+$R'\le4+192/392$ (only the merged entry can exceed two).
+The center lemma up to $\pi/(2k_{\max}')$ and the Gaussian tail
+bound from the ones alone give $p'/P'>.977$.
+
+\item For $q\ge24$, $R>4.2$, $d\ge308$, replace the drift column of
+  the high-ratio table by $Z/3+.4\sqrt{R s^3/(1-s)^5}+.0045+J/t$
+  only when this is strictly smaller. The column being compared
+  with is the upper bound of the linear paper's row containing $R$.
+\item At $q\le22$ let $d_0=800,600,350,308$ be the starting mass of Section~11 for $q=2$, $q=4$, $q=6$ and $8\le q\le22$. Use the comparison there only for $d\ge d_0$. Put $W_0=R-4+3Q/d_0$, $S_0=(2+\sqrt{4+d_0W_0})/d_0$, $Z_0=\sqrt{S_0 W_0+9Q/d_0^2}$. In the center drift the sum of its two terms
+  can be replaced by $Z/3+.4\sqrt{R s^3/(1-s)^5}+J/t$ whenever
+  this is strictly smaller than $Z_0/3+.4\sqrt{R S_0^3/(1-S_0)^5}$
+  from the same center lemma at $\widehat R=4$. This uses the second
+  term saved as well as the first. The formal test compares with the last column of \code{drift.csv} in the row containing $R$. That number is this expression at the upper end of the row, plus $.0045$. At $q=2$ require also $J<.15$
+  in case there is no tie. At $q=0$ after halving, use the no-tie
+  comparison when $d\ge400$ and $J<.15$. This larger charge fits into the no-tie comparison of Section~11 after a division at $R=5.5$. Below it the center drift is at most $.107+.021+.0045$. Above it this drift is at most $.218+.052+.0045$, and the first term of the gain in $M/P$ exceeds its value at $R=4$ by at least $1.5$ times its slope in $R$. This leaves more than $.16$ for $J$ in the first case and more than $.19$ in the second. Use the larger
+  $t$ in the charge at two odd entries even for this alternative.
+
+\end{itemize}
+
+The enumeration stores counts indexed by $d,E/12,\min(12,\lfloor
+q/2\rfloor)$. The parity of $q$ is determined by $d$, so appending
+an odd entry increments the last index exactly when the new mass is
+even, up to saturation. Run through maxima 1 to 10 adding copies in
+increasing order of mass. Test the new profiles before adding their
+counts into the next iteration. All scalar calculations use enclosing
+integer intervals in units of $10^{-10}$, with integer-checked square
+roots.
+
+Reconstruct the profiles in a remaining cell by removing the highest entries in descending order. Keep both possibilities for an odd count at saturation. A zero odd count and mass divisible by eight give a block that can be halved. Thus only even counts $0,2,\ldots,24$ need tests, omitting zero in that case. Beneath mass 162 test each nonflat block with $R\le8$ at its own radius. There are $23\,890$ with largest entry at least three, listed in~\cite[Section~5]{P4}, and $1600$ with largest entry two. The two extra profiles above ratio eight were handled in Section~10.
+
+\section{A shifted cosine test on individual profiles}
+Use the same charge as in Section~12, now with $Z^2=(\sum k_i^6-dR^2)/d^2$ and the actual denominator $d+t^2$ in the bounds on $h_x,b_x$. Write $C_\perp$ for the projection off $k$.
+Compute $M,p,\|C_\perp\|$ by convolution. The radial test succeeds if
+\[
+ M/P+t \E_1|V|>\sqrt{d(d+t^2)}+J+t\|C_\perp\|/P .
+\]
+We take $t=.85$ at two odd entries and $t=.70$ otherwise, also on the seven profiles of smaller radius. At two odd entries require the safety
+inequality of the null test of Section~1 with the projected-pair bound in \cite[Section~5]{P4}.
+In this case replace $V$ in the comparison by the null-direction witness of Section~11. Compute
+the lower estimate on its normalized tie mean using the merged block
+$k'$ from that proof, of mass $d'$. After projection off $k'$ its norm
+is at least one. Zero merged mass or failure of safety is left open.
+These inequalities suffice also at zero tie probability by omitting
+the tie term when the strict rows alone pass.
+
+\step{Computing the moments}
+For $n$ positive entries let $w$ be their sum. In $\prod_i(1+z^{k_i})$ the coefficient at $j$ counts configurations with $H=w-2j$. This gives $p$ and $M$. Delete one factor and take the difference of the two signed rows for $C_i$. Two deletions give a tie covariance. All coefficients can be obtained as digits by evaluating at $2^{n+1}$, since no coefficient exceeds $2^n$. This also works for the higher moments below. One can also use intervals for the probabilities, as the paper calculation does. For this average shifted probability arrays one sign at a time and truncate down to multiples of $2^{-60}$. Each entry loses at most $n2^{-60}$ by induction. Thus the error on $M$ is at most $(w+1)nw2^{-60}$. After deleting one factor by alternating subtraction, each error increases by a factor of at most $w+1$. The coordinate correlation uses the full central probability plus twice the preceding $i-1$ deleted coefficients at weight $i$. Thus $2\cdot10^{-8}$ covers the projected coordinate error for $n,w\le1998$ and $i\le10$. After two deletions use $(w+1)^2n2^{-60}$ per coefficient, so $3\cdot10^{-8}$ covers the tie covariance error in Section~15.
+
+\step{Shift calculation}
+For each $z=1,1.1,1.3,1.5,.6,2.05$ upper
+bound the normalized integral $J_z$ as in Section~11. At two odd entries use the merged block instead and multiply the integral
+by $\sqrt{d/(4d')}$. Use $(p/P-J_z)_+$ as a lower bound on the
+normalized mean of $1-\cos(zV)$ for the unit form in question, with
+the corresponding change of measure under merging. Divide by $.725z$
+for the first four and use the two-frequency minorant of \cite[Section~5]{P4}
+for the last two. All the minorants apply to a unit form, and
+homogeneity of the absolute moment pays for projecting and normalizing
+in the merged case.
+
+For $0\le x=\sqrt d\,|y|\le4$ precompute the shift lemma on intervals
+of length $.005$ with $h_j$ the top two sum divided by $\sqrt d$,
+rounded up to a thousandth. This works for all even $j$: an entry
+of $l$ with $|l|^2=j$ has magnitude at most $j/2$, and the sum of
+magnitudes is at most $j$. Use the exact formula for
+$\theta_j$ (unconstrained disk maximum or maximum on the vertical
+cut), upper endpoints there and lower endpoints in $x^2$. Even
+$j\le10$ suffice by $\pi\sqrt{12}>2\sqrt{4^2+2.05^2}$.
+
+For the remainder divide $[0,\pi/2]$ into 512 bins starting with
+the bin containing $x=4$, rounding the start down. Use the upper
+bound $\exp(-((\sqrt{G(y)}-z)_+)^2/2)$, with $G(y)$ the sum of
+squared distances of $k_i y$ to $\pi\mathbb Z$. Lower bound each
+distance on the whole bin, and round their sum of squares down to
+hundredths, capping it at 100. At four odd entries and $y\ge\pi/4$
+also use the ``end'' bound from \cite[Section~5]{P4}, separately on each bin.
+Set $a=(\pi/2-y)\sqrt{\sum_{\rm odd} k_i^2}$, $b=\sqrt{G_{\rm even}(y)}$,
+$F(s)=\min(1,(3s/(12+s))^2)$. If the shift restricted to odd entries
+has norm $\omega$, the mean of the two products at $\pm y$ is at most
+\[
+ \tfrac12[F((a+\omega)^2)+F(a^2+\omega^2)]
+ \exp(-((b-\sqrt{z^2-\omega^2})_+)^2/2).
+\]
+This follows by averaging the sums of squares in the odd sine
+arguments and using the triangle inequality. Use 16 equal bins for
+$\omega\in[0,z]$, upper endpoints in $F$, lower in the exponential,
+and take the smaller of this bound and the previous one. The extra
+calculation may be skipped at large distance. Use
+$\kappa\in[.7978845608,.7978845609]$, $\pi\in[3.1415926535,3.1415926536]$
+and outward rounding. For example $(1+a/2^{16})^{-2^{16}}\ge e^{-a}$ for $a\ge0$ gives an upper bound using rational operations.
+
+\section{The paper calculation}
+We call the calculation by the programs in the folder \code{search} the paper calculation. The table records it. The Lean proof is described in Section~25. The two grids had $566\,971\,495$ and $447\,513\,717$ transitions. The four trees had respectively $505\,763$, $1\,589\,711$, $669\,271$ and $164\,459$ nodes with maximum depths $63,106,69,45$ and at most $19,40,25,13$ exposed coordinates. Each had zero open leaves. After the trees and grids, the count in each row below is the number of whole profiles passed on to the next test. 
+\begin{center}\small
+\begin{tabular}{@{}clr@{\qquad}clr@{}}
+\toprule
+Section&Test&Left&Section&Test&Left\\\midrule
+12&Grouped estimates&1\,019\,061&19&Two twos&154\\
+13&Cosine integrals&54\,451&20&One two&97\\
+15&Pair directions&16\,208&21&Event polynomials&26\\
+16&First switch&1\,634&22&Orientations&19\\
+17&Partial matchings&743&23&Quadratic correction&5\\
+18&Head matchings&209&24&Final check&0\\\bottomrule
+\end{tabular}
+\end{center}
+The last step also discharges the three-bit case discussed in Section~23. The counts are diagnostic. Coverage requires the full enumeration followed by each test on the complete output of the previous one. A pass removes a profile only when the inequality holds for every permitted perturbation. Every failure to certify a bound keeps the whole profile. No sampling is used.
+
+The file \code{search/README.md} gives the order of the programs and the rational data for the proposed polynomials. The scalar comparisons use integers with directed rounding or rational arithmetic. For the cosine rows one may use range reduction to $[0,\pi/2]$ and alternating Taylor enclosures. For $\pi$ one may use $\pi=16\arctan(1/5)-4\arctan(1/239)$ with the alternating remainder. Only the verification inequalities matter, so choices made by floating point searches need no accuracy hypothesis. Section~25 describes the separate Lean checks. Their division into cases may differ from the one used to obtain the counts here.

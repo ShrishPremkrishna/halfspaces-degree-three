@@ -1,0 +1,24 @@
+\section{Conclusion and status of verification}
+Sections~2--10 give (8) except at nonflat contacts. Halving reduces their mass whenever possible. At mass at least 2000 apply Section~11. Below 2000 either one of the exceptional comparisons in Section~10 applies or the multiset occurs in the enumeration of Section~12. All tests retain the gain of Section~10, and the calculation in Section~14 ends with an empty list. This proves Theorem~\ref{thm:unit}, and the odd lift gives Theorem~\ref{thm:main}.
+
+\step{What Lean has checked}
+Both theorems are proved in Lean~4~\cite{Lean} with Mathlib~\cite{mathlib}, including all finite calculations. The file \code{Three/Challenge.lean} states them with Mathlib alone and independently of the proof. The bits are Booleans decoded as signs. The norm in the gain is the maximum norm on a finite product of real lines. In \code{ListConclusion.lean} the theorems \code{homogeneous} and \code{affine} of the namespace \code{Halfspace.ThreeLists} prove Theorem~\ref{thm:unit} and Theorem~\ref{thm:main}. They depend only on propositional extensionality, classical choice and the soundness of quotients, the three standard axioms.
+
+The general part is the theorem \code{Halfspace.Three.Final.close}. It derives both statements from eight finite inputs, which the generated files supply.
+\begin{enumerate}
+\item Four trees, one for each interval of Section~9. Only the first uses the condition $b\le.28$ of Section~6.
+\item Two lists of valid certificates for all 86 and 70 boxes in Section~6, at the respective rates $.120,.130$.
+\item A proof for each nonflat row of the short list, at its listed radius.
+\item For each maximum from 2 through 10, a proof for all even masses from 162 through 1998. Consider the triples of mass, excess and odd count (capped at 24) that can occur, except odd count zero with mass divisible by eight, where the block is halved. Each such triple passes a test of Section~12, or every profile with these values has its own proof.
+\end{enumerate}
+The upper endpoint 2000 is excluded in the last input. These are eight inputs, counting the trees and grids separately. A tree, a certificate or a list found by a search program is data. Lean's kernel evaluates the check and the general theorems give its meaning. The profile checks use exact tie probabilities and moments, from the counting polynomial of Section~13 or from binomial coefficients, and each profile theorem holds for every number of free coordinates.
+
+The proof imports the Lean proof of~\cite{P4} with its finite calculations. The 11\,264 files of this paper were compiled in one clean build. For the 2\,916 files from~\cite{P4} we used the compiled files of its recorded clean build, after comparing the hash of every source and every compiled file. The compiler times of both sum to about 160.0 core-hours, and the largest single compilation used 9.4~GB of memory.
+
+\step{Text and formal proof}
+The division into cases in Lean differs in places from the calculation of Section~14. Lean's trees have other shapes, some grouped tests admit a wider range, and some comparisons go through another sufficient condition. The accompanying index \code{claims.md} compares the statements of this paper with their declarations one by one and marks these places. The counts in Section~14 and the numbers of witnesses, leaves and boxes used by the paper calculation are measurements and are not formal. The sharpness of the constant is a cited result.
+
+The check rests on Lean's own kernel. Independent checkers have given no verdict on the full proof so far. The file \code{lean/REPLAY.md} says how to run them.
+
+\section*{Note on AI assistance}
+AI systems (Anthropic Claude and OpenAI Codex) found the argument, wrote the programs and the Lean proof, consulted the literature and wrote the paper. No person has checked the arguments.

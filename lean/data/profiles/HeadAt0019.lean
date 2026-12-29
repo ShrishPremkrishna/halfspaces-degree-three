@@ -1,0 +1,116 @@
+import HeadWords
+import Three.HeadFilter
+
+namespace Halfspace.ThreeLists.HeadAt0019
+open Three.Blocks HeadWords
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+set_option Elab.async false
+def data : Head.Mix (Head.Plan 2 40) := [
+  (1473424500600,plan 0x80 0x1595149413931292119110900f8f0e8e0d8d0c8c0b8b0a8a09890888078706860585048403830282),
+  (5323942728000,plan 0x8180 0x1292119110900f8f0e8e0d8d0c8c0b8b0a8a09890888078706860585048403830282010101000000)]
+def keys : Fin 2 → ℕ := ![3,3]
+def cert : Head.Model.Certificate := ⟨1/3,
+  [[2838508639,-999124647],[-999124647,2838508639]],
+  [[3489233072,-1048075055],[-1048075055,3489233072]],
+  [[1565349959,-443913117,249088678],[-443913117,249088675,-443913117],[249088678,-443913117,1565349959]]⟩
+theorem checked : ProfileWins [(3,2),(1,40)] 0.70 :=
+  Head.check.sound (a := ⟨70,159347208303,326936251,113156491994,632216921⟩) (k := keys) (m := 40) (s := data)
+    (lam := 287496568103040821120417994203713/2136572862175982966190000000000000) (t := 61/58) (c := cert) (by decide +kernel)
+#print axioms checked
+end Halfspace.ThreeLists.HeadAt0019
+
+namespace Halfspace.ThreeLists.HeadAt0020
+open Three.Blocks HeadWords
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+set_option Elab.async false
+def data : Head.Mix (Head.Plan 2 41) := [
+  (2010488898600,plan 0x80 0x1595149413931292119110900f8f0e8e0d8d0c8c0b8b0a8a0989088807870686058504840383028280),
+  (12126758436000,plan 0x8180 0x13931292119110900f8f0e8e0d8d0c8c0b8b0a8a098908880787068605850484038302820101010000)]
+def keys : Fin 2 → ℕ := ![2,3]
+def cert : Head.Model.Certificate := ⟨1/10,
+  [[1385978555,-313844877],[-313844877,914663079]],
+  [[1861383818,-386871662],[-386871662,1648650286]],
+  [[978159092,-188129957,-218842756],[-188129957,195170506,-158489979],[-218842756,-158489979,700002566]]⟩
+theorem checked : ProfileWins [(3,1),(2,1),(1,41)] 0.70 :=
+  Head.check.sound (a := ⟨70,164183598450,355719315,116747498725,703748473⟩) (k := keys) (m := 41) (s := data)
+    (lam := 4195538440497022331604730951752493/36677517003804958853000000000000000) (t := 19/18) (c := cert) (by decide +kernel)
+#print axioms checked
+end Halfspace.ThreeLists.HeadAt0020
+
+namespace Halfspace.ThreeLists.HeadAt0021
+open Three.Blocks HeadWords
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+set_option Elab.async false
+def data : Head.Mix (Head.Plan 2 42) := [
+  (5536822601700,plan 0x80 0x16961595149413931292119110900f8f0e8e0d8d0c8c0b8b0a8a09890888078706860585048403830282),
+  (21221827263000,plan 0x8180 0x13931292119110900f8f0e8e0d8d0c8c0b8b0a8a09890888078706860585048403830282010101000000)]
+def keys : Fin 2 → ℕ := ![3,3]
+def cert : Head.Model.Certificate := ⟨1/3,
+  [[2754906014,-946260931],[-946260931,2754906014]],
+  [[3385723489,-990907507],[-990907507,3385723489]],
+  [[1526581416,-422655016,240601110],[-422655016,240601107,-422655016],[240601110,-422655016,1526581416]]⟩
+theorem checked : ProfileWins [(3,2),(1,42)] 0.70 :=
+  Head.check.sound (a := ⟨70,156513904144,309181910,111097507473,600870980⟩) (k := keys) (m := 42) (s := data)
+    (lam := 26922430562257450215061990668501/203897071557674807195000000000000) (t := 21/20) (c := cert) (by decide +kernel)
+#print axioms checked
+end Halfspace.ThreeLists.HeadAt0021
+
+namespace Halfspace.ThreeLists.HeadAt0022
+open Three.Blocks HeadWords
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+set_option Elab.async false
+def data : Head.Mix (Head.Plan 2 43) := [
+  (7547311500300,plan 0x80 0x16961595149413931292119110900f8f0e8e0d8d0c8c0b8b0a8a0989088807870686058504840383028280),
+  (48028345911000,plan 0x8180 0x149413931292119110900f8f0e8e0d8d0c8c0b8b0a8a098908880787068605850484038302820101010000)]
+def keys : Fin 2 → ℕ := ![2,3]
+def cert : Head.Model.Certificate := ⟨1/10,
+  [[1353392583,-298725430],[-298725430,895659801]],
+  [[1810732590,-365530290],[-365530290,1602201197]],
+  [[952884121,-178246077,-212400220],[-178246077,190844672,-150931914],[-212400220,-150931914,684071767]]⟩
+theorem checked : ProfileWins [(3,1),(2,1),(1,43)] 0.70 :=
+  Head.check.sound (a := ⟨70,161123481663,335616429,114512256395,666386308⟩) (k := keys) (m := 43) (s := data)
+    (lam := 507831182913114194176698179503691/4562074502368077111300000000000000) (t := 59/56) (c := cert) (by decide +kernel)
+#print axioms checked
+end Halfspace.ThreeLists.HeadAt0022
+
+namespace Halfspace.ThreeLists.HeadAt0023
+open Three.Blocks HeadWords
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+set_option Elab.async false
+def data : Head.Mix (Head.Plan 2 44) := [
+  (20858024509920,plan 0x80 0x179716961595149413931292119110900f8f0e8e0d8d0c8c0b8b0a8a09890888078706860585048403830282),
+  (84529888803360,plan 0x8180 0x149413931292119110900f8f0e8e0d8d0c8c0b8b0a8a09890888078706860585048403830282010101000000)]
+def keys : Fin 2 → ℕ := ![3,3]
+def cert : Head.Model.Certificate := ⟨1/3,
+  [[2676364995,-898213338],[-898213338,2676364995]],
+  [[3288308514,-939105159],[-939105159,3288308514]],
+  [[1489580669,-403153978,232841998],[-403153978,232841995,-403153978],[232841998,-403153978,1489580669]]⟩
+theorem checked : ProfileWins [(3,2),(1,44)] 0.70 :=
+  Head.check.sound (a := ⟨70,153831818882,293017391,109149953823,572032325⟩) (k := keys) (m := 44) (s := data)
+    (lam := 110370723558851639125883856297493/852080434936802883901440000000000) (t := 65/62) (c := cert) (by decide +kernel)
+#print axioms checked
+end Halfspace.ThreeLists.HeadAt0023
+
+namespace Halfspace.ThreeLists.HeadAt0024
+open Three.Blocks HeadWords
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+set_option Elab.async false
+def data : Head.Mix (Head.Plan 2 45) := [
+  (28405336010220,plan 0x80 0x179716961595149413931292119110900f8f0e8e0d8d0c8c0b8b0a8a0989088807870686058504840383028280),
+  (190192249807560,plan 0x8180 0x1595149413931292119110900f8f0e8e0d8d0c8c0b8b0a8a098908880787068605850484038302820101010000)]
+def keys : Fin 2 → ℕ := ![2,3]
+def cert : Head.Model.Certificate := ⟨1/10,
+  [[1322028275,-284837960],[-284837960,877094604]],
+  [[1762652896,-346191721],[-346191721,1558214229]],
+  [[928794674,-169238742,-206261598],[-169238742,186693701,-143980113],[-206261598,-143980113,668650571]]⟩
+theorem checked : ProfileWins [(3,1),(2,1),(1,45)] 0.70 :=
+  Head.check.sound (a := ⟨70,158231815278,317366782,112402511389,632216921⟩) (k := keys) (m := 45) (s := data)
+    (lam := 44391196444993240001949210064900441/409515293824848688811607000000000000) (t := 61/58) (c := cert) (by decide +kernel)
+#print axioms checked
+end Halfspace.ThreeLists.HeadAt0024

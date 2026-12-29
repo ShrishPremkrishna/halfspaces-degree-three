@@ -1,0 +1,46 @@
+\documentclass[11pt]{amsart}
+\usepackage[letterpaper,hmargin=1.05in,vmargin=.89in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amssymb,booktabs,array}
+\usepackage[expansion=false]{microtype}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Fourier weight through degree three of a halfspace},pdfauthor={Shrish Premkrishna}}
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newcommand{\step}[1]{\subsection*{#1}}
+\newcommand{\E}{\mathbb E}
+\renewcommand{\Pr}{\mathbb P}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\dist}{dist}
+\newcommand{\linref}{\cite{P4}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\target}{H_3}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\gap}{10^{-22}}
+\newcommand{\braket}[1]{\left\langle #1\right\rangle}
+\title[Fourier weight through degree three of a halfspace]{Fourier weight through degree three of a halfspace}
+\author{Shrish Premkrishna}
+\date{December 29, 2026}
+\subjclass[2020]{Primary 06E30; Secondary 60E15, 60G50, 42A05, 68V20}
+\keywords{halfspace, Fourier weight, Rademacher sum, cubic approximation}
+\begin{document}
+\raggedbottom
+\begin{abstract}
+For the sign of every affine form on the uniform discrete cube, with either fixed sign on ties, the sum of the squares of the Fourier coefficients of degrees zero through three is greater than $7/(3\pi)$. Odd majorities approach this bound. For a homogeneous form of unit Euclidean norm with no ties we obtain the additional term $10^{-22}$ times the fourth power of its largest absolute coefficient. A cubic test uses a single linear correlation and a bound on a third absolute moment. Where that correlation is too small, one or two coefficients dominate, or the coefficient vector is close to a multiple of an integer vector from an explicit list, and a cubic test adapted to this vector uses the zeros of its form. The proof ends in finite computations. The Lean~4 kernel checked both theorems, including these computations. AI systems found the argument, formalized it and wrote the paper. No person has checked it.
+\end{abstract}
+\maketitle
+\input{introduction}
+\input{tests}
+\input{selection}
+\input{blocks}
+\input{matching}
+\input{events}
+\input{conclusion}
+\input{references}
+\end{document}

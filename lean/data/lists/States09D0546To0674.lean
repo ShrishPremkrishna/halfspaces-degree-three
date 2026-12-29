@@ -1,0 +1,524 @@
+import Entries09
+namespace Halfspace.ThreeLists.Sweep.States09D0546To0674
+open Three.Blocks.DP
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 32768
+
+def bands546 : List Span := []
+def todo546 : List (Nat × Nat) := []
+def input546 := emitted 546 9 todo546
+theorem cover546 (hp : Done input546) : Row 546 9 :=
+  certified (xs := bands546) (vs := todo546) e9_465 (by decide +kernel) hp
+
+def bands548 : List Span := []
+def todo548 : List (Nat × Nat) := []
+def input548 := emitted 548 9 todo548
+theorem cover548 (hp : Done input548) : Row 548 9 :=
+  certified (xs := bands548) (vs := todo548) e9_467 (by decide +kernel) hp
+
+def bands550 : List Span := []
+def todo550 : List (Nat × Nat) := []
+def input550 := emitted 550 9 todo550
+theorem cover550 (hp : Done input550) : Row 550 9 :=
+  certified (xs := bands550) (vs := todo550) e9_469 (by decide +kernel) hp
+
+def bands552 : List Span := []
+def todo552 : List (Nat × Nat) := []
+def input552 := emitted 552 9 todo552
+theorem cover552 (hp : Done input552) : Row 552 9 :=
+  certified (xs := bands552) (vs := todo552) e9_471 (by decide +kernel) hp
+
+def bands554 : List Span := []
+def todo554 : List (Nat × Nat) := []
+def input554 := emitted 554 9 todo554
+theorem cover554 (hp : Done input554) : Row 554 9 :=
+  certified (xs := bands554) (vs := todo554) e9_473 (by decide +kernel) hp
+
+def bands556 : List Span := []
+def todo556 : List (Nat × Nat) := []
+def input556 := emitted 556 9 todo556
+theorem cover556 (hp : Done input556) : Row 556 9 :=
+  certified (xs := bands556) (vs := todo556) e9_475 (by decide +kernel) hp
+
+def bands558 : List Span := []
+def todo558 : List (Nat × Nat) := []
+def input558 := emitted 558 9 todo558
+theorem cover558 (hp : Done input558) : Row 558 9 :=
+  certified (xs := bands558) (vs := todo558) e9_477 (by decide +kernel) hp
+
+def bands560 : List Span := []
+def todo560 : List (Nat × Nat) := []
+def input560 := emitted 560 9 todo560
+theorem cover560 (hp : Done input560) : Row 560 9 :=
+  certified (xs := bands560) (vs := todo560) e9_479 (by decide +kernel) hp
+
+def bands562 : List Span := []
+def todo562 : List (Nat × Nat) := []
+def input562 := emitted 562 9 todo562
+theorem cover562 (hp : Done input562) : Row 562 9 :=
+  certified (xs := bands562) (vs := todo562) e9_481 (by decide +kernel) hp
+
+def bands564 : List Span := []
+def todo564 : List (Nat × Nat) := []
+def input564 := emitted 564 9 todo564
+theorem cover564 (hp : Done input564) : Row 564 9 :=
+  certified (xs := bands564) (vs := todo564) e9_483 (by decide +kernel) hp
+
+def bands566 : List Span := []
+def todo566 : List (Nat × Nat) := []
+def input566 := emitted 566 9 todo566
+theorem cover566 (hp : Done input566) : Row 566 9 :=
+  certified (xs := bands566) (vs := todo566) e9_485 (by decide +kernel) hp
+
+def bands568 : List Span := []
+def todo568 : List (Nat × Nat) := []
+def input568 := emitted 568 9 todo568
+theorem cover568 (hp : Done input568) : Row 568 9 :=
+  certified (xs := bands568) (vs := todo568) e9_487 (by decide +kernel) hp
+
+def bands570 : List Span := []
+def todo570 : List (Nat × Nat) := []
+def input570 := emitted 570 9 todo570
+theorem cover570 (hp : Done input570) : Row 570 9 :=
+  certified (xs := bands570) (vs := todo570) e9_489 (by decide +kernel) hp
+
+def bands572 : List Span := []
+def todo572 : List (Nat × Nat) := []
+def input572 := emitted 572 9 todo572
+theorem cover572 (hp : Done input572) : Row 572 9 :=
+  certified (xs := bands572) (vs := todo572) e9_491 (by decide +kernel) hp
+
+def bands574 : List Span := []
+def todo574 : List (Nat × Nat) := []
+def input574 := emitted 574 9 todo574
+theorem cover574 (hp : Done input574) : Row 574 9 :=
+  certified (xs := bands574) (vs := todo574) e9_493 (by decide +kernel) hp
+
+def bands576 : List Span := []
+def todo576 : List (Nat × Nat) := []
+def input576 := emitted 576 9 todo576
+theorem cover576 (hp : Done input576) : Row 576 9 :=
+  certified (xs := bands576) (vs := todo576) e9_495 (by decide +kernel) hp
+
+def bands578 : List Span := []
+def todo578 : List (Nat × Nat) := []
+def input578 := emitted 578 9 todo578
+theorem cover578 (hp : Done input578) : Row 578 9 :=
+  certified (xs := bands578) (vs := todo578) e9_497 (by decide +kernel) hp
+
+def bands580 : List Span := []
+def todo580 : List (Nat × Nat) := []
+def input580 := emitted 580 9 todo580
+theorem cover580 (hp : Done input580) : Row 580 9 :=
+  certified (xs := bands580) (vs := todo580) e9_499 (by decide +kernel) hp
+
+def bands582 : List Span := []
+def todo582 : List (Nat × Nat) := []
+def input582 := emitted 582 9 todo582
+theorem cover582 (hp : Done input582) : Row 582 9 :=
+  certified (xs := bands582) (vs := todo582) e9_501 (by decide +kernel) hp
+
+def bands584 : List Span := []
+def todo584 : List (Nat × Nat) := []
+def input584 := emitted 584 9 todo584
+theorem cover584 (hp : Done input584) : Row 584 9 :=
+  certified (xs := bands584) (vs := todo584) e9_503 (by decide +kernel) hp
+
+def bands586 : List Span := []
+def todo586 : List (Nat × Nat) := []
+def input586 := emitted 586 9 todo586
+theorem cover586 (hp : Done input586) : Row 586 9 :=
+  certified (xs := bands586) (vs := todo586) e9_505 (by decide +kernel) hp
+
+def bands588 : List Span := []
+def todo588 : List (Nat × Nat) := []
+def input588 := emitted 588 9 todo588
+theorem cover588 (hp : Done input588) : Row 588 9 :=
+  certified (xs := bands588) (vs := todo588) e9_507 (by decide +kernel) hp
+
+def bands590 : List Span := []
+def todo590 : List (Nat × Nat) := []
+def input590 := emitted 590 9 todo590
+theorem cover590 (hp : Done input590) : Row 590 9 :=
+  certified (xs := bands590) (vs := todo590) e9_509 (by decide +kernel) hp
+
+def bands592 : List Span := []
+def todo592 : List (Nat × Nat) := []
+def input592 := emitted 592 9 todo592
+theorem cover592 (hp : Done input592) : Row 592 9 :=
+  certified (xs := bands592) (vs := todo592) e9_511 (by decide +kernel) hp
+
+def bands594 : List Span := []
+def todo594 : List (Nat × Nat) := []
+def input594 := emitted 594 9 todo594
+theorem cover594 (hp : Done input594) : Row 594 9 :=
+  certified (xs := bands594) (vs := todo594) e9_513 (by decide +kernel) hp
+
+def bands596 : List Span := []
+def todo596 : List (Nat × Nat) := []
+def input596 := emitted 596 9 todo596
+theorem cover596 (hp : Done input596) : Row 596 9 :=
+  certified (xs := bands596) (vs := todo596) e9_515 (by decide +kernel) hp
+
+def bands598 : List Span := []
+def todo598 : List (Nat × Nat) := []
+def input598 := emitted 598 9 todo598
+theorem cover598 (hp : Done input598) : Row 598 9 :=
+  certified (xs := bands598) (vs := todo598) e9_517 (by decide +kernel) hp
+
+def bands600 : List Span := []
+def todo600 : List (Nat × Nat) := []
+def input600 := emitted 600 9 todo600
+theorem cover600 (hp : Done input600) : Row 600 9 :=
+  certified (xs := bands600) (vs := todo600) e9_519 (by decide +kernel) hp
+
+def bands602 : List Span := []
+def todo602 : List (Nat × Nat) := []
+def input602 := emitted 602 9 todo602
+theorem cover602 (hp : Done input602) : Row 602 9 :=
+  certified (xs := bands602) (vs := todo602) e9_521 (by decide +kernel) hp
+
+def bands604 : List Span := []
+def todo604 : List (Nat × Nat) := []
+def input604 := emitted 604 9 todo604
+theorem cover604 (hp : Done input604) : Row 604 9 :=
+  certified (xs := bands604) (vs := todo604) e9_523 (by decide +kernel) hp
+
+def bands606 : List Span := []
+def todo606 : List (Nat × Nat) := []
+def input606 := emitted 606 9 todo606
+theorem cover606 (hp : Done input606) : Row 606 9 :=
+  certified (xs := bands606) (vs := todo606) e9_525 (by decide +kernel) hp
+
+def bands608 : List Span := []
+def todo608 : List (Nat × Nat) := []
+def input608 := emitted 608 9 todo608
+theorem cover608 (hp : Done input608) : Row 608 9 :=
+  certified (xs := bands608) (vs := todo608) e9_527 (by decide +kernel) hp
+
+def bands610 : List Span := []
+def todo610 : List (Nat × Nat) := []
+def input610 := emitted 610 9 todo610
+theorem cover610 (hp : Done input610) : Row 610 9 :=
+  certified (xs := bands610) (vs := todo610) e9_529 (by decide +kernel) hp
+
+def bands612 : List Span := []
+def todo612 : List (Nat × Nat) := []
+def input612 := emitted 612 9 todo612
+theorem cover612 (hp : Done input612) : Row 612 9 :=
+  certified (xs := bands612) (vs := todo612) e9_531 (by decide +kernel) hp
+
+def bands614 : List Span := []
+def todo614 : List (Nat × Nat) := []
+def input614 := emitted 614 9 todo614
+theorem cover614 (hp : Done input614) : Row 614 9 :=
+  certified (xs := bands614) (vs := todo614) e9_533 (by decide +kernel) hp
+
+def bands616 : List Span := []
+def todo616 : List (Nat × Nat) := []
+def input616 := emitted 616 9 todo616
+theorem cover616 (hp : Done input616) : Row 616 9 :=
+  certified (xs := bands616) (vs := todo616) e9_535 (by decide +kernel) hp
+
+def bands618 : List Span := []
+def todo618 : List (Nat × Nat) := []
+def input618 := emitted 618 9 todo618
+theorem cover618 (hp : Done input618) : Row 618 9 :=
+  certified (xs := bands618) (vs := todo618) e9_537 (by decide +kernel) hp
+
+def bands620 : List Span := []
+def todo620 : List (Nat × Nat) := []
+def input620 := emitted 620 9 todo620
+theorem cover620 (hp : Done input620) : Row 620 9 :=
+  certified (xs := bands620) (vs := todo620) e9_539 (by decide +kernel) hp
+
+def bands622 : List Span := []
+def todo622 : List (Nat × Nat) := []
+def input622 := emitted 622 9 todo622
+theorem cover622 (hp : Done input622) : Row 622 9 :=
+  certified (xs := bands622) (vs := todo622) e9_541 (by decide +kernel) hp
+
+def bands624 : List Span := []
+def todo624 : List (Nat × Nat) := []
+def input624 := emitted 624 9 todo624
+theorem cover624 (hp : Done input624) : Row 624 9 :=
+  certified (xs := bands624) (vs := todo624) e9_543 (by decide +kernel) hp
+
+def bands626 : List Span := []
+def todo626 : List (Nat × Nat) := []
+def input626 := emitted 626 9 todo626
+theorem cover626 (hp : Done input626) : Row 626 9 :=
+  certified (xs := bands626) (vs := todo626) e9_545 (by decide +kernel) hp
+
+def bands628 : List Span := []
+def todo628 : List (Nat × Nat) := []
+def input628 := emitted 628 9 todo628
+theorem cover628 (hp : Done input628) : Row 628 9 :=
+  certified (xs := bands628) (vs := todo628) e9_547 (by decide +kernel) hp
+
+def bands630 : List Span := []
+def todo630 : List (Nat × Nat) := []
+def input630 := emitted 630 9 todo630
+theorem cover630 (hp : Done input630) : Row 630 9 :=
+  certified (xs := bands630) (vs := todo630) e9_549 (by decide +kernel) hp
+
+def bands632 : List Span := []
+def todo632 : List (Nat × Nat) := []
+def input632 := emitted 632 9 todo632
+theorem cover632 (hp : Done input632) : Row 632 9 :=
+  certified (xs := bands632) (vs := todo632) e9_551 (by decide +kernel) hp
+
+def bands634 : List Span := []
+def todo634 : List (Nat × Nat) := []
+def input634 := emitted 634 9 todo634
+theorem cover634 (hp : Done input634) : Row 634 9 :=
+  certified (xs := bands634) (vs := todo634) e9_553 (by decide +kernel) hp
+
+def bands636 : List Span := []
+def todo636 : List (Nat × Nat) := []
+def input636 := emitted 636 9 todo636
+theorem cover636 (hp : Done input636) : Row 636 9 :=
+  certified (xs := bands636) (vs := todo636) e9_555 (by decide +kernel) hp
+
+def bands638 : List Span := []
+def todo638 : List (Nat × Nat) := []
+def input638 := emitted 638 9 todo638
+theorem cover638 (hp : Done input638) : Row 638 9 :=
+  certified (xs := bands638) (vs := todo638) e9_557 (by decide +kernel) hp
+
+def bands640 : List Span := []
+def todo640 : List (Nat × Nat) := []
+def input640 := emitted 640 9 todo640
+theorem cover640 (hp : Done input640) : Row 640 9 :=
+  certified (xs := bands640) (vs := todo640) e9_559 (by decide +kernel) hp
+
+def bands642 : List Span := []
+def todo642 : List (Nat × Nat) := []
+def input642 := emitted 642 9 todo642
+theorem cover642 (hp : Done input642) : Row 642 9 :=
+  certified (xs := bands642) (vs := todo642) e9_561 (by decide +kernel) hp
+
+def bands644 : List Span := []
+def todo644 : List (Nat × Nat) := []
+def input644 := emitted 644 9 todo644
+theorem cover644 (hp : Done input644) : Row 644 9 :=
+  certified (xs := bands644) (vs := todo644) e9_563 (by decide +kernel) hp
+
+def bands646 : List Span := []
+def todo646 : List (Nat × Nat) := []
+def input646 := emitted 646 9 todo646
+theorem cover646 (hp : Done input646) : Row 646 9 :=
+  certified (xs := bands646) (vs := todo646) e9_565 (by decide +kernel) hp
+
+def bands648 : List Span := []
+def todo648 : List (Nat × Nat) := []
+def input648 := emitted 648 9 todo648
+theorem cover648 (hp : Done input648) : Row 648 9 :=
+  certified (xs := bands648) (vs := todo648) e9_567 (by decide +kernel) hp
+
+def bands650 : List Span := []
+def todo650 : List (Nat × Nat) := []
+def input650 := emitted 650 9 todo650
+theorem cover650 (hp : Done input650) : Row 650 9 :=
+  certified (xs := bands650) (vs := todo650) e9_569 (by decide +kernel) hp
+
+def bands652 : List Span := []
+def todo652 : List (Nat × Nat) := []
+def input652 := emitted 652 9 todo652
+theorem cover652 (hp : Done input652) : Row 652 9 :=
+  certified (xs := bands652) (vs := todo652) e9_571 (by decide +kernel) hp
+
+def bands654 : List Span := []
+def todo654 : List (Nat × Nat) := []
+def input654 := emitted 654 9 todo654
+theorem cover654 (hp : Done input654) : Row 654 9 :=
+  certified (xs := bands654) (vs := todo654) e9_573 (by decide +kernel) hp
+
+def bands656 : List Span := []
+def todo656 : List (Nat × Nat) := []
+def input656 := emitted 656 9 todo656
+theorem cover656 (hp : Done input656) : Row 656 9 :=
+  certified (xs := bands656) (vs := todo656) e9_575 (by decide +kernel) hp
+
+def bands658 : List Span := []
+def todo658 : List (Nat × Nat) := []
+def input658 := emitted 658 9 todo658
+theorem cover658 (hp : Done input658) : Row 658 9 :=
+  certified (xs := bands658) (vs := todo658) e9_577 (by decide +kernel) hp
+
+def bands660 : List Span := []
+def todo660 : List (Nat × Nat) := []
+def input660 := emitted 660 9 todo660
+theorem cover660 (hp : Done input660) : Row 660 9 :=
+  certified (xs := bands660) (vs := todo660) e9_579 (by decide +kernel) hp
+
+def bands662 : List Span := []
+def todo662 : List (Nat × Nat) := []
+def input662 := emitted 662 9 todo662
+theorem cover662 (hp : Done input662) : Row 662 9 :=
+  certified (xs := bands662) (vs := todo662) e9_581 (by decide +kernel) hp
+
+def bands664 : List Span := []
+def todo664 : List (Nat × Nat) := []
+def input664 := emitted 664 9 todo664
+theorem cover664 (hp : Done input664) : Row 664 9 :=
+  certified (xs := bands664) (vs := todo664) e9_583 (by decide +kernel) hp
+
+def bands666 : List Span := []
+def todo666 : List (Nat × Nat) := []
+def input666 := emitted 666 9 todo666
+theorem cover666 (hp : Done input666) : Row 666 9 :=
+  certified (xs := bands666) (vs := todo666) e9_585 (by decide +kernel) hp
+
+def bands668 : List Span := []
+def todo668 : List (Nat × Nat) := []
+def input668 := emitted 668 9 todo668
+theorem cover668 (hp : Done input668) : Row 668 9 :=
+  certified (xs := bands668) (vs := todo668) e9_587 (by decide +kernel) hp
+
+def bands670 : List Span := []
+def todo670 : List (Nat × Nat) := []
+def input670 := emitted 670 9 todo670
+theorem cover670 (hp : Done input670) : Row 670 9 :=
+  certified (xs := bands670) (vs := todo670) e9_589 (by decide +kernel) hp
+
+def bands672 : List Span := []
+def todo672 : List (Nat × Nat) := []
+def input672 := emitted 672 9 todo672
+theorem cover672 (hp : Done input672) : Row 672 9 :=
+  certified (xs := bands672) (vs := todo672) e9_591 (by decide +kernel) hp
+
+theorem covered
+    (h546 : Done input546)
+    (h548 : Done input548)
+    (h550 : Done input550)
+    (h552 : Done input552)
+    (h554 : Done input554)
+    (h556 : Done input556)
+    (h558 : Done input558)
+    (h560 : Done input560)
+    (h562 : Done input562)
+    (h564 : Done input564)
+    (h566 : Done input566)
+    (h568 : Done input568)
+    (h570 : Done input570)
+    (h572 : Done input572)
+    (h574 : Done input574)
+    (h576 : Done input576)
+    (h578 : Done input578)
+    (h580 : Done input580)
+    (h582 : Done input582)
+    (h584 : Done input584)
+    (h586 : Done input586)
+    (h588 : Done input588)
+    (h590 : Done input590)
+    (h592 : Done input592)
+    (h594 : Done input594)
+    (h596 : Done input596)
+    (h598 : Done input598)
+    (h600 : Done input600)
+    (h602 : Done input602)
+    (h604 : Done input604)
+    (h606 : Done input606)
+    (h608 : Done input608)
+    (h610 : Done input610)
+    (h612 : Done input612)
+    (h614 : Done input614)
+    (h616 : Done input616)
+    (h618 : Done input618)
+    (h620 : Done input620)
+    (h622 : Done input622)
+    (h624 : Done input624)
+    (h626 : Done input626)
+    (h628 : Done input628)
+    (h630 : Done input630)
+    (h632 : Done input632)
+    (h634 : Done input634)
+    (h636 : Done input636)
+    (h638 : Done input638)
+    (h640 : Done input640)
+    (h642 : Done input642)
+    (h644 : Done input644)
+    (h646 : Done input646)
+    (h648 : Done input648)
+    (h650 : Done input650)
+    (h652 : Done input652)
+    (h654 : Done input654)
+    (h656 : Done input656)
+    (h658 : Done input658)
+    (h660 : Done input660)
+    (h662 : Done input662)
+    (h664 : Done input664)
+    (h666 : Done input666)
+    (h668 : Done input668)
+    (h670 : Done input670)
+    (h672 : Done input672)
+    : Range 9 546 674 := by
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover546 h546) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover548 h548) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover550 h550) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover552 h552) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover554 h554) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover556 h556) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover558 h558) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover560 h560) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover562 h562) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover564 h564) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover566 h566) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover568 h568) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover570 h570) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover572 h572) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover574 h574) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover576 h576) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover578 h578) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover580 h580) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover582 h582) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover584 h584) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover586 h586) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover588 h588) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover590 h590) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover592 h592) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover594 h594) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover596 h596) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover598 h598) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover600 h600) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover602 h602) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover604 h604) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover606 h606) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover608 h608) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover610 h610) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover612 h612) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover614 h614) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover616 h616) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover618 h618) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover620 h620) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover622 h622) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover624 h624) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover626 h626) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover628 h628) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover630 h630) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover632 h632) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover634 h634) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover636 h636) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover638 h638) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover640 h640) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover642 h642) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover644 h644) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover646 h646) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover648 h648) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover650 h650) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover652 h652) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover654 h654) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover656 h656) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover658 h658) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover660 h660) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover662 h662) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover664 h664) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover666 h666) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover668 h668) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover670 h670) ?_
+  refine Halfspace.ThreeLists.Sweep.next (by decide) (cover672 h672) ?_
+  exact Halfspace.ThreeLists.Sweep.last _ _
+#print axioms covered
+end Halfspace.ThreeLists.Sweep.States09D0546To0674

@@ -1,0 +1,209 @@
+\section{A cubic test from one linear correlation}
+For a polynomial $P$ of degree at most three, orthogonality of the characters gives the dual estimate
+\[
+ C_3(f)\ge 2\E[fP]-\E P^2 .
+\]
+Indeed the difference is $\E[(P-P_{\le3}f)^2]$, where $P_{\le3}$ is orthogonal projection onto degrees zero through three. Powers of a linear form have their usual degree bound since $X_i^2=1$.
+
+\begin{lemma}\label{lem:cubic}
+Let $|f|\le1$ and let $x,v$ be unit vectors. Suppose $\E[f(X)(x\cdot X)]\ge L\ge0$. Put
+\[
+ b_i=3v_i-2v_i^3,\quad l=b\cdot x,\quad M_3=\E|v\cdot X|^3,\quad
+ D=1-3\sum_i v_i^4+2\sum_i v_i^6 .
+\]
+If $l\ge0$, then
+\begin{equation}\tag{1}
+ C_3(f)\ge L^2+\frac{(lL-M_3)_+^2}{6D+\|b-lx\|^2},
+ \qquad u_+=\max(u,0).
+\end{equation}
+Omit the fraction when its denominator is zero.
+\end{lemma}
+\begin{proof}
+Use the two polynomials $x\cdot X$ and $l(x\cdot X)-(v\cdot X)^3$. The linear part of the cube is $b\cdot X$, and its degree-three part has squared norm $36\sum_{i<j<k}v_i^2v_j^2v_k^2=6D$. Thus the tests are orthogonal and the denominator is the squared norm of the second. The correlation of the latter is at least $lL-M_3$ by the pointwise bound on $f$. Apply Bessel's inequality. In particular, even before dividing, the squared positive part is bounded by $(C_3(f)-L^2)(6D+\|b-lx\|^2)$.
+\end{proof}
+
+\step{Safe directions}
+Write $w=\rho v$ with $v$ a unit vector perpendicular to $k$, $V=v\cdot X$, and $f=\sgn(H+\rho V)$ strict. A \emph{switch} has $H\ne0$ and $f\ne\sgn H$. A unit form $U=u\cdot X$, $u\perp k$, is safe at $t$ if
+$(H+tU)\sgn H\le0$ on switches. Comparing pointwise off ties gives
+\[
+ \E[f(X)(H+tU)]\ge M+t\big(C\cdot u+\E[fU\one_{H=0}]\big).
+\]
+We recall three uses of this comparison from~\cite[Lemma~3.1]{P4}. The third is stated there for the radius $.70$, and its proof is the same in general.
+\begin{itemize}
+\item The radial choice $U=V$ works for $t\ge\rho>0$. Then $fU=|V|$ on ties.
+\item Write $v=\alpha e+\beta\tau$, with $e,\tau$ orthonormal in $k^\perp$ and $\beta>0$. Put $E=e\cdot X$, $T=\tau\cdot X$. For $0\le w_0\le\alpha$, $\sigma=\sqrt{1-w_0^2}$, use $U=w_0 E+\sigma T$. At $w_0=\alpha$ this is radial. Otherwise require $\rho|E|\le w_0|H|$ off ties. For $H>0$ at a switch, substitute $\beta T=V-\alpha E$ and use $\alpha\sigma\ge w_0\beta$ and $1\ge w_0\alpha+\sigma\beta$. This gives $U\le-H/\rho$, so $t\ge\rho$ suffices. On ties
+\[
+ fU\ge w_0|E|+\sigma(\sgn_0(E)T+|T|\one_{E=0}).
+\]
+If $f$ disagrees with the nonzero sign of $E$, the right side is nonpositive and the left side its negative. Otherwise equality holds.
+\item Suppose a tie exists and $|E|\le\epsilon|H|$ everywhere. The component of $v$ perpendicular to $e$ is nonzero by strictness on ties. Take its normalization $\tau$ and $U=T$. For a radius $s\ge\rho>0$ require $t>0$ and $s^2(1+\epsilon^2t^2)\le t^2$. At a positive switch,
+$\beta T\le-H(1/\rho-|\alpha|\epsilon)\le-\beta H/t$
+by Cauchy--Schwarz. On ties $fT=|T|$. We call $e$ a null direction.
+\end{itemize}
+Negative switches follow by negating all signs. If $\rho=0$, there are no ties and no switches. A test which needs a transverse direction in this case may use any available perpendicular unit direction.
+
+\section{Flat contacts}
+\begin{proposition}\label{prop:flat}
+For a strict unit normal with a flat contact on $n$ nonzero bits at the radius $s$ below,
+$C_3(f)\ge H_3+.0001/n$. Here $n$ is positive and even.
+\end{proposition}
+\begin{center}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+$n$&2&4&6&8&10&12,14&16 to 22\\ \midrule
+$s$&.714&.714&.714&.714&.720&.730&.750\\
+$t$&--&.726&.72041&.71736&.71544&.71414&.71414\\ \bottomrule
+\end{tabular}
+
+\smallskip
+For $n\ge24$ take $s=.775,\ t=.71414$.
+\end{center}
+\step{A witness on ties}
+By reflecting and sorting we may take $a_1\ge a_2\ge\cdots\ge0$ and the flat block on the first $n$ coordinates, as in the introduction. Then $H=X_1+\cdots+X_n$. Write $p=2^{-n}\binom n{n/2}$ and $f=\sgn(a\cdot X)$.
+\begin{lemma}\label{lem:witness}
+Let $n\ge4$ be even, with $s,t$ as in the table, and let the strict unit normal $a$, sorted as above, have the contact $k=(1^n)$ at radius $s$. Then there is a unit form $U=u\cdot X$, $u\perp k$, with
+\begin{equation}\tag{2}
+ U\sgn H\le-|H|/s\ \text{ on switches},\qquad
+ \E[fU\mid H=0]\ge t ,
+\end{equation}
+or else $n=4$, $\Delta:=a_1+a_2-a_3-a_4>0$ and $\sum_{i>4}a_i^2\le(.2\Delta)^2$.
+\end{lemma}
+\begin{proof}
+We use the argument of~\cite[Section~3.1]{P4}. Suppose that no form satisfies (2). Write $a$ as a positive multiple of $k+\rho v$ with a unit vector $v\perp k$ and $0<\rho\le s$. Here $\rho\ne0$ since $H$ has zeros. The radial choice $U=v\cdot X$ shows that the conditional mean of $|v\cdot X|$ on $H=0$ is below $t$. For $n\ge12$ this is below $\sqrt{.51}$. We also need the tilted tests which exclude certain pairs of coefficients there. For $n\ge6$ they have $w_0=\min(\alpha,.85)$ or, from $n=12$ on, $w_0=.962<\alpha$. A pair is excluded because the tilted form has conditional mean at least $.726$, $.72041$, $.71736$, $.71544$ on $H=0$ for $n=4,6,8,10$ and at least $\sqrt{.51}$ from $n=12$ on. These numbers are at least $t$. The means do not depend on the radius, so only safety has to be checked for the present radii. For $w_0<\alpha$ it requires $\rho|E|\le w_0|H|$. For the projection $E$ of a pair with two equal signs in the block, $|E|/|H|$ is at most $(1+2/n)/\sqrt{2-4/n}$ on $H\ne0$. It is smaller for the other types of pairs. At $n=4$ only free pairs are used, with $w_0=.75$ and $|E|/|H|\le1/\sqrt2$. For $n=4,6,8$ the radii are those of~\cite{P4}. For $n\ge10$ the product
+\[
+ s(1+2/n)/\sqrt{2-4/n}
+\]
+is below $.85$, as is checked at the left endpoints $10,12,16,24$ and by monotonicity within each range. So all these tests remain safe, and each gives $U\sgn H\le-|H|/\rho\le-|H|/s$ on switches. This also holds when $s>t$. The rest of the argument in~\cite{P4} uses only the bound on the mean and the exclusion of pairs. It gives a contradiction for $n\ge6$.
+
+For $n=4$ it shows that $\delta=v_1+v_2-v_3-v_4$ satisfies $\delta>1$ and $1-\delta^2/4<.2^2$. By Cauchy--Schwarz $\sum_{i\le4}v_i^2\ge\delta^2/4$. Hence $\sum_{i>4}v_i^2\le1-\delta^2/4<.2^2<(.2\delta)^2$. The block has equal weights, so $\Delta$ and the free coefficients of $a$ are the same positive multiple of $\delta$ and of those of $v$.
+\end{proof}
+
+\step{A pair with a large mean}
+The case $n=2$ and the second alternative of the lemma do not need (2). If two bits give mean at least $.922$ on the row where both are positive, the opposite aligned row has the negative of that mean. The two other rows have affine Fourier weight at least $K$ by~\cite[Theorem~1.1]{P4}. Interpolate the four best affine polynomials by the four two-bit indicators. The result has degree at most three. Applying the dual estimate row by row gives $C_3(f)\ge(.922^2+K)/2>H_3+.0001$.
+
+On the aligned positive row write the score as $S_1+T$, where $S_1>0$ is the sum on the pair. If $|T|\le r+|J|$ with a sign sum $J$ and $0\le r<S_1$, symmetry bounds the mean below by $1-\E[J^4]/(S_1-r)^4$. For $n=2$ use the two bits of the block. In block units $S_1=2$, $r=0$ and $\E J^2\le.714^2$. For the second alternative of Lemma~\ref{lem:witness} use the first two bits, with $S_1=a_1+a_2$, $r=a_3+a_4$ and $J$ the free part, so that $S_1-r=\Delta$ and $\E J^2\le(.2\Delta)^2$. In both cases $\E J^4\le3(\E J^2)^2$ gives the required mean. In the rest of the section $U$ satisfies (2).
+
+\step{The cost of switches}
+The dual estimate for a cubic $P$ gives
+\begin{equation}\tag{3}
+\begin{aligned}
+ C_3(f)&\ge 2\E[fP]-\E P^2\\
+ &\ge 2\E[(\sgn_0 H+f\one_{H=0})P]-\E P^2
+ -4\E[\one_{\rm switch}(P\sgn H)_+] .
+\end{aligned}
+\end{equation}
+We arrange $P\sgn H\le0$ at switches on $|H|=2$. On larger switches, $Z=|U|\ge4/s$. For $z>0$ set $D_z(U)=(e^{zU}+e^{-zU})e^{-z^2}$. The product formula for $\E e^{zU}$ and $\cosh x\le e^{x^2/2}$ give $\E D_z\le2e^{-z^2/2}$. For $Z\ge z$ and $0\le j\le z^2$ one has $Z^j\le z^jD_z(U)$ by $\log(Z/z)\le Z/z-1$. We use
+\[
+ \E D_{5.6}\le .00000032,\qquad
+ 5.16^3\E D_{5.16}\le .00053 .
+\]
+\step{Ten bits or more}
+Write $A$ for the energy (sum of coefficient squares) of $U$ inside the block. Take
+\[
+ P=p[a(H+sU)+(4-H^2)(xH+yU)],\qquad
+ a=1.5-.68/n,\quad x=\frac1{6(n-.84)},\quad y=\frac{s}{2(n-2.27)} .
+\]
+At a switch the first term has the correct sign and the positive cost from the other term is bounded by $py s^2 Z^3$ when $|H|\ge4$. Since $ny\le.51$ and $np\ge1.5$, the cost including the factor four in (3) is at most $.0005p^2$.
+
+The identities $\E|H|=np$ and $\E|H|^3=2n^2p$ follow by summing on the positive layers. The inside part of $U$ has conditional mean zero and conditional variance $A(n^2-H^2)/(n(n-1))$, by exchangeability at fixed $H$. Thus $\E H^2U^2=n-2A$ and $\E H^4U^2=3n^2-2n-(12n-16)A$. The lower bound before switches, divided by $p^2$, is
+\[
+\begin{aligned}
+ &2[a(n+ts)+x(4n-2n^2)+4yt]-a^2(n+s^2)\\
+ &\qquad -2ax(6n-3n^2)-2ays(4-n+2A)-x^2(15n^3-54n^2+48n)\\
+ &\qquad -y^2[16-8(n-2A)+3n^2-2n-(12n-16)A].
+\end{aligned}
+\]
+It is at least $\frac76(n+\frac12+\frac1{8n})+.001$. Check the two endpoints of $A\in[0,1]$ for each even $n$ from 10 through 22. From 24 on, subtract the proposed bound and multiply by $n^2(n-.84)^2(n-2.27)^2$. The coefficients of the resulting polynomial in $n-24$ are nonnegative at both values of $A$. The Wallis bound of~\cite[(1.5)]{P4} gives $p^2(n+1/2+1/(8n))\ge K$ and $np^2\ge1/4$. The remaining gain is at least $.000125/n$.
+
+\step{Four, six and eight bits}
+Write $U=I+J$ for the parts inside and outside, of energies $A,1-A$. Use
+\[
+\begin{aligned}
+ P_0&=p\left(H-\frac{H^3-(3n-2)H}{6(n-1)}\right),\\
+ P&=P_0+\left(D+\frac{c-D}4 H^2\right)I+\left(D+\frac{b-D}4 H^2\right)J
+        -LH(2IJ+J^2-1+A).
+\end{aligned}
+\]
+The last term vanishes on ties. On $|H|=2$ a switch gives $|U|\ge S=2/s$. For $l\le A\le r$, let $R^2\ge(n-4/n)r$ with $R\ge0$. Projection of the inside signs off the all-ones vector gives $|I|\le R$. The bracket in the last term is at least $S^2-R^2-1+l$. With $0\le c\le b\le.6$, $0\le D\le.6$ and $0\le L\le.07$, the check on this layer is
+\begin{equation}\tag{4}
+ p(3-1/(n-1))-bS+(b-c)R-2L(S^2-R^2-1+l)\le0 .
+\end{equation}
+For larger switches the positive part is at most $80+11Z$ by $|I|\le3$, $|J|\le Z+3$, $|H|\le8$ and $-L|H|(2IJ+J^2-1+A)\le L|H|(I^2+1)$. Here $Z\ge5.6$, so the cost is at most $4(80+11\cdot5.6)\E D_{5.6}<.0002$.
+
+For clarity we give the complete norm check. Put $u=p(1+(3n-2)/(6(n-1)))$ and $v=-p/(6(n-1))$. An upper bound on $\E P^2$ is
+\[
+\begin{aligned}
+ N(A)={}&nu^2+2uv(3n^2-2n)+v^2(15n^3-30n^2+16n)+D^2\\
+ &+\tfrac12 D\{(c-D)(n-2)A+(b-D)n(1-A)\}\\
+ &+\tfrac1{16}(n-2)(3n-8)(c-D)^2 A
+  +\tfrac1{16}n(3n-2)(b-D)^2(1-A)\\
+ &+4L^2(n-2)A(1-A)+2nL^2(1-A)^2.
+\end{aligned}
+\]
+In particular the fourth moments multiplying the two squares are different. The first is from $\E[H^4I^2]=(n-2)(3n-8)A$ and the second from independence of $J$ and $H$. The last line uses $\E J^4\le3(1-A)^2$. All other cross terms vanish by centering at fixed $H$ and symmetry of $J$.
+
+Set $V(A)=2p(un+2vn^2+tD)-N(A)$. The secant of $V$ from $l$ to $r$ exceeds $V(A)$ by $(2n-8)L^2(A-l)(r-A)$. Divide $[0,1]$ into ten equal intervals and check at both ends
+\[
+ V\ \ge\ \frac7{3\cdot3.14159265}+.00056+(n/2-2)L^2(r-l)^2 .
+\]
+For example on $[0,.1]$ at $n=4$ one can take
+\[
+ (D,b,c,L,R)=(.4822532,.3007532,.1385628,.0188191,.54772256).
+\]
+The table \code{flat.csv} gives all thirty witnesses. It follows that the gain is at least $.00036$. Together with the bound for a pair with a large mean this proves Proposition~\ref{prop:flat}.
+
+\section{A third absolute moment bound}
+\begin{lemma}\label{lem:moment}
+Let $S=x\cdot X$, $\|x\|=1$, $B=\sum x_i^4$, $G=\sum x_i^6$ and $V=G-B^2$. Then
+\begin{equation}\tag{5}
+ \frac{\E |S|^3}{\kappa}\le 2\sum_{x_i\ne0}x_i^2 g(1/x_i^2)
+ \le 2-B/2+G/10,\qquad
+ g(p)=\sqrt{p/2}\,\frac{\Gamma((p+1)/2)}{\Gamma((p+2)/2)} .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Haagerup~\cite[Lemma~1.3]{Haa} bounds a product of cosines by the inequality of weighted arithmetic and geometric means. Eriksson~\cite[Lemmas~2.1 and~2.3]{ErM} uses the Fourier representation for moments of order in $(2,4)$ and this reduction when the largest squared coefficient is at most $1/2$. Here we need the reduction at order three, followed by an evaluation for each individual coefficient. The arithmetic-geometric mean step below only requires the squared coefficients to sum to one.
+
+Let $c$ be the integral of $(\cos t-1+t^2/2)/t^4$ on $(0,\infty)$. It is finite and positive by Taylor's inequality at zero and the quadratic bound at infinity. Scaling gives $c|y|^3$ when $t$ is replaced by $ty$ in the numerator. Average over $y=S$ and bound $\prod_i\cos(tx_i)$ above by the arithmetic mean of $|\cos(tx_i)|^{1/x_i^2}$ with weights $x_i^2$.
+
+Here is a real-variable evaluation of the resulting integrals. Put
+\[
+ I(p)=\int_0^\infty\frac{|\cos t|^p-1+pt^2/2}{t^4}\,dt,\qquad
+ m(p)=\frac1\pi\int_0^\pi|\cos t|^p\,dt .
+\]
+For positive even $p$ the flat moment calculation of Section~2 gives $I(p)=2cp^2m(p)$, and $I(0)=0$. Take the second difference at $2j,2j+2,2j+4$. The linear terms cancel. Using $(p+2)m(p+2)=(p+1)m(p)$ gives
+\[
+ \int_0^\infty Q(\cos^2 t)\frac{\sin^4 t}{t^4}\,dt
+ =\frac{2c}{\pi}\int_0^\pi Q(\cos^2 t)(1+2\cos^2 t)\,dt
+\]
+for each $Q(u)=u^j$. Both measures have finite mass by the case $j=0$, so polynomial approximation gives the formula for every continuous $Q$ on $[0,1]$.
+
+For $p>1$ take $Q(u)=(u^{p/2}-1-\frac p2(u-1))/(u-1)^2$, with its continuous value at one. The left side is $I(p)-\frac p2 I(2)$. On $0<t<\pi$ differentiate $-\sin t\cos t\,Q(\cos^2t)$. Its derivative is
+\[
+ Q(\cos^2 t)(1+2\cos^2 t)-p\,\frac{1-|\cos t|^p}{\sin^2t}+p .
+\]
+The boundary values are zero. Integration by parts gives $\int_0^\pi(1-|\cos t|^p)/\sin^2 t\,dt=p\pi m(p)$. It follows that $I(p)=2cp^2m(p)$. Since $\sqrt p\,m(p)=\kappa g(p)$ by the beta integral, scaling now gives the first inequality of (5). The one-coordinate case follows directly using $m(1)=2/\pi$.
+
+Let $F(p)=p^2-p/4+1/20$. The polynomial
+\[
+ (p+1)^2(p+2)^3F(p)^2-p^5 F(p+2)^2
+\]
+has strictly positive coefficients in powers of $p-1$. In ascending order they are
+\[
+ (92,296,791,1427,1253,465,60)/400 .
+\]
+ Thus $F(p)/(p^2g(p))$ decreases in steps of two for $p\ge1$ by the recurrence for $m$. Its limit is one by the Wallis bounds $(p-4)m(p)^2\le K\le(p+4)m(p)^2$ for $p\ge4$. This proves the second inequality.
+\end{proof}
+
+\begin{lemma}\label{lem:direct}
+Suppose $|f|\le1$, $\|x\|=1$, $\|x\|_\infty\le.20$, $\varepsilon\ge0$ and $\E[fS]/\kappa\ge1+.18V+\varepsilon$. Then $C_3(f)\ge H_3+\varepsilon$.
+\end{lemma}
+\begin{proof}
+In (1) take $v=x$, $l=3-2B$, $Q=D+\|b-lx\|^2/6=1-3B+2B^2+8V/3$. Take the tangent to the square root at $(1-1.5B)^2$ and use (5). This gives
+\[
+ \frac{\E |S|^3}{\kappa}+\sqrt Q-l
+ \le \left(.1-\frac1{8(1-1.5B)}\right)B^2+
+ \left(.1+\frac4{3(1-1.5B)}\right)V\le1.519V .
+\]
+Since $B\le.04$ and $Q\ge.88$, this is at most $.18V(l+6\sqrt Q)$. At $\delta=.18V$ the normalized numerator in (1) is therefore at least $(1-6\delta)\sqrt Q$. Squaring and adding the linear part gives at least $K(1+1/6)$. Increasing the normalized correlation by $\varepsilon$ gains at least $2K\varepsilon\ge\varepsilon$ from the linear part alone.
+\end{proof}

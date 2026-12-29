@@ -1,0 +1,407 @@
+import EdgeAt0800
+import EdgeAt0808
+import PairRest0068
+import PairRest0070
+import PairRest0071
+import PairRest0073
+import PairRest0074
+import PairRest0075
+import PairRest0076
+import PairRest0077
+import PairRest0078
+import PairRest0079
+import PairRest0080
+import PairRest0081
+import PairRest0082
+import PairRest0083
+import PairRest0084
+import PairRest0085
+import PairRest0086
+import PairRest0087
+import PairRest0088
+import PairRest0089
+import PairRest0090
+import PairRest0091
+import PairRest0092
+import PairRest0093
+import PairRest0094
+import PairRest0095
+import PairRest0096
+import PairRest0097
+import PairRest0098
+import PairRest0099
+import PairRest0100
+import PairRest0101
+import PairRest0102
+import PairRest0103
+import PairRest0104
+import PairRest0105
+import PairRest0106
+import PairRest0107
+import PairRest0108
+import PairRest0109
+import PairRest0110
+import PairRest0111
+import PairRest0112
+import PairRest0113
+import PairRest0114
+import PairRest0115
+import PairRest0116
+import PairRest0117
+import PairRest0118
+import PairRest0119
+import PairRest0120
+import PairRest0121
+import PairRest0122
+import PairRest0123
+import PairRest0124
+import PairRest0125
+import PairRest0126
+import PairRest0127
+import PairRest0128
+import PairRest0129
+import PairRest0130
+import PairRest0269
+import PairRest0270
+import ProfileInterval
+import RouteD03From0290At0028
+import RouteD03From0290At0029
+import RouteFinish
+
+namespace Halfspace.ThreeLists.InputStates03D0290To0418Rows13
+open Three Three.Blocks Route
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 65536
+
+theorem r384 : Sweep.Done Sweep.States03D0290To0418.input384 := by
+  apply Route.RouteD03From0290At0028.rows1
+  refine Route.take (EdgeAt0800.checked806) ?_
+  refine Route.take (Route.pick Route.PairRest0124.rows40 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0129.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0123.rows8 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0128.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0121.rows40 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0126.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0119.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0125.rows40 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0117.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0124.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0115.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0122.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0113.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0121.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0126.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0111.rows36 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0119.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0125.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0108.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0117.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0123.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0106.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0115.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0122.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0103.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0113.rows8 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0120.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0100.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0110.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0118.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0098.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0108.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0116.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0123.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0095.rows8 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0105.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0114.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0121.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0092.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0102.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0112.rows40 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0120.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0089.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0100.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0110.rows8 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0118.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0086.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0097.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0107.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0116.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0083.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0094.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0104.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0114.rows8 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0080.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0091.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0102.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0111.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0119.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0077.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0088.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0099.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0109.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0117.rows48 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0074.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0085.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0096.rows36 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0106.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0115.rows48 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0071.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0082.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0093.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0104.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0113.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0068.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0079.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0090.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0101.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0111.rows8 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0076.rows36 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0087.rows48 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0098.rows40 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0108.rows48 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0073.rows48 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0084.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0095.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0106.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0114.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0081.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0092.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0103.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0112.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0078.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0089.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0100.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0110.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0086.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0097.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0107.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0094.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0105.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0102.rows52 (by decide +kernel)) ?_
+  refine Route.take (Recovered.sound (p := [(2,36),(1,240)]) (l := 35) (r := 45) (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0269.rows12 (by decide +kernel)) ?_
+  refine Route.take (Recovered.sound (p := [(2,37),(1,236)]) (l := 35) (r := 45) (by decide +kernel)) ?_
+  exact Route.empty
+
+theorem r386 : Sweep.Done Sweep.States03D0290To0418.input386 := by
+  apply Route.RouteD03From0290At0028.rows2
+  refine Route.take (Route.pick Route.PairRest0125.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0129.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0123.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0128.rows48 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0122.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0127.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0120.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0126.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0118.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0124.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0117.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0123.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0114.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0121.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0127.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0112.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0120.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0125.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0110.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0118.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0124.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0107.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0116.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0122.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0105.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0114.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0121.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0102.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0111.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0119.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0099.rows36 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0109.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0117.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0124.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0096.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0106.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0115.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0122.rows40 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0093.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0104.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0113.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0120.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0090.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0101.rows40 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0111.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0119.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0087.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0098.rows48 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0108.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0117.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0084.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0095.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0106.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0115.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0081.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0092.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0103.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0113.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0120.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0078.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0089.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0100.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0110.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0118.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0075.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0086.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0097.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0108.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0116.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0073.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0083.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0095.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0105.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0114.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0070.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0080.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0092.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0102.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0112.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0077.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0089.rows8 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0099.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0109.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0075.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0086.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0097.rows8 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0107.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0116.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0083.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0094.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0104.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0113.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0080.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0091.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0102.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0111.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0088.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0099.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0109.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0096.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0106.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0104.rows4 (by decide +kernel)) ?_
+  refine Route.take (Recovered.sound (p := [(2,36),(1,242)]) (l := 35) (r := 45) (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0269.rows52 (by decide +kernel)) ?_
+  refine Route.take (Recovered.sound (p := [(2,37),(1,238)]) (l := 35) (r := 45) (by decide +kernel)) ?_
+  exact Route.empty
+
+theorem r388 : Sweep.Done Sweep.States03D0290To0418.input388 := by
+  apply Route.RouteD03From0290At0029.rows0
+  refine Route.take (EdgeAt0808.checked808) ?_
+  refine Route.take (Route.pick Route.PairRest0125.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0130.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0124.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0129.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0123.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0128.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0121.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0126.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0119.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0125.rows40 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0118.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0124.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0115.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0122.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0127.rows48 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0113.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0121.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0126.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0111.rows36 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0119.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0125.rows8 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0109.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0117.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0123.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0106.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0115.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0122.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0103.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0113.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0120.rows48 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0100.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0110.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0118.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0124.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0098.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0108.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0116.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0123.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0095.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0105.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0114.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0121.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0092.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0102.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0112.rows40 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0120.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0089.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0100.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0110.rows8 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0118.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0086.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0097.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0107.rows48 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0116.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0083.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0094.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0104.rows76 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0114.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0121.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0080.rows20 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0091.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0102.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0111.rows68 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0119.rows40 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0077.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0088.rows24 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0099.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0109.rows36 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0117.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0074.rows36 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0085.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0096.rows40 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0106.rows72 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0115.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0071.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0082.rows28 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0093.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0104.rows16 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0113.rows36 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0079.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0090.rows48 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0101.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0111.rows12 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0076.rows36 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0087.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0098.rows44 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0108.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0117.rows4 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0084.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0095.rows52 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0106.rows8 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0115.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0081.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0092.rows56 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0103.rows32 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0112.rows64 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0089.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0100.rows48 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0110.rows36 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0097.rows60 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0108.rows0 (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0105.rows32 (by decide +kernel)) ?_
+  refine Route.take (Recovered.sound (p := [(2,36),(1,244)]) (l := 36) (r := 46) (by decide +kernel)) ?_
+  refine Route.take (Route.pick Route.PairRest0270.rows12 (by decide +kernel)) ?_
+  refine Route.take (Recovered.sound (p := [(2,37),(1,240)]) (l := 36) (r := 46) (by decide +kernel)) ?_
+  exact Route.empty
+
+#print axioms r388
+end Halfspace.ThreeLists.InputStates03D0290To0418Rows13

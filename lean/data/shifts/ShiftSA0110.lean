@@ -1,0 +1,361 @@
+import ShiftSlices
+
+namespace Halfspace.ThreeLists.Slices.ShiftSA0110
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 65536
+
+private theorem row0p0 : segment 1300000 604 604 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row0p100 : segment 1300000 604 604 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row0p200 : segment 1300000 604 604 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row0p300 : segment 1300000 604 604 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row0p400 : segment 1300000 604 604 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row0p500 : segment 1300000 604 604 false false 500 100 = 1096429094 := by decide +kernel
+private theorem row0p600 : segment 1300000 604 604 false false 600 100 = 598954501 := by decide +kernel
+private theorem row0p700 : segment 1300000 604 604 false false 700 100 = 333736477 := by decide +kernel
+def row0 := point 1300000 604 604 false false 542864589
+theorem row0OK : Safe row0 := by
+  have acc := start row0p0
+  have acc := extend acc row0p100
+  have acc := extend acc row0p200
+  have acc := extend acc row0p300
+  have acc := extend acc row0p400
+  have acc := extend acc row0p500
+  have acc := extend acc row0p600
+  have acc := extend acc row0p700
+  exact singleton (v := 108572917697) acc (by decide +kernel)
+
+private theorem row1p0 : segment 1300000 605 605 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row1p100 : segment 1300000 605 605 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row1p200 : segment 1300000 605 605 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row1p300 : segment 1300000 605 605 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row1p400 : segment 1300000 605 605 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row1p500 : segment 1300000 605 605 false false 500 100 = 1098775923 := by decide +kernel
+private theorem row1p600 : segment 1300000 605 605 false false 600 100 = 605150819 := by decide +kernel
+private theorem row1p700 : segment 1300000 605 605 false false 700 100 = 337590821 := by decide +kernel
+def row1 := point 1300000 605 605 false false 542926576
+theorem row1OK : Safe row1 := by
+  have acc := start row1p0
+  have acc := extend acc row1p100
+  have acc := extend acc row1p200
+  have acc := extend acc row1p300
+  have acc := extend acc row1p400
+  have acc := extend acc row1p500
+  have acc := extend acc row1p600
+  have acc := extend acc row1p700
+  exact singleton (v := 108585315188) acc (by decide +kernel)
+
+private theorem row2p0 : segment 1300000 607 607 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row2p100 : segment 1300000 607 607 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row2p200 : segment 1300000 607 607 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row2p300 : segment 1300000 607 607 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row2p400 : segment 1300000 607 607 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row2p500 : segment 1300000 607 607 false false 500 100 = 1103667768 := by decide +kernel
+private theorem row2p600 : segment 1300000 607 607 false false 600 100 = 617715714 := by decide +kernel
+private theorem row2p700 : segment 1300000 607 607 false false 700 100 = 345421572 := by decide +kernel
+def row2 := point 1300000 607 607 false false 543053014
+theorem row2OK : Safe row2 := by
+  have acc := start row2p0
+  have acc := extend acc row2p100
+  have acc := extend acc row2p200
+  have acc := extend acc row2p300
+  have acc := extend acc row2p400
+  have acc := extend acc row2p500
+  have acc := extend acc row2p600
+  have acc := extend acc row2p700
+  exact singleton (v := 108610602679) acc (by decide +kernel)
+
+private theorem row3p0 : segment 1300000 609 609 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row3p100 : segment 1300000 609 609 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row3p200 : segment 1300000 609 609 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row3p300 : segment 1300000 609 609 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row3p400 : segment 1300000 609 609 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row3p500 : segment 1300000 609 609 false false 500 100 = 1108867258 := by decide +kernel
+private theorem row3p600 : segment 1300000 609 609 false false 600 100 = 630516717 := by decide +kernel
+private theorem row3p700 : segment 1300000 609 609 false false 700 100 = 353419436 := by decide +kernel
+def row3 := point 1300000 609 609 false false 543183006
+theorem row3OK : Safe row3 := by
+  have acc := start row3p0
+  have acc := extend acc row3p100
+  have acc := extend acc row3p200
+  have acc := extend acc row3p300
+  have acc := extend acc row3p400
+  have acc := extend acc row3p500
+  have acc := extend acc row3p600
+  have acc := extend acc row3p700
+  exact singleton (v := 108636601036) acc (by decide +kernel)
+
+private theorem row4p0 : segment 1300000 610 610 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row4p100 : segment 1300000 610 610 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row4p200 : segment 1300000 610 610 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row4p300 : segment 1300000 610 610 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row4p400 : segment 1300000 610 610 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row4p500 : segment 1300000 610 610 false false 500 100 = 1111577222 := by decide +kernel
+private theorem row4p600 : segment 1300000 610 610 false false 600 100 = 637005732 := by decide +kernel
+private theorem row4p700 : segment 1300000 610 610 false false 700 100 = 357481395 := by decide +kernel
+def row4 := point 1300000 610 610 false false 543249310
+theorem row4OK : Safe row4 := by
+  have acc := start row4p0
+  have acc := extend acc row4p100
+  have acc := extend acc row4p200
+  have acc := extend acc row4p300
+  have acc := extend acc row4p400
+  have acc := extend acc row4p500
+  have acc := extend acc row4p600
+  have acc := extend acc row4p700
+  exact singleton (v := 108649861974) acc (by decide +kernel)
+
+private theorem row5p0 : segment 1300000 611 611 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row5p100 : segment 1300000 611 611 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row5p200 : segment 1300000 611 611 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row5p300 : segment 1300000 611 611 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row5p400 : segment 1300000 611 611 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row5p500 : segment 1300000 611 611 false false 500 100 = 1114357254 := by decide +kernel
+private theorem row5p600 : segment 1300000 611 611 false false 600 100 = 643557782 := by decide +kernel
+private theorem row5p700 : segment 1300000 611 611 false false 700 100 = 361587682 := by decide +kernel
+def row5 := point 1300000 611 611 false false 543316502
+theorem row5OK : Safe row5 := by
+  have acc := start row5p0
+  have acc := extend acc row5p100
+  have acc := extend acc row5p200
+  have acc := extend acc row5p300
+  have acc := extend acc row5p400
+  have acc := extend acc row5p500
+  have acc := extend acc row5p600
+  have acc := extend acc row5p700
+  exact singleton (v := 108663300343) acc (by decide +kernel)
+
+private theorem row6p0 : segment 1300000 613 613 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row6p100 : segment 1300000 613 613 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row6p200 : segment 1300000 613 613 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row6p300 : segment 1300000 613 613 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row6p400 : segment 1300000 613 613 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row6p500 : segment 1300000 613 613 false false 500 100 = 1120177117 := by decide +kernel
+private theorem row6p600 : segment 1300000 613 613 false false 600 100 = 656837808 := by decide +kernel
+private theorem row6p700 : segment 1300000 613 613 false false 700 100 = 369926908 := by decide +kernel
+def row6 := point 1300000 613 613 false false 543453698
+theorem row6OK : Safe row6 := by
+  have acc := start row6p0
+  have acc := extend acc row6p100
+  have acc := extend acc row6p200
+  have acc := extend acc row6p300
+  have acc := extend acc row6p400
+  have acc := extend acc row6p500
+  have acc := extend acc row6p600
+  have acc := extend acc row6p700
+  exact singleton (v := 108690739458) acc (by decide +kernel)
+
+private theorem row7p0 : segment 1300000 614 614 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row7p100 : segment 1300000 614 614 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row7p200 : segment 1300000 614 614 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row7p300 : segment 1300000 614 614 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row7p400 : segment 1300000 614 614 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row7p500 : segment 1300000 614 614 false false 500 100 = 1123193759 := by decide +kernel
+private theorem row7p600 : segment 1300000 614 614 false false 600 100 = 663566661 := by decide +kernel
+private theorem row7p700 : segment 1300000 614 614 false false 700 100 = 374160614 := by decide +kernel
+def row7 := point 1300000 614 614 false false 543523594
+theorem row7OK : Safe row7 := by
+  have acc := start row7p0
+  have acc := extend acc row7p100
+  have acc := extend acc row7p200
+  have acc := extend acc row7p300
+  have acc := extend acc row7p400
+  have acc := extend acc row7p500
+  have acc := extend acc row7p600
+  have acc := extend acc row7p700
+  exact singleton (v := 108704718659) acc (by decide +kernel)
+
+private theorem row8p0 : segment 1300000 616 616 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row8p100 : segment 1300000 616 616 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row8p200 : segment 1300000 616 616 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row8p300 : segment 1300000 616 616 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row8p400 : segment 1300000 616 616 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row8p500 : segment 1300000 616 616 false false 500 100 = 1129485234 := by decide +kernel
+private theorem row8p600 : segment 1300000 616 616 false false 600 100 = 677214861 := by decide +kernel
+private theorem row8p700 : segment 1300000 616 616 false false 700 100 = 382763758 := by decide +kernel
+def row8 := point 1300000 616 616 false false 543666308
+theorem row8OK : Safe row8 := by
+  have acc := start row8p0
+  have acc := extend acc row8p100
+  have acc := extend acc row8p200
+  have acc := extend acc row8p300
+  have acc := extend acc row8p400
+  have acc := extend acc row8p500
+  have acc := extend acc row8p600
+  have acc := extend acc row8p700
+  exact singleton (v := 108733261478) acc (by decide +kernel)
+
+private theorem row9p0 : segment 1300000 618 618 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row9p100 : segment 1300000 618 618 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row9p200 : segment 1300000 618 618 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row9p300 : segment 1300000 618 618 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row9p400 : segment 1300000 618 618 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row9p500 : segment 1300000 618 618 false false 500 100 = 1136089278 := by decide +kernel
+private theorem row9p600 : segment 1300000 618 618 false false 600 100 = 691119785 := by decide +kernel
+private theorem row9p700 : segment 1300000 618 618 false false 700 100 = 391550381 := by decide +kernel
+def row9 := point 1300000 618 618 false false 543812786
+theorem row9OK : Safe row9 := by
+  have acc := start row9p0
+  have acc := extend acc row9p100
+  have acc := extend acc row9p200
+  have acc := extend acc row9p300
+  have acc := extend acc row9p400
+  have acc := extend acc row9p500
+  have acc := extend acc row9p600
+  have acc := extend acc row9p700
+  exact singleton (v := 108762557069) acc (by decide +kernel)
+
+private theorem row10p0 : segment 1300000 619 619 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row10p100 : segment 1300000 619 619 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row10p200 : segment 1300000 619 619 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row10p300 : segment 1300000 619 619 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row10p400 : segment 1300000 619 619 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row10p500 : segment 1300000 619 619 false false 500 100 = 1139529994 := by decide +kernel
+private theorem row10p600 : segment 1300000 619 619 false false 600 100 = 698160688 := by decide +kernel
+private theorem row10p700 : segment 1300000 619 619 false false 700 100 = 396008733 := by decide +kernel
+def row10 := point 1300000 619 619 false false 543887486
+theorem row10OK : Safe row10 := by
+  have acc := start row10p0
+  have acc := extend acc row10p100
+  have acc := extend acc row10p200
+  have acc := extend acc row10p300
+  have acc := extend acc row10p400
+  have acc := extend acc row10p500
+  have acc := extend acc row10p600
+  have acc := extend acc row10p700
+  exact singleton (v := 108777497040) acc (by decide +kernel)
+
+private theorem row11p0 : segment 1300000 621 621 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row11p100 : segment 1300000 621 621 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row11p200 : segment 1300000 621 621 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row11p300 : segment 1300000 621 621 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row11p400 : segment 1300000 621 621 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row11p500 : segment 1300000 621 621 false false 500 100 = 1146642587 := by decide +kernel
+private theorem row11p600 : segment 1300000 621 621 false false 600 100 = 712449062 := by decide +kernel
+private theorem row11p700 : segment 1300000 621 621 false false 700 100 = 405072144 := by decide +kernel
+def row11 := point 1300000 621 621 false false 544039808
+theorem row11OK : Safe row11 := by
+  have acc := start row11p0
+  have acc := extend acc row11p100
+  have acc := extend acc row11p200
+  have acc := extend acc row11p300
+  have acc := extend acc row11p400
+  have acc := extend acc row11p500
+  have acc := extend acc row11p600
+  have acc := extend acc row11p700
+  exact singleton (v := 108807961418) acc (by decide +kernel)
+
+private theorem row12p0 : segment 1300000 622 622 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row12p100 : segment 1300000 622 622 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row12p200 : segment 1300000 622 622 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row12p300 : segment 1300000 622 622 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row12p400 : segment 1300000 622 622 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row12p500 : segment 1300000 622 622 false false 500 100 = 1150335181 := by decide +kernel
+private theorem row12p600 : segment 1300000 622 622 false false 600 100 = 719689405 := by decide +kernel
+private theorem row12p700 : segment 1300000 622 622 false false 700 100 = 409673721 := by decide +kernel
+def row12 := point 1300000 622 622 false false 544117480
+theorem row12OK : Safe row12 := by
+  have acc := start row12p0
+  have acc := extend acc row12p100
+  have acc := extend acc row12p200
+  have acc := extend acc row12p300
+  have acc := extend acc row12p400
+  have acc := extend acc row12p500
+  have acc := extend acc row12p600
+  have acc := extend acc row12p700
+  exact singleton (v := 108823495932) acc (by decide +kernel)
+
+private theorem row13p0 : segment 1300000 623 623 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row13p100 : segment 1300000 623 623 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row13p200 : segment 1300000 623 623 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row13p300 : segment 1300000 623 623 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row13p400 : segment 1300000 623 623 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row13p500 : segment 1300000 623 623 false false 500 100 = 1154113042 := by decide +kernel
+private theorem row13p600 : segment 1300000 623 623 false false 600 100 = 726993568 := by decide +kernel
+private theorem row13p700 : segment 1300000 623 623 false false 700 100 = 414321959 := by decide +kernel
+def row13 := point 1300000 623 623 false false 544196131
+theorem row13OK : Safe row13 := by
+  have acc := start row13p0
+  have acc := extend acc row13p100
+  have acc := extend acc row13p200
+  have acc := extend acc row13p300
+  have acc := extend acc row13p400
+  have acc := extend acc row13p500
+  have acc := extend acc row13p600
+  have acc := extend acc row13p700
+  exact singleton (v := 108839226194) acc (by decide +kernel)
+
+private theorem row14p0 : segment 1300000 624 624 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row14p100 : segment 1300000 624 624 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row14p200 : segment 1300000 624 624 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row14p300 : segment 1300000 624 624 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row14p400 : segment 1300000 624 624 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row14p500 : segment 1300000 624 624 false false 500 100 = 1157968699 := by decide +kernel
+private theorem row14p600 : segment 1300000 624 624 false false 600 100 = 734367728 := by decide +kernel
+private theorem row14p700 : segment 1300000 624 624 false false 700 100 = 419020316 := by decide +kernel
+def row14 := point 1300000 624 624 false false 544275772
+theorem row14OK : Safe row14 := by
+  have acc := start row14p0
+  have acc := extend acc row14p100
+  have acc := extend acc row14p200
+  have acc := extend acc row14p300
+  have acc := extend acc row14p400
+  have acc := extend acc row14p500
+  have acc := extend acc row14p600
+  have acc := extend acc row14p700
+  exact singleton (v := 108855154368) acc (by decide +kernel)
+
+private theorem row15p0 : segment 1300000 625 625 false false 0 100 = 41256489481 := by decide +kernel
+private theorem row15p100 : segment 1300000 625 625 false false 100 100 = 32336427149 := by decide +kernel
+private theorem row15p200 : segment 1300000 625 625 false false 200 100 = 19840263012 := by decide +kernel
+private theorem row15p300 : segment 1300000 625 625 false false 300 100 = 9528703587 := by decide +kernel
+private theorem row15p400 : segment 1300000 625 625 false false 400 100 = 3581914396 := by decide +kernel
+private theorem row15p500 : segment 1300000 625 625 false false 500 100 = 1161919381 := by decide +kernel
+private theorem row15p600 : segment 1300000 625 625 false false 600 100 = 741806747 := by decide +kernel
+private theorem row15p700 : segment 1300000 625 625 false false 700 100 = 423766226 := by decide +kernel
+def row15 := point 1300000 625 625 false false 544356450
+theorem row15OK : Safe row15 := by
+  have acc := start row15p0
+  have acc := extend acc row15p100
+  have acc := extend acc row15p200
+  have acc := extend acc row15p300
+  have acc := extend acc row15p400
+  have acc := extend acc row15p500
+  have acc := extend acc row15p600
+  have acc := extend acc row15p700
+  exact singleton (v := 108871289979) acc (by decide +kernel)
+
+def c320 := branch (fun _ h _ => decide (h < 605)) row0 row1
+theorem c320OK : Safe c320 := separate (fun _ h _ => decide (h < 605)) row0OK row1OK
+def c322 := branch (fun _ h _ => decide (h < 609)) row2 row3
+theorem c322OK : Safe c322 := separate (fun _ h _ => decide (h < 609)) row2OK row3OK
+def c324 := branch (fun _ h _ => decide (h < 607)) c320 c322
+theorem c324OK : Safe c324 := separate (fun _ h _ => decide (h < 607)) c320OK c322OK
+def c326 := branch (fun _ h _ => decide (h < 611)) row4 row5
+theorem c326OK : Safe c326 := separate (fun _ h _ => decide (h < 611)) row4OK row5OK
+def c328 := branch (fun _ h _ => decide (h < 614)) row6 row7
+theorem c328OK : Safe c328 := separate (fun _ h _ => decide (h < 614)) row6OK row7OK
+def c330 := branch (fun _ h _ => decide (h < 613)) c326 c328
+theorem c330OK : Safe c330 := separate (fun _ h _ => decide (h < 613)) c326OK c328OK
+def c332 := branch (fun _ h _ => decide (h < 610)) c324 c330
+theorem c332OK : Safe c332 := separate (fun _ h _ => decide (h < 610)) c324OK c330OK
+def c334 := branch (fun _ h _ => decide (h < 618)) row8 row9
+theorem c334OK : Safe c334 := separate (fun _ h _ => decide (h < 618)) row8OK row9OK
+def c336 := branch (fun _ h _ => decide (h < 621)) row10 row11
+theorem c336OK : Safe c336 := separate (fun _ h _ => decide (h < 621)) row10OK row11OK
+def c338 := branch (fun _ h _ => decide (h < 619)) c334 c336
+theorem c338OK : Safe c338 := separate (fun _ h _ => decide (h < 619)) c334OK c336OK
+def c340 := branch (fun _ h _ => decide (h < 623)) row12 row13
+theorem c340OK : Safe c340 := separate (fun _ h _ => decide (h < 623)) row12OK row13OK
+def c342 := branch (fun _ h _ => decide (h < 625)) row14 row15
+theorem c342OK : Safe c342 := separate (fun _ h _ => decide (h < 625)) row14OK row15OK
+def c344 := branch (fun _ h _ => decide (h < 624)) c340 c342
+theorem c344OK : Safe c344 := separate (fun _ h _ => decide (h < 624)) c340OK c342OK
+def c346 := branch (fun _ h _ => decide (h < 622)) c338 c344
+theorem c346OK : Safe c346 := separate (fun _ h _ => decide (h < 622)) c338OK c344OK
+def c348 := branch (fun _ h _ => decide (h < 616)) c332 c346
+theorem c348OK : Safe c348 := separate (fun _ h _ => decide (h < 616)) c332OK c346OK
+def centers := c348
+theorem centersOK : Safe centers := c348OK
+
+end Halfspace.ThreeLists.Slices.ShiftSA0110

@@ -1,0 +1,14 @@
+import InputStates02D1960To2000Rows0
+import RouteFinish
+import States02D1960To2000
+
+namespace Halfspace.ThreeLists.InputStates02D1960To2000
+open Three Three.Blocks Route
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 65536
+
+theorem checked : Sweep.Range 2 1960 2000 :=
+  Sweep.States02D1960To2000.covered InputStates02D1960To2000Rows0.r1960 InputStates02D1960To2000Rows0.r1962 InputStates02D1960To2000Rows0.r1964 InputStates02D1960To2000Rows0.r1966 InputStates02D1960To2000Rows0.r1968 InputStates02D1960To2000Rows0.r1970 InputStates02D1960To2000Rows0.r1972 InputStates02D1960To2000Rows0.r1974 InputStates02D1960To2000Rows0.r1976 InputStates02D1960To2000Rows0.r1978 InputStates02D1960To2000Rows0.r1980 InputStates02D1960To2000Rows0.r1982 InputStates02D1960To2000Rows0.r1984 InputStates02D1960To2000Rows0.r1986 InputStates02D1960To2000Rows0.r1988 InputStates02D1960To2000Rows0.r1990 InputStates02D1960To2000Rows0.r1992 InputStates02D1960To2000Rows0.r1994 InputStates02D1960To2000Rows0.r1996 InputStates02D1960To2000Rows0.r1998
+#print axioms checked
+end Halfspace.ThreeLists.InputStates02D1960To2000

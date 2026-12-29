@@ -1,0 +1,149 @@
+import MatchEnds
+import MatchRestGridProof
+import ProfilePack
+
+namespace Halfspace.ThreeLists.Route.MatchSmall0030
+open Halfspace.ThreeLists.Slices
+set_option maxHeartbeats 0
+set_option maxRecDepth 65536
+set_option Elab.async false
+
+private def endpoints0 : Nat := 0x6aa4e731a66540c5bd70000000000000000000006dbfb96192bfd0bcc0706f0084a188ed90b841f00000000000000000000070e035c1754780af45000000000000000000000071dd7d9161a210a6480072051c3157cf70a1c980000000000000000000007337cda1442a4098cc907395d3e13a57b0944e100000000000000000000000000000000000000000735633111cdf5086d2a000000000000000000000720ed3910939707dd5a000000000000000000000000000000000000000006e8e3f40ebc1b0705a30000000000000000000006b410ba0d81bd0675d306957eab0ce48f062dec000000000000000000000650f0670baa35059e1c000000000000000000000000000000000000000005dac9ab09d2b504c66500000000000000000000000000000000000000000557adaa07fb1b03eead000000000000000000000000000000000000000004cdd1ff0623840316f60000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+private theorem endpoints0from0 : covers (MatchEnds.ok endpoints0) 0 16 = true := by decide +kernel
+private theorem endpoints0from16 : covers (MatchEnds.ok endpoints0) 16 16 = true := by decide +kernel
+private theorem endpoints0from32 : covers (MatchEnds.ok endpoints0) 32 16 = true := by decide +kernel
+private theorem endpoints0from48 : covers (MatchEnds.ok endpoints0) 48 208 = true := by decide +kernel
+private theorem endpoints0OK : covers (MatchEnds.ok endpoints0) 0 256 = true := by
+  have acc := endpoints0from0
+  have acc := covers_add acc endpoints0from16
+  have acc := covers_add acc endpoints0from32
+  have acc := covers_add acc endpoints0from48
+  exact acc
+theorem rows0 : Sweep.Done (decode 1 0x100000415802) :=
+  match_sound (tail := []) (ws := [some (⟨70,83862043272,46632303,58870754750,74473727⟩,1831945001,1000000)]) (MatchEnds.valid (w := endpoints0) 18849561141593 endpoints0OK) (by decide +kernel) Route.empty
+private def endpoints1 : Nat := 0x668c0531b537a0ca3be00000000000000000000000000000000000000000000000000000000000006caee3d18d7880b841f0000000000000000000006ecb0361799840af45000000000000000000000000000000000000000000704d72515bc8f0a1c98000000000000000000000717c176147e9a098cc9071f7a0413dfa10944e100000000000000000000072419e412a19e08b5120720f2eb1202a7086d2a00000000000000000000070ff02a10c4a707dd5a000000000000000000000000000000000000000006dca0130ee7b70705a30000000000000000000000000000000000000000068d40b40d0ab7062dec00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+private theorem endpoints1from0 : covers (MatchEnds.ok endpoints1) 0 16 = true := by decide +kernel
+private theorem endpoints1from16 : covers (MatchEnds.ok endpoints1) 16 16 = true := by decide +kernel
+private theorem endpoints1from32 : covers (MatchEnds.ok endpoints1) 32 16 = true := by decide +kernel
+private theorem endpoints1from48 : covers (MatchEnds.ok endpoints1) 48 208 = true := by decide +kernel
+private theorem endpoints1OK : covers (MatchEnds.ok endpoints1) 0 256 = true := by
+  have acc := endpoints1from0
+  have acc := covers_add acc endpoints1from16
+  have acc := covers_add acc endpoints1from32
+  have acc := covers_add acc endpoints1from48
+  exact acc
+theorem rows1 : Sweep.Done (decode 1 0x100000416002) :=
+  match_sound (tail := []) (ws := [some (⟨70,83044906701,45259862,58294210894,72375954⟩,1822767388,1000000)]) (MatchEnds.valid (w := endpoints1) 18849561141593 endpoints1OK) (by decide +kernel) Route.empty
+private def endpoints2 : Nat := 0x6577b921b01b70c5bd700000000000000000000068ed72819c0250bcc0706a66e16191f650b841f0000000000000000000000000000000000000000000000000000000000000000000000000000000006e99dbd15fb700a1c9800000000000000000000000000000000000000000705d8f914191e0944e100000000000000000000070e0a9d12d78308b512070ca4561236c0086d2a0000000000000000000000000000000000000000000000000000000000000000000000000000000006d05e4a0f12d50705a300000000000000000000000000000000000000000684fc940d3071062dec00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+private theorem endpoints2from0 : covers (MatchEnds.ok endpoints2) 0 16 = true := by decide +kernel
+private theorem endpoints2from16 : covers (MatchEnds.ok endpoints2) 16 16 = true := by decide +kernel
+private theorem endpoints2from32 : covers (MatchEnds.ok endpoints2) 32 16 = true := by decide +kernel
+private theorem endpoints2from48 : covers (MatchEnds.ok endpoints2) 48 208 = true := by decide +kernel
+private theorem endpoints2OK : covers (MatchEnds.ok endpoints2) 0 256 = true := by
+  have acc := endpoints2from0
+  have acc := covers_add acc endpoints2from16
+  have acc := covers_add acc endpoints2from32
+  have acc := covers_add acc endpoints2from48
+  exact acc
+theorem rows2 : Sweep.Done (decode 1 0x100000416802) :=
+  match_sound (tail := []) (ws := [some (⟨70,82248061439,43950720,57732080380,70374847⟩,1895525035,1000000)]) (MatchEnds.valid (w := endpoints2) 18849561141593 endpoints2OK) (by decide +kernel) Route.empty
+private def endpoints3 : Nat := 0x631ed7b1b4e1c0c5bd70000000000000000000000000000000000000000068288761966760b841f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006ec7aa21451f80944e10000000000000000000006f82710130cd008b51206f87806126a46086d2a0000000000000000000000000000000000000000000000000000000000000000000000000000000006c41f990f3d790705a30000000000000000000000000000000000000000067cb2e70d55c1062dec00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+private theorem endpoints3from0 : covers (MatchEnds.ok endpoints3) 0 16 = true := by decide +kernel
+private theorem endpoints3from16 : covers (MatchEnds.ok endpoints3) 16 16 = true := by decide +kernel
+private theorem endpoints3from32 : covers (MatchEnds.ok endpoints3) 32 16 = true := by decide +kernel
+private theorem endpoints3from48 : covers (MatchEnds.ok endpoints3) 48 208 = true := by decide +kernel
+private theorem endpoints3OK : covers (MatchEnds.ok endpoints3) 0 256 = true := by
+  have acc := endpoints3from0
+  have acc := covers_add acc endpoints3from16
+  have acc := covers_add acc endpoints3from32
+  have acc := covers_add acc endpoints3from48
+  exact acc
+theorem rows3 : Sweep.Done (decode 1 0x100000417002) :=
+  match_sound (tail := []) (ws := [some (⟨70,81477108837,42706975,57188253792,68464284⟩,1887358455,1000000)]) (MatchEnds.valid (w := endpoints3) 18849561141593 endpoints3OK) (by decide +kernel) Route.empty
+private def endpoints4 : Nat := 0x65f3cf719acc20b841f00000000000000000000068b67a91864150af450000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006d35ecd148a360944e1000000000000000000000000000000000000000006e46ec5129d3e086d2a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+private theorem endpoints4from0 : covers (MatchEnds.ok endpoints4) 0 16 = true := by decide +kernel
+private theorem endpoints4from16 : covers (MatchEnds.ok endpoints4) 16 16 = true := by decide +kernel
+private theorem endpoints4from32 : covers (MatchEnds.ok endpoints4) 32 16 = true := by decide +kernel
+private theorem endpoints4from48 : covers (MatchEnds.ok endpoints4) 48 208 = true := by decide +kernel
+private theorem endpoints4OK : covers (MatchEnds.ok endpoints4) 0 256 = true := by
+  have acc := endpoints4from0
+  have acc := covers_add acc endpoints4from16
+  have acc := covers_add acc endpoints4from32
+  have acc := covers_add acc endpoints4from48
+  exact acc
+theorem rows4 : Sweep.Done (decode 1 0x100000417802) :=
+  match_sound (tail := []) (ws := [some (⟨70,80724704051,41518514,56657595517,66638630⟩,1954598238,1000000)]) (MatchEnds.valid (w := endpoints4) 18849561141593 endpoints4OK) (by decide +kernel) Route.empty
+private def endpoints5 : Nat := 0x6d08a0712cfab086d2a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+private theorem endpoints5from0 : covers (MatchEnds.ok endpoints5) 0 16 = true := by decide +kernel
+private theorem endpoints5from16 : covers (MatchEnds.ok endpoints5) 16 16 = true := by decide +kernel
+private theorem endpoints5from32 : covers (MatchEnds.ok endpoints5) 32 224 = true := by decide +kernel
+private theorem endpoints5OK : covers (MatchEnds.ok endpoints5) 0 256 = true := by
+  have acc := endpoints5from0
+  have acc := covers_add acc endpoints5from16
+  have acc := covers_add acc endpoints5from32
+  exact acc
+theorem rows5 : Sweep.Done (decode 1 0x100000418002) :=
+  match_sound (tail := []) (ws := [some (⟨70,79995712237,40387082,56143485521,64892696⟩,1947300031,1000000)]) (MatchEnds.valid (w := endpoints5) 18849561141593 endpoints5OK) (by decide +kernel) Route.empty
+private def endpoints6 : Nat := 0x6bcc9d2130193086d2a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+private theorem endpoints6from0 : covers (MatchEnds.ok endpoints6) 0 16 = true := by decide +kernel
+private theorem endpoints6from16 : covers (MatchEnds.ok endpoints6) 16 16 = true := by decide +kernel
+private theorem endpoints6from32 : covers (MatchEnds.ok endpoints6) 32 224 = true := by decide +kernel
+private theorem endpoints6OK : covers (MatchEnds.ok endpoints6) 0 256 = true := by
+  have acc := endpoints6from0
+  have acc := covers_add acc endpoints6from16
+  have acc := covers_add acc endpoints6from32
+  exact acc
+theorem rows6 : Sweep.Done (decode 1 0x100000418802) :=
+  match_sound (tail := []) (ws := [some (⟨70,79283728279,39304186,55641444843,63221692⟩,2009629043,1000000)]) (MatchEnds.valid (w := endpoints6) 18849561141593 endpoints6OK) (by decide +kernel) Route.empty
+theorem rows7 : Sweep.Done (decode 1 0x100000419002) :=
+  match_sound (tail := []) (ws := [some (⟨70,78593000678,38271287,55154425635,61621191⟩,2003081048,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows8 : Sweep.Done (decode 1 0x100000419802) :=
+  match_sound (tail := []) (ws := [some (⟨70,77917912590,37281202,54678499840,60087098⟩,2061020165,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows9 : Sweep.Done (decode 1 0x10000041a002) :=
+  match_sound (tail := []) (ws := [some (⟨70,77262193322,36335163,54216259341,58615618⟩,2055123399,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows10 : Sweep.Done (decode 1 0x10000041a802) :=
+  match_sound (tail := []) (ws := [some (⟨70,76620895284,35427060,53764243859,57203232⟩,2109122166,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows11 : Sweep.Done (decode 1 0x10000041b002) :=
+  match_sound (tail := []) (ws := [some (⟨70,75997307326,34557938,53324739578,55846669⟩,2103793627,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows12 : Sweep.Done (decode 1 0x10000041b802) :=
+  match_sound (tail := []) (ws := [some (⟨70,75387050364,33722568,52894683621,54542889⟩,2154242096,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows13 : Sweep.Done (decode 1 0x10000041c002) :=
+  match_sound (tail := []) (ws := [some (⟨70,74793037159,32921841,52476101101,53289061⟩,2149411397,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows14 : Sweep.Done (decode 1 0x10000041c802) :=
+  match_sound (tail := []) (ws := [some (⟨70,74211377804,32151261,52066271112,52082545⟩,2196649678,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows15 : Sweep.Done (decode 1 0x10000041d002) :=
+  match_sound (tail := []) (ws := [some (⟨70,73644661206,31411590,51666993913,50920880⟩,2192257104,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows16 : Sweep.Done (decode 1 0x10000041d802) :=
+  match_sound (tail := []) (ws := [some (⟨70,73089418482,30698943,51275842957,49801765⟩,2236583076,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows17 : Sweep.Done (decode 1 0x10000041e002) :=
+  match_sound (tail := []) (ws := [some (⟨70,72547959562,30013975,50894424764,48723050⟩,2232577565,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows18 : Sweep.Done (decode 1 0x10000041e802) :=
+  match_sound (tail := []) (ws := [some (⟨70,72017178599,29353312,50520566634,47682722⟩,2274253123,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows19 : Sweep.Done (decode 1 0x10000041f002) :=
+  match_sound (tail := []) (ws := [some (⟨70,71499146754,28717523,50155709248,46678896⟩,2270590876,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows20 : Sweep.Done (decode 1 0x10000041f802) :=
+  match_sound (tail := []) (ws := [some (⟨70,70991072921,28103664,49797900002,45709804⟩,2309847630,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows21 : Sweep.Done (decode 1 0x100000420002) :=
+  match_sound (tail := []) (ws := [some (⟨70,70494817445,27512228,49448433114,44773785⟩,2306490700,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows22 : Sweep.Done (decode 1 0x100000420802) :=
+  match_sound (tail := []) (ws := [some (⟨70,70007866816,26940639,49105550106,43869281⟩,2343533804,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows23 : Sweep.Done (decode 1 0x100000421002) :=
+  match_sound (tail := []) (ws := [some (⟨70,69531897421,26389326,48770417390,42994827⟩,2340449494,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows24 : Sweep.Done (decode 1 0x100000421802) :=
+  match_sound (tail := []) (ws := [some (⟨70,69064636838,25856024,48441445088,42149042⟩,2375461425,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows25 : Sweep.Done (decode 1 0x100000422002) :=
+  match_sound (tail := []) (ws := [some (⟨70,68607603100,25341111,48119689576,41330629⟩,2372621334,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows26 : Sweep.Done (decode 1 0x100000422802) :=
+  match_sound (tail := []) (ws := [some (⟨70,68158733903,24842586,47803707940,40538362⟩,2405765160,1000000)]) MatchEnds.base_valid (by decide +kernel) Route.empty
+theorem rows27 : Sweep.Done (decode 1 0x100000800043) :=
+  match_sound (tail := []) (ws := [some (⟨70,116466071454,127534946,81943737121,193646238⟩,2333986974,1300000)]) MatchRestGridProof.valid (by decide +kernel) Route.empty
+theorem rows28 : Sweep.Done (decode 1 0x100000800047) :=
+  match_sound (tail := []) (ws := [some (⟨70,114241362412,120081544,80366902418,183544263⟩,2513430221,1300000)]) MatchRestGridProof.valid (by decide +kernel) Route.empty
+theorem rows29 : Sweep.Done (decode 1 0x10000080083f) :=
+  match_sound (tail := []) (ws := [some (⟨70,116531878175,127814489,81989019106,193646238⟩,2176578278,1300000)]) MatchRestGridProof.valid (by decide +kernel) Route.empty
+theorem rows30 : Sweep.Done (decode 1 0x100000800843) :=
+  match_sound (tail := []) (ws := [some (⟨70,114300174447,120322584,80407395930,183544263⟩,2363240324,1300000)]) MatchRestGridProof.valid (by decide +kernel) Route.empty
+theorem rows31 : Sweep.Done (decode 1 0x10000080103b) :=
+  match_sound (tail := []) (ws := [some (⟨70,116598235505,128096187,82034680482,193646238⟩,2018233349,1300000)]) MatchRestGridProof.valid (by decide +kernel) Route.empty
+#print axioms rows0
+end Halfspace.ThreeLists.Route.MatchSmall0030

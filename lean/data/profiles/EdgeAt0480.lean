@@ -1,0 +1,34 @@
+import LoneTwo
+import Three.MergeFilter
+
+namespace Halfspace.ThreeLists.EdgeAt0480
+open Three.Blocks
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+theorem checked480 : ProfileWins [(3,4),(2,35)] 0.70 :=
+  Edges.radial.sound (a := ⟨70,91048401680,59601345,64045406138,119602182⟩) (c := (fun x => if x.1.2 = 4 then (0x43f7d20fe502a90fdf480000000 >>> (27*x.2)) &&& 134217727 else if x.1.2 = 35 then (0xf3a53c3d03690b758ee1e9c0124ca7228b8476c9aeb7603da2d168aeb311353d3d2a9801b5d17c2cca0d375b3f271ba7ce9b7cfe4f5065929a0cb2533e7f27a74f9d36d9f938d941a6eae8be1655300369a9e9e915d6621ed168b35d6ec05c23b64994e450f4e00916eb1dc1e81b481e74a78000000 >>> (27*x.2)) &&& 134217727 else 0)) (k := 1157399088521491200) (j := 11432759923200) (d := 98560) (by decide +kernel)
+theorem checked481 : ProfileWins [(4,1),(3,3),(2,34),(1,1)] 0.70 :=
+  Edges.radial.sound (a := ⟨70,90160885380,57978760,63412829934,115637674⟩) (c := (fun x => if x.1.2 = 3 then (0xbebc2017d78400000000 >>> (27*x.2)) &&& 134217727 else if x.1.2 = 34 then (0x1f579b87d976b17972223f052809dd54717b7b563770ee67ef3d7d1e29cca7d14a157c25eebfd3c71a064cbb8282eb788f74101ad1021495e9406b440788f740e0a0bada064cbaff4f1c57c25ee9f452851e29cc9fbcf5f3770ee65eded589dd5470fc14a017972221f65dac1f579b8000000 >>> (27*x.2)) &&& 134217727 else 0)) (k := 1256872122000000000) (j := 5178149380800) (d := 118080) (by decide +kernel)
+theorem checked482 : ProfileWins [(3,3),(2,35),(1,1)] 0.70 :=
+  Edges.radial.sound (a := ⟨70,93161976450,63870108,65547531629,128246104⟩) (c := (fun x => if x.1.2 = 3 then (0xbebc2017d78400000000 >>> (27*x.2)) &&& 134217727 else if x.1.2 = 35 then (0xf3a53c3d03690b758ee1e9c0124ca7228b8476c9aeb7603da2d168aeb311353d3d2a9801b5d17c2cca0d375b3f271ba7ce9b7cfe4f5065929a0cb2533e7f27a74f9d36d9f938d941a6eae8be1655300369a9e9e915d6621ed168b35d6ec05c23b64994e450f4e00916eb1dc1e81b481e74a78000000 >>> (27*x.2)) &&& 134217727 else 0)) (k := 1361270295000000000) (j := 4365235607040) (d := 96096) (by decide +kernel)
+theorem checked483 : ProfileWins [(5,1),(3,3),(2,35)] 0.70 :=
+  Edges.radial.sound (a := ⟨70,87495391574,53150121,61517825123,104967840⟩) (c := (fun x => if x.1.2 = 3 then (0xbebc2017d78400000000 >>> (27*x.2)) &&& 134217727 else if x.1.2 = 35 then (0xf3a53c3d03690b758ee1e9c0124ca7228b8476c9aeb7603da2d168aeb311353d3d2a9801b5d17c2cca0d375b3f271ba7ce9b7cfe4f5065929a0cb2533e7f27a74f9d36d9f938d941a6eae8be1655300369a9e9e915d6621ed168b35d6ec05c23b64994e450f4e00916eb1dc1e81b481e74a78000000 >>> (27*x.2)) &&& 134217727 else 0)) (k := 1361270295000000000) (j := 3563457638400) (d := 109824) (by decide +kernel)
+theorem checked484 : ProfileWins [(5,1),(3,1),(2,37)] 0.70 :=
+  Merge.sound (a := ⟨86,89783768571,57505952,77575155649,139733788⟩) (c := (fun x => if x.1.2 = 38 then (0x1c12ed0707469151d7e238632d48d2b7b9534afe318d21a716c5acff922fa38c22f4e51646ab1fe15734fceb20ebb56b6c830e582445e86d7740bd9fa854e02b02f67e9e86d7739609116b6c830c83aed5734fceaac7f854e516468e308bcff922f9c5b16b318d21a54d2bf88d2b7b8e18cb5151d7e21c1d1a41c12ed0000000 >>> (27*x.2)) &&& 134217727 else 0)) (k := 0) (j := 0) (d := 0) (z := 70684847) (by decide +kernel)
+theorem checked485 : ProfileWins [(5,1),(3,2),(2,35),(1,1)] 0.70 :=
+  Edges.radial.sound (a := ⟨70,89415810751,56750435,62879716100,111887448⟩) (c := (fun x => if x.1.2 = 2 then (0x2aa64cf8000000 >>> (27*x.2)) &&& 134217727 else if x.1.2 = 35 then (0xf3a53c3d03690b758ee1e9c0124ca7228b8476c9aeb7603da2d168aeb311353d3d2a9801b5d17c2cca0d375b3f271ba7ce9b7cfe4f5065929a0cb2533e7f27a74f9d36d9f938d941a6eae8be1655300369a9e9e915d6621ed168b35d6ec05c23b64994e450f4e00916eb1dc1e81b481e74a78000000 >>> (27*x.2)) &&& 134217727 else 0)) (k := 1452524336939260200) (j := 4780972331520) (d := 117024) (by decide +kernel)
+theorem checked486 : ProfileWins [(5,1),(3,1),(2,35),(1,2)] 0.70 :=
+  Edges.radial.sound (a := ⟨70,91437093669,60733831,64314319570,119602182⟩) (c := (fun x => if x.1.2 = 2 then (0x2aa64cf8000000 >>> (27*x.2)) &&& 134217727 else if x.1.2 = 35 then (0xf3a53c3d03690b758ee1e9c0124ca7228b8476c9aeb7603da2d168aeb311353d3d2a9801b5d17c2cca0d375b3f271ba7ce9b7cfe4f5065929a0cb2533e7f27a74f9d36d9f938d941a6eae8be1655300369a9e9e915d6621ed168b35d6ec05c23b64994e450f4e00916eb1dc1e81b481e74a78000000 >>> (27*x.2)) &&& 134217727 else 0)) (k := 1623409553049761400) (j := 4573103969280) (d := 106304) (by decide +kernel)
+theorem checked487 : ProfileWins [(3,1),(2,36),(1,3)] 0.70 :=
+  Edges.radial.sound (a := ⟨70,96602822872,71182630,67995963667,143324755⟩) (c := (fun x => if x.1.2 = 3 then (0xbebc2017d78400000000 >>> (27*x.2)) &&& 134217727 else if x.1.2 = 36 then (0x7678d81daa3245922b68ee12b225421de5990204d150e11df350f437f58a963cd054b0f72ad37e106222246d3b6205c66a473cb05ae812d88f0a756a204b623bcb05ae719a91cd3b6205888891ad37e1052c3dca963cd050dfd629df350f345438459902049508778ee12b21648ada1daa3241d9e360000000 >>> (27*x.2)) &&& 134217727 else 0)) (k := 2579248980000000000) (j := 11325768854400) (d := 97344) (by decide +kernel)
+#print axioms checked480
+#print axioms checked481
+#print axioms checked482
+#print axioms checked483
+#print axioms checked484
+#print axioms checked485
+#print axioms checked486
+#print axioms checked487
+end Halfspace.ThreeLists.EdgeAt0480

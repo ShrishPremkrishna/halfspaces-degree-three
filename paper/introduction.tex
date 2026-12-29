@@ -1,0 +1,93 @@
+\section*{Introduction}
+How much of a threshold function can one recover from its constant, linear, quadratic and cubic coefficients? Let $X$ be uniform on $\{-1,1\}^n$. For $A\subseteq\{1,\ldots,n\}$ write $X_A=\prod_{i\in A}X_i$ and put
+\[
+ \widehat f(A)=\E[f(X)X_A],\qquad
+ C_3(f)=\sum_{|A|\le3}\widehat f(A)^2,\qquad
+ K=\frac2\pi,\quad\kappa=\sqrt K,\quad H_3=\frac7{3\pi}.
+\]
+We use $\|\,\cdot\,\|$ for Euclidean norm and write $\|\,\cdot\,\|_\infty$ for the largest absolute coordinate.
+
+\begin{theorem}\label{thm:main}
+For any integer $n\ge0$, $a\in\R^n$, $s\in\R$ and $b\in\{-1,1\}$, let
+\[
+ f(x)=\begin{cases}b & a\cdot x=s,\\
+ \sgn(a\cdot x-s)&a\cdot x\ne s.\end{cases}
+\]
+Then $C_3(f)>H_3$.
+\end{theorem}
+\begin{theorem}\label{thm:unit}
+For any integer $n\ge0$ and any $a\in\R^n$ with $\sum_i a_i^2=1$ and $a\cdot x\ne0$ on the whole cube,
+\[
+ C_3(\sgn(a\cdot X))\ \ge\ H_3+\gap\|a\|_\infty^4 .
+\]
+\end{theorem}
+
+A form with no zeros on the cube will be called \emph{strict}. In Theorem~\ref{thm:main} the single sign $b$ applies to all ties. A second convention, $\sgn_0(0)=0$, will be used for auxiliary forms. The constant $H_3=0.74272\ldots$ is the limiting weight of odd majority. Indeed the known limit of the weight at level $2j+1$ is
+\[
+ \frac{2}{\pi}\frac{\binom{2j}{j}}{4^j(2j+1)}
+\]
+and even levels vanish by oddness~\cite[Theorems~5.19 and~5.22]{OD}. Liew and Schlesinger~\cite{LS} formalized the odd-level limit in Lean. Taking $j=0,1$ gives $K+K/6$. Thus even though the inequality is strict in every dimension, the bound is sharp. The coefficient in the quantitative assertion records the precision used in a finite test.
+
+\step{Why stop at degree three?}
+Write $W_j(f)=\sum_{|A|=j}\widehat f(A)^2$. A question of Gopi~\cite[Conjecture~3]{Go} asks for the comparison
+\[
+ \sum_{j\ge0}W_j(f)\rho^j\ \ge\ \frac2\pi\arcsin\rho
+ \qquad (0\le\rho\le1)
+\]
+for every halfspace. Kamath, Kumar and Manurangsi~\cite[Conjecture~1]{KKM} state it for unbiased linear threshold functions in odd dimension at $0<\rho<1$. The left side is the noise stability on the cube. The right side is the noise stability of the sign of a standard Gaussian. Its power-series coefficients are the squared Hermite coefficients of that sign~\cite[Theorem~2.49, Corollary~11.20 and Proposition~11.37]{OD}. For every halfspace it is proved for $\rho$ near $0$ and near $\frac12$ in~\cite{N2} and near $1$ in~\cite{N1}. A comparison at one $\rho$ does not by itself bound the sum of the first coefficients.
+
+We ask a different question about the two series. At a fixed odd cutoff, how small can the sum of the coefficients through that cutoff be for a halfspace? At cutoff one this is the problem in~\cite[Conjecture~5.3]{OD}, treated in~\cite{P4}. That problem is often attributed to Benjamini, Kalai and Schramm~\cite{BKS}. Earlier lower bounds are due to Gotsman and Linial~\cite{GL}, De, Diakonikolas and Servedio~\cite{DDS}, Fang and Wang~\cite{FW} and Eriksson~\cite{Er}, followed by $\frac{63}{100}$ in~\cite{P3} and by $\frac{1261}{2000}$ in the repository~\cite{Na}, with a Lean proof which we have not checked. For the sign of a polynomial of degree $k$, Gotsman and Linial bound the weight through degree $k$ below by $e^{-2k}$, see~\cite[Theorem~5.9]{OD}. For degrees one and three together, Eriksson~\cite[Section~4.3]{ErN} proves $5W_1(f)+W_3(f)>61/20$ for $f=\sgn(a\cdot X)$ without ties. This also follows from $W_1(f)>2/\pi$, and it does not give the constant $H_3$. At cutoff three the Gaussian sum is $2/\pi+1/(3\pi)$. Theorem~\ref{thm:main} is this comparison at cutoff three. It bounds the sum and not the weight at level three. By~\cite[Theorem~1.1]{HD} there are absolute constants $m_0$ and $\delta>0$, neither of them explicit, such that the sum through degree $m$ is larger than the Gaussian one for every halfspace if $m\ge m_0$, and for every $m\ge1$ if $\|a\|=1$ and $\|a\|_\infty\le\delta$. A related result of Keller and Klein~\cite[Theorem~1.3]{KK} bounds the weight at a single fixed level for halfspace indicators of sufficiently small mean and sufficiently small maximum influence relative to the mean. The results quoted here from~\cite{P3,P4,N1,N2,HD} are proved in Lean there.
+
+There are other extremal questions about sums of Fourier weights. Ky and Dang~\cite[Conjecture~4]{KD} ask for upper bounds at every cutoff for functions with values in $[0,1]$ of prescribed mean $1/(2^k+1)$, $1\le k\le4$, with a lexicographic segment as comparator. Their Conjecture~1 instead concerns a convex function of the absolute singleton coefficients. Turturean~\cite[Theorem~1.1]{Tu} proves that inequality with equality precisely for odd majorities up to sign changes of coordinates.
+
+\step{Removing the threshold}
+Move $s$ to $s-b\eta$ for sufficiently small $\eta>0$. This preserves every value and makes the affine form strict, since it has only finitely many values. Denote the shifted threshold by $t$. With one more independent sign use the odd lift
+\[
+ f^*(X_0,X)=X_0 f(X_0X)=\sgn(a\cdot X-tX_0).
+\]
+This reduction is also used in Gopi's stability comparison \cite[Proposition~12]{Go}. It sends a character $X_A$ to $X_0^{1+|A|}X_A$. The images are distinct. Degrees zero and two move up by one, and degrees one and three stay fixed. No higher degree enters. Thus $C_3(f^*)=C_3(f)$. The enlarged normal is nonzero, including for constant functions. Normalize it by positive scaling and apply Theorem~\ref{thm:unit}. Its last term is positive, proving Theorem~\ref{thm:main} from Theorem~\ref{thm:unit}.
+
+\step{The main difficulty}
+Let $a$ now be a strict unit normal. The elementary test against $a\cdot X$ gives the square of $F(a)=\E|a\cdot X|$. We need a second test that supplies the missing cubic weight. Against the cube of that same form we can bound the cost by a third absolute moment. Near a vector with many equal coordinates both the gain and the cost have a first correction involving $\sum a_i^4$. Those corrections largely cancel. The quantity we have to control is the variance
+\[
+ V(a)=\sum_i a_i^6-\Big(\sum_i a_i^4\Big)^2
+\]
+of the squared coefficient sampled with probabilities $a_i^2$. This variance vanishes for equal nonzero coefficients, independently of their number.
+
+The lower bound for $F(a)$ also has a correction, of arithmetic origin. A product of cosines can be large far from zero if a multiple of $a$ lies near the integer lattice. Such a visit is expensive in the first-moment estimate. The same visit bounds $V(a)$, which makes the cubic estimate cheaper. Sections~3--6 use this relation at the first visit only. Sections~7--10 finish the argument away from a precise list of integer vectors.
+
+Near a listed vector the form need not have the sign of that vector, even off its zeros. A polynomial which is large with the wrong sign on such points is of little use. Our tests either preserve the sign comparison there or bound its cost. The simplest example is the factor $4-H^2$ in Section~2. It permits a cubic correction on $H=0$ at no cost on $H=\pm2$, the first nonzero levels of an even integer form. The last part of the proof uses the same observation with several groups of equal weights.
+
+\step{Sources}
+We use the affine weight theorem and the contact method of the linear paper~\cite{P4}. In particular we use its Lemma~3.1 on changes of sign, its Lemma~3.2 on slices, the calculations with one two in its Section~4, the inversion and shift estimates of its Section~5 and the first-moment comparison of its Proposition~6.2. We give the changes of parameters below. The strict bound of~\cite{P4} alone does not supply the estimate used in our cubic test.
+
+On ties we use the estimate of Eriksson~\cite[Lemma~4]{Er} for two orthogonal directions, where one decides the ties of the other. Random matchings on the ties, for flat vectors and for one two, are in Lemmas~5 and~6 there. Lemma~7 there is a bound for two twos. Ivanisvili and Xie~\cite[Theorem~3]{IX} give the sharp first-moment inequality on a balanced slice of even size at least four. Nichols~\cite[Lemma~6]{Ni} allows an independent sign sum with constant $17/25$ at even sizes at least six. We use the slice bound of~\cite[Lemma~3.2]{P4} and Szarek's first-moment inequality~\cite[Theorem~1]{Sz}.
+
+Away from ties the comparison kernel in~\cite{P4} comes from an extremal function of Littmann, see Carneiro~\cite[Lemma~3 with $n=1$]{Ca}. For lattice corrections to first absolute moments and to positive parts of shifted sums see Ky and Dang~\cite[Supplement, Theorem~III.4.1]{KD} and Eriksson~\cite[Theorem~3 and Section~2]{Er2}, respectively. A polynomial in a cosine is used by Ky~\cite[Section~10]{Ky} to bound the squared distance to the odd integers. Turturean~\cite[Sections~4--5]{Tu} has such estimates for the even and the odd integers. For a tree on sorted coefficients with a common tail bound see Eriksson~\cite[Section~6]{Er}. For finite cosine tests on a grid and their verification on boxes see Nichols~\cite[Appendix~A]{Ni}. We do not assume a conjecture on noise stability.
+
+\step{The list}
+A \emph{block} $k\in\Z^n$ is nonzero and has even coordinate sum. Write
+\[
+ d=\sum k_i^2,\quad R=\sum k_i^4/d,\quad
+ H=k\cdot X,\quad p=\Pr(H=0),\quad M=\E|H|,\quad C=\E[X\sgn_0 H].
+\]
+The mass $d$ is even. Coordinates with $k_i=0$ are called free. A \emph{contact} at radius $s$ means that $a$ is the positive normalization of $k+w$ with $w\perp k$ and $\|w\|\le s$. For a unit $a$ this is equivalent to
+\[
+ a\cdot k\ge d/\sqrt{d+s^2},\qquad w=da/(a\cdot k)-k.
+\]
+The formula for $w$ follows by taking the scalar product with $k$. Permutations and coordinate sign changes preserve the weight. When looking for contacts we can sort the absolute coefficients decreasingly and align the block in that order. We call $a\cdot k$ the score of $k$. Neither operation decreases the best score.
+
+We use the following list, allowing arbitrary signs, permutations and zeros. Write a repeated entry with its multiplicity as an exponent. The \emph{flat} blocks $(1^n)$ have the radii of Section~2. For every other block with $R\le8$ take $.70$, subject to the seven exceptions below. Add two blocks with $R>8$.
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Block & Radius\\ \midrule
+$(2,1^4),(2,1^6),(2^2,1^6)$ & $.60$\\
+$(2,1^8),(2^2,1^8)$ & $.654,\ .675$ respectively\\
+$(2^5,1^4),(2^7,1^4)$ & $.66,\ .69$ respectively\\
+$(3,3),(3,3,2)$ & $.60$\\
+\bottomrule
+\end{tabular}
+\end{center}
+There is no symmetry requirement on the perturbation. In particular its coefficients on a group of equal weights can all differ. This point matters when passing from a finite list to a result in every dimension. In each test the letters for scalar parameters are local. Some letters above are also used with another meaning where no confusion with a block can arise. The letter $H$ bounds the largest coefficient in Sections~4 and~6 and the sum of the two largest entries over $\sqrt d$ once in Section~11. It is a sum of squares in Section~18 and a required mean at the end of Section~20. In Section~18 $L$ and $X$ are two sums over the ones, in Section~19 $p,q$ are energies, and in Section~17 $C$ is a constant. From Section~23 on $m$ counts ones. Decimal fractions in the tests are rational numbers.

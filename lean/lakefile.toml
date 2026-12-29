@@ -1,0 +1,20 @@
+name = "HalfspaceDegreeThree"
+version = "1.0.0"
+defaultTargets = ["Three"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc2"
+
+[[require]]
+name = "HalfspaceTwoLemmas"
+git = "https://github.com/ShrishPremkrishna/halfspace-two-over-pi"
+rev = "225394ea0fa5b10e470b3ffec31a9cdb5498cfc1"
+subDir = "lean"
+
+# The general theorems. The finite data in `checkers` and `data` is compiled by build.py.
+[[lean_lib]]
+name = "Three"
+globs = ["Three.*"]
+moreLeanArgs = ["-T300000"]

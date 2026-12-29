@@ -1,0 +1,252 @@
+\section{The first visit to the lattice}
+From now on take a unit normal $a$ with $a_1\ge\cdots\ge a_n\ge0$. Let $h=a_1$, $B=\sum a_i^4=b^2$, $V=\sum a_i^6-B^2$. Thus $h^2\le b\le h$. Suppose first that $h\le.20$ and there is no contact on the list. We prove
+\[
+ F(a)\ge\kappa(1+.18 V+.0001 B).
+\]
+Since $\E[f(X)(a\cdot X)]=F(a)$, Lemma~\ref{lem:direct} then proves more than Theorem~\ref{thm:unit}.
+
+\step{The comparison integral}
+For $\Pi(z)=\prod_i\cos(\pi za_i)$ use~\cite[Proposition~6.2]{P4}. With
+\[
+ \omega(s)=\frac{2(1-s+\sin(2\pi s)/(2\pi))}{\sin^2(\pi s)}
+ \quad(0<s<1),\quad
+ \omega(s)=0\quad(s\ge1),\qquad
+ \omega_\Omega(s)=\Omega^{-2}\omega(s/\Omega),
+\]
+it gives
+\[
+ \frac{F(a)-\kappa}{B}\ge\int_0^\infty
+ \left[\frac{2e^{-\pi^2z^2/2}}{(\pi b z)^2}-\omega_\Omega(bz)\Pi(z)\right]\,dz .
+\]
+The difference is integrated as one function near zero. If $\Pi(z)>0$ then the nearest lattice point $k$ to $za$ has even coordinate sum. The cell of $k$ is the set of $z$ for which $k$ is the lattice point nearest to $za$. In it put
+\[
+ \lambda=a\cdot k,\qquad r=\|k-\lambda a\|,\qquad u=b\lambda.
+\]
+Then $d=\lambda^2+r^2$ and $|\Pi(z)|\le \exp(-\pi^2((z-\lambda)^2+r^2)/2)$.
+
+\step{The variance at a visit}
+Suppose $\lambda>0$. Write $T=r^2/\lambda^2$. For $0\le c$ and $|a_i|\le H$ we have
+\[
+ V\le\sum a_i^2(a_i^2-c)^2
+ \le H^2(B-2c+c^2d)+(2H^2 c+c^2)T .
+\]
+On the support of $k$ bound the outside factor $a_i^2$ by $H^2$ and use $1\le k_i^2$. Off the support bound $a_i^6\le H^2a_i^4$ and use $\sum_{k_i=0}a_i^2\le T$ to restore the missing terms. Take $c=1/d$ and $H=.20$. On a range $L\le u\le U$, $r\le R_0$, put $T_* = .04R_0^2/L^2$. When $0<L$ and $2T_*\le1$, $Bd=u^2+Br^2$ gives
+\begin{equation}\tag{6}
+ V/B\le .04\left(1-\frac{1-2T_*}{U^2+.04R_0^2}+\frac{T_*}{L^4}\right).
+\end{equation}
+
+\step{The twelve comparisons}
+Use $\Omega=2.75$ and the cluster decomposition of~\cite[Section~7]{P4}. A cluster groups nearby positive cells. The representatives have radii in six classes with respective upper endpoints $.692,.710,.815,.900,1.050,1.245$. In units of $\kappa$ their contributions are at most $.00345$ in class 0, and the respective numerators $.02445,.0226,.019,.012,.007$ divided by $u^2$ in classes 1 to 5. Use the separation and minimum centers of Table~6 and (7.4) there.
+
+For the representative of least $u$, the table gives an interval in thousandths and two costs in millionths. The first is the cost of this class at its left endpoint. The second bounds the sum on all later representatives. To reproduce the second cost, start at that left endpoint, try each next class, and move to the larger of its minimum and the previous location plus the class separation rounded down to thousandths. Round costs up and take the maximum, with zero cost at or beyond 3000. Six further steps suffice by the same finite recursion as in~\cite{P4}.
+\begin{center}\small
+\begin{tabular}{@{}crrrr@{\qquad\qquad}crrrr@{}}
+\toprule
+Class&$1000L$&$1000U$&First&Later&Class&$1000L$&$1000U$&First&Later\\ \midrule
+0&2513&3000&3450&0&2&1050&2487&20499&10238\\
+1&969&974&26040&10680&2&2487&3000&3654&0\\
+1&974&996&25773&10641&3&950&1519&21053&11211\\
+1&996&1111&24647&10472&3&1519&3000&8235&4928\\
+1&1111&3000&19809&9681&4&931&3000&13845&11899\\
+2&959&1050&24574&10938&5&902&3000&8604&13483\\
+\bottomrule
+\end{tabular}
+\end{center}
+In each row, the two costs divided by $10^6$ plus $.18$ times the right side of (6) total at most $.037$. Without a representative use $V/B\le.04$. The other costs in the comparison integral are at most $.00169$ for the far part, $.000001$ for truncation at $2.5$, and $\kappa/(3\cdot2.75^2)$ for the kernel correction. Hence the origin gain $\kappa/12$ suffices, since
+\[
+ .037\kappa+.00169+.000001+\kappa/(3\cdot2.75^2)+.0001\kappa\le\kappa/12 .
+\]
+This proves the asserted estimate.
+
+\section{Changing the direction of the cubic}
+The linear and cubic forms in Lemma~\ref{lem:cubic} need not have the same direction. We modify the larger coordinates slightly more than the smaller ones. The point is to lower the coefficient of the variance in the sufficient correlation.
+
+\begin{lemma}\label{lem:bend}
+Let $|f|\le1$, $\|x\|=1$, $S=x\cdot X$, $B=\sum x_i^4$, $G=\sum x_i^6$, $V=G-B^2$. Use a row of the following table with $\sqrt B\le b_*$ and $\|x\|_\infty\le h_*$. If $\varepsilon\ge0$ and
+$\E[fS]\ge\kappa(1+\gamma V+\varepsilon)$, then $C_3(f)\ge H_3+\varepsilon$.
+\end{lemma}
+
+\begin{center}\small
+\begin{tabular}{@{}ccrr@{\qquad\qquad}ccrr@{}}
+\toprule
+$c$&$\gamma$&$b_*$&$h_*$&$c$&$\gamma$&$b_*$&$h_*$\\ \midrule
+.68&.120&.36&.36&.65&.088&.16&.33\\
+.60&.130&.28&.40&.65&.105&.21&.36\\
+.68&.073&.08&.28&.65&.110&.21&.38\\
+.68&.067&.12&.25&.65&.120&.21&.40\\
+.68&.078&.16&.30&.65&.130&.21&.42\\
+.60&.140&.25&.42&.65&.150&.21&.45\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{proof}
+Write $\braket{F}=\sum_i x_i^2 F(x_i^2)$, with $s$ the argument of $F$. Thus $\braket{s}=B$ and $\braket{(s-B)^2}=V$. Let
+\[
+ q=1-3B/2,\quad \alpha=1/(6q),\quad
+ \lambda=1+\alpha(3-2B),\quad d(s)=1+c(s-B),\quad w_i=x_i d(x_i^2).
+\]
+Test with $P=\kappa(\lambda S-\alpha Y^3)$, $Y=w\cdot X$. Put
+\[
+ m=\braket{d^2}=1+c^2V,\quad N=\braket{s d^3},\quad
+ B'=\braket{s d^4},\quad G'=\braket{s^2d^6}.
+\]
+Then $\E[SY^3]=3m-2N$ since $x\cdot w=1$, and $\E Y^6=15m^3-30mB'+16G'$. By (5) after scaling, $\E|Y|^3/\kappa\le2m^{3/2}-B'/(2\sqrt m)+G'/10$. We used $m\ge1$ to relax the last term. Inserting these bounds into the dual inequality shows it suffices to prove
+\begin{equation}\tag{7}
+\begin{aligned}
+ (9-11B)\gamma V\ \ge{}&
+ 2m^{3/2}-B'/(2\sqrt m)+G'/10-\lambda(3m-2N)\\
+ &+(15m^3-30m B'+16G')/(12q)
+ +(\lambda^2-2\lambda+7/6)/(2\alpha).
+\end{aligned}
+\end{equation}
+Indeed $\lambda/\alpha=9-11B$ and the extra correlation contributes $2K\lambda\varepsilon\ge\varepsilon$.
+
+Multiply the right side by $q$. Its value at $(m,N,B',G')=(1,B,B,B^2)$ is $(q/10-1/8)B^2\le0$. In each row $m-1\le U=.003$, by $V\le B(h_*^2-B)$, maximizing the quadratic for $0\le B\le b_*^2$. Let $R_{i,j}(s)$ be $s^i d(s)^j$ less its tangent at $B$, and put $A=q\lambda$. The increase is at most the average of
+\[
+\begin{aligned}
+ J(s)={}& c^2(s-B)^2[3q(1+U/2)+15(1+U)^2/4-5B/2+qB/4-3A]\\
+ &+2A R_{1,3}(s)-\big[q(1/2-U/4)+5/2\big]R_{1,4}(s)
+ +(q/10+4/3)R_{2,6}(s).
+\end{aligned}
+\]
+For positive powers of $m$ use the maximum derivative. For the term $B'/\sqrt m$ use $m^{-1/2}\ge1-(m-1)/2$ on $B$ and $m^{-1/2}\ge1-U/2$ on $B'-B\ge0$. Tangent terms linear in $s-B$ have mean zero.
+
+The finite polynomial test is $J(s)\le\gamma(9-11B)q(s-B)^2$ on $[0,b_*^2]\times[0,h_*^2]$. Factor out the square as a polynomial identity, valid also on the diagonal. For example, in the first row expand in $X=b_*^2-B$ and $s$. Bound the terms independent of $X$ together, then factor $X$ from the remainder and bound the negative monomials at the upper corner. The exact identities for the twelve rows are in the five files indexed in \code{claims.md}. Another check is to expand the difference after canceling $(s-B)^2$ in the tensor Bernstein basis. On $[0,h]$ the coefficient of $x^i$ at index $j$ in degree $n\ge i$ is $h^i\binom ji/\binom ni$. Apply this to each variable separately. All coefficients are nonnegative, as checked by \code{check.py}. Averaging proves (7).
+\end{proof}
+
+\section{Charging the variance only once}
+Use $h=\|a\|_\infty$ and $b^2=\sum a_i^4$. There are two regions left for the integral argument,
+\[
+ .20\le h\le.36,\quad h^2\le b\le h,\qquad
+ .36\le h\le.40,\quad h^2\le b\le.28 .
+\]
+Use the rows with $(c,\gamma)=(.68,.120)$ and $(.60,.130)$ of Lemma~\ref{lem:bend}, respectively. In the absence of contacts we seek
+\[
+ F(a)/\kappa\ge1+\gamma V(a)+.0006 b^2 .
+\]
+We describe the finite hypotheses on which this estimate depends.
+
+Use $\Omega=2.8$, $D=1/(2h)$ and $\Theta=e^{-\pi^2 1.06^2/2}$. In the integral of Section~4 replace $\Pi$ by $\Pi\one_{z\le D}$ and subtract the integral of $\omega_\Omega(bz)\min(\Theta,\Pi_+)$ beyond $D$. This gives the credit. The remaining loss is the integral beyond $D$ of $\omega_\Omega(bz)(\Pi-\Theta)_+$. We divide both quantities by $\kappa$. As shown in~\cite[Section~8]{P4}, the cells contributing to this loss form a chain. The successive centers and masses strictly increase. Each contributing point is at distance at most $1.06$ from its lattice point.
+
+\step{The first cell}
+In a box write $h\le H$, $b_0\le b\le\bar b$. With no cell, use $V/B\le H^2-b_0^2$. Otherwise let $u=b\lambda$ at the first cell and $r_1$ bound its radius. Round $u$ down to $z$ on the grid of step $.005$. Put $T=(r_1\bar b/z)^2$. For $z>0$ and $T\le1$ use $c=(1-T)/d$ in the variance argument of Section~4. This gives
+\[
+ V\le H^2(B-(1-T)^2/d)+T/d^2 .
+\]
+As $u^2\le Bd\le(1+T)u^2$, charge for $\gamma V/B$ at most
+\[
+ \gamma\min\left(H^2-b_0^2,\
+ H^2\left(1-\frac{(1-T)^2}{(1+T)(z+.005)^2}\right)
+ +T\bar b^2/z^4\right).
+\]
+Use the trivial bound when the refined one is unavailable. Only the initial test uses this extra amount. It ranges over all admissible initial indices. A later step uses the continuation bound of~\cite{P4} without a second variance charge.
+
+\step{The finite implication}
+Use the rows, facing-cell corrections, gap constraints and two-step memory of~\cite[Proposition~8.1]{P4}. If consecutive lattice points differ by a vector of squared length $m$, the product is smaller by a further factor in the two half cells between them, by~\cite[Lemma~6.5]{P4}. The two-step memory uses that lattice points two steps apart have squared distance at least four. A row bounds the distance to the line of the normal and gives a minimum scaled center. For each row, rounded center, incoming charge label and remaining two-step constraint, a nonnegative potential must cover the cost through the end of that cell if the chain stops. For each allowed next state it must also cover the intervening half-cell costs plus the next potential. The requirement on the first cell adds the initial left half and the variance charge to this potential. Backward induction on chain length gives the bound for every actual chain. The empty chain has its separate test.
+
+Here the flat exclusion uses the radii in Proposition~\ref{prop:flat}. For $b\le.33$ use the exceptional rows of~\cite{P4}. Above $.33$ we have $H\le.36$. At perpendicular distance at most $.70$ from a block with $i$ twos and $j$ ones, the mean of $a$ on the twos is at least
+\[
+ \frac{2i\sqrt{d-.49}-.7\sqrt{ij}}{id}.
+\]
+Indeed decompose $a$ along $k$ and perpendicular to it. The indicator of the twos has perpendicular length $\sqrt{ij/d}$, and the perpendicular part of $a$ has length at most $.7/\sqrt d$. The displayed bound exceeds $.377$ for six of the seven exceptional profiles, so these do not occur. For $(i,j)=(7,4)$ it exceeds $.334$. Hence only that row can require the smaller radius, with $b>.313$ and $h>.334$ as in the earlier comparison. Use the row ending at $.690$ there. The strip with $H\le.40$ still excludes mass two by $2-.80^2>1.06^2$. In the first region it is excluded by $2-.72^2>1.06^2$. The scaled center is less than $2.8+.36\cdot1.06<3.182$. The mass cutoffs of the rows there still suffice. In~\cite[Section~8]{P4} the condition $b\le.33$ is used only for the exceptional rows, the exclusion of mass two, this bound on the centers and the positive argument $u-b|y|$ of the weight. For $b>.33$ the last follows from $u\ge.33\sqrt{4-1.06^2}>.55>.36\cdot1.06$ at mass at least four. So the argument applies up to $b=.36$. The checks use lower bounds for credit and upper bounds for costs. If $C$ is the budget in units of $10^{-7}$, the integer origin comparison in billionths must exceed $100(C+6000)$. This reserves $.0006$ in the required units.
+
+The grid has 86 boxes in the first region and 70 in the strip. The first grid uses 65 truncated boxes from the linear comparison and 21 further boxes above $.33$. The strip uses steps of $.01$, with the band from $.23$ to $.24$ subdivided. The endpoint checks cover $h^2\le b\le h$, including equality. The two finite hypotheses require valid potentials for every box at rates $120/1000$ and $130/1000$. They are separate from the proof that the boxes cover the regions.
+
+\section{One or two large coefficients}
+For one or two large coefficients no tail estimate is needed. Fix the leading signs. On an aligned positive row with score $z+T$, where $T$ is a sign sum, put $v=\E T^2$, $B$ and $G$ the fourth and sixth sums of its coefficients, and take
+\[
+ P(T)=a(z+T)+b(z^2-T^2),\qquad m=az+b(z^2-v),\qquad a,b\ge0.
+\]
+The mean of $2P-P^2$ is $2m-m^2-a^2v-2b^2(v^2-B)$. Replacing $1$ by $\sgn(z+T)$ in the linear term can only increase this value when $z>0$, since $P=(z+T)(a+b(z-T))$.
+
+If the sum of two positive leading weights is at least $1.79$ times the norm of the rest, rescale this sum to $z=1.79$. Then $0\le v\le1$. With $(a,b)=(.27,.166)$ the displayed mean is at least $.8492$ by checking the endpoints in $v$ at $B=0$. Interpolate this quadratic on the aligned rows by odd reflection and use the best affine test on the two other rows. Explicitly the even part of the quadratic in the tail is multiplied by $(X_1+X_2)/2$ and its odd part by $(1+X_1X_2)/2$. The affine test on the other pair of rows uses the analogous difference and complementary indicator. The resulting polynomial is cubic, with dual value at least $(.8492+K)/2\ge H_3+.0001$.
+
+If one weight is at least $1.275$ times the norm of the rest, scale it to $z=1.275$. When a scaled tail weight has magnitude above $.4$, use the pair test since $(1.275+.4)^2>1.79^2(1-.4^2)$. Otherwise $B\le.16v$ and $G\le.16B$. Take $(a,b)=(.44,.19)$ and put
+\[
+ C=\frac{6594072}{78411025},\qquad D=\frac{55850176}{9487734025}.
+\]
+The increase in the mean by the sign replacement is at least $2\E[T^2(T^2-z^2)(C-DT^2)]$. Indeed average the two values at $T=\pm t$, $t\ge0$. Below $z$ the proposed increase is nonpositive. Above $z$ use
+\[
+ a+(t+z)(b-t^2(C-Dt^2))\ge0 .
+\]
+The left side factors into $(t-2.75)^2$ times a cubic with positive coefficients. Thus add
+\[
+ 2C(3v^2-2B-z^2v)-2D(15v^3-30vB+16G-z^2(3v^2-2B))
+\]
+to the original lower bound. Substitute $G=.16B$ and check both endpoints $B=0,.16v$. Subtracting $.7436$ gives cubics in $v$ with nonnegative coefficients in the basis $v^i(1-v)^{3-i}$. Odd reflection gives a cubic on the whole cube. This proves the required gain, including the case of a zero tail. In particular $h\ge.787$ suffices, since $.787^2\ge1.275^2(1-.787^2)$.
+
+\section{Conditioning on equal weights}
+We record the notation for the remaining tests. Group the nonzero coordinates of a block by weight $k_i>0$, with multiplicities $n_i$, and let $Y_i$ be the sum in each group. A row $Y=y$ has probability
+\[
+ 2^{-\sum n_i}\prod_i\binom{n_i}{(n_i+y_i)/2}.
+\]
+The conditional sign vectors in different groups are independent, and each is uniform on its slice. Free signs retain their product law. A direction splits orthogonally into the group means, the centered parts and the free part. If the group means are $c_i$ the squared norm of their projection off the block is
+\[
+ \sum_i n_i c_i^2-\frac{(\sum_i n_i k_i c_i)^2}{d}.
+\]
+On ties we can subtract any multiple of the block without changing a value.
+
+In a group of size $n$ and sum $y$, let $p_j$ be the mean product at $j$ distinct positions. In particular $p_0=1$, $p_1=y/n$ and $(n-j)p_{j+1}=yp_j-jp_{j-1}$ for $1\le j<n$, by multiplying the product by the group sum. For a centered coefficient vector $v$ of energy $w$, the second and third conditional moments of its form are
+\[
+ (1-p_2)w,\qquad 2(p_3-p_1)\sum_i v_i^3 .
+\]
+For the second identity expand the cube and use $\sum v_i=0$. A singleton has no centered part, and the third moment is zero at size two. We only use products with at most $n$ distinct positions. The formulas explain why the last tests can depend on an energy allocation and a few moments instead of the individual free coefficients.
+
+\section{From cosine rows to a finite tree}
+It remains to select a test or a contact for $.36\le h\le.787$. We may assume $b>.28$ in the first interval below. The other three intervals have no restriction on $b$.
+\[
+ [.36,.40],\quad [.40,.45],\quad [.45,.55],\quad [.55,.787].
+\]
+A node specifies closed intervals $[l_i,u_i]$ for an initial segment of the sorted coefficients and a cap $t$ on the rest. Pad the cube with unused bits as necessary. Splitting at a coordinate uses both closed children. Splitting at the first unexposed coordinate either lowers the cap or exposes that coordinate. Propagate monotonicity in each child. This covers every parent, even when coordinates coincide. Empty nodes close immediately. In the first interval a box also closes if $b\le.28$ throughout it, since Section~6 covers these normals. One upper bound on $b^2$ is obtained by reserving lower squared masses, filling the largest coordinates first to their caps and charging any tail mass at $t^2$ per unit. Indeed every prefix sum is then maximal, so summation by parts bounds the sum of squares of the masses.
+
+\step{Lower bounds from cosine rows}
+A row consists of nonnegative $w_j$, with $2\sum w_j\le5$ and
+\[
+ \sum_j w_j(1-\cos(\pi j y/5))\le |y|+.000002.
+\]
+The sum test suffices for $|y|\ge5$. On $[0,5]$ subtract $y$, test the mesh points and allow $(2/5)\sum j^2w_j$ times the squared mesh spacing divided by eight for interpolation. This follows from the second derivative bound. Thus upper bounds $U_j$ on $\Pi(j/5)$ give $F(a)\ge\sum_j w_j(1-U_j)-.000002$.
+
+For $z=j/5$ put $L=(1-\sum u_i^2)_+$ and $W=1-\sum l_i^2$. Cap $t$ also by an upper bound for $\sqrt W$. We detail three product estimates.
+\begin{itemize}
+\item If $zu_1\le1/2$, use $e^{-\pi^2z^2 W/2}\prod_i\cos(\pi z l_i)$. The ratio of the cosine to its Gaussian upper bound decreases there, by $\tan x\ge x$.
+\item Otherwise each exposed absolute cosine is bounded above by the cosine of $\pi$ times the minimum distance of $z[l_i,u_i]$ to an integer. Multiply by
+$\exp(-\pi^2 L\max(0,\min(z,1/t-z))^2/2)$
+using the distance to the nearest integer on each unexposed coordinate. For fixed negative head product and $zt<1/2$ use instead the negative of a lower bound on the absolute product. Use the farther endpoint from the nearest integer within each fixed-sign interval. For the tail, $\log\cos(\pi z\sqrt x)$ is decreasing and concave on $[0,t^2]$. Concentrate $W$ in full units of $t^2$ and one remainder. A zero cap always gives tail factor one.
+\item For a positive product take a nearest lattice point of even mass $d$. Bound the product by $\exp(-\pi^2\dist(za,\Z^n)^2/2)$, bounding the squared distance below by
+$z^2+d-2z\,a\cdot k$. For a lower bound capped at four it suffices to inspect $d\le(z+2)^2$. Include zero mass whenever $zl_1\le1/2$. If $zu_1<2.5$, entries are at most two. Up to mass 40 bound the score by the smaller of the prefix bound (use $t$ beyond the prefix) and the noncontact bound $d/\sqrt{d+s^2}$ at the listed radius. Above 40 all those radii are at least $.70$. For $zu_1\ge2.5$ an entry can exceed two. We then use the bound only for $zt<1.5$. The exceptional blocks keep their own radii, and $.70$ is used for all other blocks with $R\le8$. Unexposed entries round to at most one. If $R>8$ then $7d<\sum k_i^2(k_i^2-1)$, bounded above by rounding the exposed upper endpoints. Allow these masses without assuming a contact.
+\end{itemize}
+A box may also give a contact directly. Score the lower endpoints against a prefix of twos and ones, or a three followed by twos and ones. Check even mass, the ratio condition and the score inequality of the introduction. It also closes by Section~7 if its two largest lower endpoints satisfy
+\[
+ 1.79^2(1-l_1^2-l_2^2)\le(l_1+l_2)^2 ,
+\]
+since the same inequality then holds for every normal in the box. This occurs only for $h>.55$. These two tests and the noncontact estimates give a disjunction throughout the tree.
+
+\step{Closing a leaf}
+Let $F$ now denote a nonnegative lower bound on $F(a)/\kappa$ and set $r=7-6F^2$. If $r\le-10^{-12}$ use the linear projection. For $r\ge0$ require
+\[
+ (3F-2-(2F-1/2)B-G/10)_+^2-r(1-3B+8G/3-2B^2/3)\ge10^{-19}.
+\]
+This is (1) with $v=x=a$ and (5). A zero denominator is impossible in this test by the last inequality of the proof of Lemma~\ref{lem:cubic}. Take tangents to the positive-part square and $B^2$ at $\lambda,\theta\ge0$. The affine lower bound $c+dB+eG$ has coefficients
+\[
+\begin{aligned}
+ c&=2\lambda(3F-2)-\lambda^2-r(1+2\theta^2/3),\\
+ d&=-(4F-1)\lambda+r(3+4\theta/3),\qquad e=-\lambda/5-8r/3 .
+\end{aligned}
+\]
+A squared mass $x$ costs $g(x)=x(d+ex)$ per unit. This is concave. Put $U_i=\min(u_i^2,l_i^2+W)$ and $m_i=\min(g(l_i^2),g(U_i))$. For any $p\le\min(0,g(t^2))$ a lower bound is
+\[
+ c+p+\sum_i(m_i-p)
+ \begin{cases} U_i & m_i<p,\\ l_i^2 & m_i\ge p.\end{cases}
+\]
+Indeed subtract $p$ on the entire unit mass and bound the remaining head contributions separately. Choosing the price at the last capacity used gives the same bound as filling cheapest capacities first. All split and tangent choices may be guesses. Only the inequalities at the leaves and the joins matter.
+
+\section{Keeping the gain}
+The target from now on is
+\begin{equation}\tag{8}
+ C_3(f)\ge H_3+10^{-22}h^4.
+\end{equation}
+In Sections~4 and 6 use $B\ge h^4$. In Section~9 the linear case gains at least $K/(6\cdot10^{12})$. The other test gains at least $10^{-19}K/[6(1+8/3)]$ by bounding the denominator from above. Section~7 gives an absolute gain of $.0001$. At a flat contact $h\le1.775/\sqrt n$, so Proposition~\ref{prop:flat} suffices.
+
+For every nonflat block we seek a gain of $10^{-18}/d$, uniformly over strict perturbations in the given ball. On the list $\sum k_i^4\le25d$ and $\|k+w\|_\infty\le2\|k\|_\infty$, so $dh^4\le400$. If all entries are even and their halves have even sum, halve both block and perturbation. This quarters the mass and ratio, and the halved radius fits even the smallest allowed radius. The gain at the smaller mass suffices. Continue until the block is flat or cannot be halved. The two extra blocks $(3,3)$ and $(3,3,2)$ are simple. In both cases let $b$ be the indicator of the pair of threes. Then $\|3b-k\|\le2$, so $3|b\cdot w|\le1.4$ by orthogonality. The pair sums to at least $5.5$, and the total squared norm is at most $22.49$. Hence the remaining squared norm is at most $22.49-5.5^2/2$, and Section~7 applies.
+
+The remaining blocks have $R\le8$. Section~11 handles $d\ge2000$. Below this, $k_{\max}^2(k_{\max}^2-1)\le7d$ gives $k_{\max}\le10$. The short list through mass 160 includes the exceptional radii. From 162 to 1998 the radius is $.70$ throughout. Sections~12--24 verify these finite lists with no upper bound on the number of free bits.

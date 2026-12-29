@@ -1,0 +1,251 @@
+\section{Event polynomials and two conditional moments}
+The last profiles have at most three distinct positive weights. We can afford separate bounds for every vector of group sums. The polynomial still has to be the same on all events. This restriction is essential. In the paper calculation 555 witnesses suffice here to remove 71 profiles.
+
+Let $Y$ be the vector of positive weight group sums, $n_i$ their
+lengths, and write $[y,z]=\sum y_i z_i/n_i$. As in the event test of
+\cite[Section~5]{P4}, choose a most likely point $\xi$ of $Y$ on ties, put
+$\ell=[\xi,\xi]$, $F(y)=[y,\xi]$. Decompose the actual perturbation
+into a group-constant part and $b Z$ with $Z$ unit, centered on
+each positive group, possibly using free bits. We may assume $b>0$
+by shrinking the perturbation slightly and adding a tiny free term,
+preserving the strict function. Write the group-constant part as the
+sum of $m$ perpendicular to both $k$ and the vector of $F$, and
+$b z F$. Put $z=0$ for $\ell=0$. Thus
+$\|m\|^2+b^2(1+z^2\ell)\le.49$.
+Partition $|z|\ell$ into intervals $[l,r]$ for each sign, including
+the final infinite ray. If $\ell=0$ there is one case.
+
+Write $\E_y$ for conditional expectation given $Y=y$ and let $G=\E_y f$, $J=\E_y f Z$.
+Then $\E_yZ=0$, $J\ge0$ by monotonicity, and $J^2\le s(1-G^2)$
+where $s$ is the maximum of $1$ and
+$s_i={(n_i^2-y_i^2)}/{(n_i(n_i-1))}$ over nonsingletons. Indeed the
+conditional variance of $Z$ is the convex combination of these numbers
+with its energy fractions, using $1$ for free bits. By symmetry orient
+$H\ge0$ and when $H=0$ orient $F\ge0$.
+
+\begin{itemize}
+
+\item For $H>0$ let $x=H^2/.49-[y,y]+H^2/d+F^2/\ell$, omitting the
+  last fraction for $\ell=0$. For $x\ge0$, Cauchy gives
+  $(H+m\cdot X)/b\ge\sqrt{x(1+z^2\ell)}$, by projecting the
+  group means off $k,F$. Thus $J\ge a(1-G)$, where $a$ is a
+  nonnegative lower bound on the positive part of
+  $\sqrt{x(1+z^2\ell)}+zF$. Indeed when this is positive, $f=-1$
+  requires $Z$ below the negative threshold. For $\ell>0$ evaluate the positive part at the endpoints and at any interior minimum, using the derivative of the expression before truncation. The stationary value, when attained, is $\sqrt{x-F^2/\ell}$. On an infinite ray where the expression does not increase in the limit, take $a=0$. For $\ell=0$ the threshold is simply $\sqrt x$.
+  For $x<0$ take $a=0$, and do the same on ties other than the distinguished pair $\pm\xi$. Hence
+  $G\ge g=(a^2-s)/(a^2+s)$, and the region between the lower line
+  and $J=\sqrt{s(1-\max(0,g)^2)}$ on $[g,1]$ suffices.
+\item At $\xi$, for $u=|z|\ell$, write $G'=\operatorname{sgn}(z)G$
+  (either sign at zero). Then
+  $J+uG'=\E_\xi|Z+z\ell|\ge\max(u,\sqrt{u^2/2+D^2})$, with $D$
+  the minimum of the Section~17 centered bounds on this event and
+  $.70710678$. This follows by the partial matching proof with
+  constant shift. If $\ell=0$, $G=0$ and $J\ge D$ here.
+  Two further lower bounds are used below. Let $B$ be the best of
+  the bounds evaluated at $l$, rounded down except that $B\ge l$.
+  Then $J\ge l(1-G')$ and $J\ge B-tG'$ with $t=l$ on $G'\le0$
+  and $t=r$ on $G'\ge0$. When $r=\infty$, $B=l$ and take $t=l$
+  throughout. On each half use the circle inequality above to
+  restrict the horizontal interval. For the second line take lower
+  endpoint at least $(Bt-\sqrt{s(s+t^2-B^2)})/(s+t^2)$ and impose
+  the upper root when $t<B$. Bound $J$ above by the maximum of
+  the upper semicircle on the retained interval. List its two top
+  corners, the endpoints on the lower envelope and the intersection
+  of the lower lines if inside.
+
+\end{itemize}
+
+For the first extra bound, suppose only one nonsingleton group occurs,
+of length $n$ and $a=|\xi_i|\le1$. If $a=1$ append one bit to form
+a balanced slice. By sign symmetry the absolute mean is unchanged
+when the shift becomes its coefficient up to sign. Projecting off
+the slice normal leaves $n u^2/(n+1)$ of that energy. For $a=0$
+use a fresh free bit instead. Thus with $m_j$ the balanced slice constant of~\cite[Lemma~3.2]{P4} we obtain
+$m_{n+a}\sqrt{1+n u^2/(n+a)}$, using $1/\sqrt2$ at size two.
+
+For the second bound take a group of length $n$ with $|\xi_i|=n-2$.
+The $n$ possible values $v_j$ of its centered part have mean zero
+and mean square $4w/n$, where $w$ is its energy. Conditional also
+on $j$, the absolute mean is at least $\max(|v_j+z\ell|,g)$
+where $g=D'\sqrt{1-w}$ with $D'$ the minimum centered bound for
+the other groups and free bits. Let $S$ be the sum of these maxima.
+Then $4w+n u^2\le(S-(n-1)g)^2+(n-1)g^2\le S^2-n(n-1)g^2$.
+If the other centered bound vanishes use zero. Otherwise minimize the ratio of $S/n$ to
+$\sqrt{w+n u^2/4+g^2/(D')^2}$ at fixed $S$ by taking an endpoint
+of $0\le g\le S/n$ since the squared denominator bound before the
+last inequality is convex in $g$. This yields the extra bound
+$\min(2/n,D'/\sqrt{1+n(D')^2/4})\sqrt{1+n u^2/4}$.
+
+Finally use the first inequality of (3) with $P=A(Y)+B(Y)Z$ where the two polynomials have
+odd degrees through three and even degrees through two respectively.
+Use products of elementary symmetric functions within each group,
+indexed by multisets of group indices. These are explicitly
+$1,y,(y^2-n)/2,(y^3-(3n-2)y)/6$ in one group. Bound $\E_y fP$ below
+by minimizing $AG+BJ$ over the listed vertices. For the norm use
+the maximum over one fixed variance component of the full
+average of $A^2+s_i B^2$, including the option $s_i=1$. This is
+valid because the energy fractions are the same on all events.
+The strict comparison retains the $10^{-10}$ of Section~16.
+
+\section{Retaining another group direction}
+When
+$\xi=0$ take instead the most likely nonzero tie sum and use the
+same argument. At the zero sum the sign is still that of $Z$,
+so the bounds of Section~21 for $\ell=0$ apply. In the paper calculation this removes $(4,4),(6,4),(6,6),
+(8,6),(10,6)$ in counts of ones and twos.
+
+For $(5,3,1),(7,3,1)$ in counts of ones, twos, threes, $\ell>0$
+and the vector of the group sums of the coefficients of $m$ in Section~21
+is a multiple $M$ of the cross product of the three weights with the
+coefficient vector $(\xi_i/n_i)$ of $F$ in group-sum coordinates, since
+$m$ is constant on each group and perpendicular to $k$ and $F$. Each
+coefficient of $m$ is thus $M_i/n_i$, and $m\cdot X=\sum M_i y_i/n_i$
+at group sums $y$.
+Check both signs separately. When the sign gives $m\cdot X\ge0$
+on a strict row, we may simply use $x=H^2/.49$. In the paper calculation this removes both.
+
+Only counts $(2j,1)$ for $1\le j\le15$, and
+$(4,2),(2,3),(4,3),(6,3)$ remain, in counts of ones and twos.
+Use the radii from the introduction,
+notably $.60$ for $(4,1),(6,1)$ and $.654$ for $(8,1)$.
+
+\section{The square of the centered form}
+For $m=4,6,\ldots,30$ ones and a single two, the paper calculation uses 90 boxes. The new term below is quadratic in the centered form and still vanishes on ties.
+
+Use Section~21 with $\xi=(1,-2)$ in the order two, ones.
+There is no residual group direction $m$ of Section~21. From here $m$ again counts ones. Write $t=z\ell$,
+$\ell=1+4/m$, and use $w$ for the fraction of the energy of the unit centered form
+$Z$ on the ones. Write $v_i$ for its coefficients.
+The primary event is the entire tie up to negation, where the sign in the positive orientation is
+that of $t+Z$. On an oriented strict row $H>0$ a switch implies
+\[
+ Z<-a,\qquad a=(H/\rho_0)\sqrt{1+t^2/\ell}+tF/\ell,
+\]
+using the list radius $\rho_0$ (including $.60,.60,.654$ at $m=4,6,8$).
+Use the polynomial
+\[
+ P=A(Y)+B(Y)Z+C H(1-Z^2),\qquad C\ge0.
+\]
+Normalize to $B(\xi)=1$, $A(\xi)=t$. Thus on ties $fP=|Z+t|$
+in the positive orientation. If
+\[
+ a\ge0,\qquad B+CHa\ge0,\qquad aB+CH(a^2-1)-A\ge0,
+\]
+then $P\le0$ at switches by monotonicity there. For the tails
+$|t|\ge1$ use the polynomial at $t=\pm1$ and the minimum of $a$
+on the ray as in Section~21. On ties $\E_\xi fP\ge1$ in this case, because
+$f\cdot(Z+t)=|Z+t|$ and $|t|-|t\mp1|=1$.
+
+Here are details of the norm and correlation check. Use
+$s_y=1+w((m^2-y_1^2)/(m(m-1))-1)$ where $y_1$ is the sum of the
+ones. Put $r_y=2(p_3-p_1)$ from Section~8 for these ones,
+$K_0=\E[HB r_y]$. Then
+\[
+ \E fP\ge \E[\mathbf1_{H\ne0}(\operatorname{sgn}H)A]+
+ C \E[|H|(1-s_y)]+p \E_\xi|Z+t|
+\]
+with the last factor replaced by one for the tails. Moreover,
+\[
+ \E P^2\le \E[A^2+B^2s_y+2ACH(1-s_y)]+C^2(2d-8w)+wR,
+ \qquad R=\begin{cases}
+ K_0^2/(2d-16)&m>4,\\
+ 2C|K_0|&m=4.
+ \end{cases}
+\]
+Indeed $\E H^2(1-Z^2)^2=2d-8w+
+16\sum_{\rm ones}v_i^4-2d\sum_{\rm all}v_i^4$ by the expansion
+in Section~16. Absorb $-2C K_0\sum_{\rm ones}v_i^3$ with
+$(\sum_{\rm ones}v_i^3)^2\le w\sum_{\rm ones}v_i^4$,
+or bound the absolute cubic sum by $w$ for $m=4$.
+
+Use the dual estimate on $P/L$ for $L>0$. Equivalently, test
+\[
+ 2\E fP>L(H_3+10^{-10})+\E P^2/L.
+\]
+On finite intervals interpolate $P,L$ linearly between endpoint proposals in the bases of Section~21. Normalize at $\xi$ as above. Lower bound $a$ by the tangent to its convex expression at the midpoint. The last two safety inequalities follow by multiplying the affine Bernstein factors and symmetrizing at degrees two and three, respectively. One may increase both endpoint values of $C$ by the same nonnegative amount to pass these tests, and use the increased values in the norm check. This works because the affine lower bound exceeds one at both endpoints and both safety expressions increase with $a$ once the first inequality on $B$ holds.
+
+The norm perspective $\E P^2/L$ is convex. It thus suffices that
+$\E_\xi|Z+t|$ exceeds the bilinear interpolation of the required means
+calculated at the endpoints in $t,w$. For $m=4$ use the exceptional
+group bound of Section~21 $\sqrt{1+t^2}/2$. For $m\ge6$ use Section~20 with $A=w$,
+$F=1-w$, $c=t$, since the random triple now carries the constant
+shift. After clearing the denominator the test has degree at most
+six in each variable. Require positive tensor Bernstein coefficients.
+Multiplying the coefficients by the binomial factors reduces products to ordinary convolutions. The test can also pass with just $|t|$. The trees split $[-1,0],[0,1]$ and $w\in[0,1]$ by bisection.
+
+\step{The three-bit case}
+For $k=(1,1,2)$ the two sums of a perturbed one and the perturbed two average to three by orthogonality. One pair therefore has sum at least three and squared norm at least $9/2$. The total squared norm is at most $6.49$. Since $1.79^2\cdot1.99<9$, Section~7 applies.
+
+\section{The final four profiles}
+In order of the counts $(4,2),(2,3),(4,3),(6,3)$ of ones and twos, the paper calculation uses $4,4,45,96$ leaves respectively.
+
+Use Sections~21--22 with $\xi$ a most likely nonzero tie sum, $\ell>0$.
+There are only two groups, hence no remaining group direction $m$
+of Section~21. For fixed sign of $z$, split $|z|\ell$ as in Section~21.
+Also split the triangle of energy fractions $w$ of $Z$ in the free
+bits and the two centered groups by bisecting its longest side.
+Either choice of longest side works. Thus on each event $y$ the
+conditional variance $\sigma_y^2=\sum w_i s_i(y)$ is affine and
+its maximum $s$ on the current triangle is at a vertex.
+
+Use the same polygons as in Section~21, with the following changes.
+On a strict row use its lower threshold $a>0$. Improve $g$ by
+noting that the two nonfree centered parts have absolute value in
+sum at most
+\[
+ M=\sum_i\sqrt{\max w_i\,(n_i-y_i^2/n_i)}
+\]
+by projection off each group mean. If $a>M$, Hoeffding on the
+independent free bits gives
+$G\ge1-2(1+(a-M)^2/(64\max w_0))^{-32}$ with limit one
+at zero free energy. Round the horizontal endpoint down in billionths.
+
+On a tie with $F>0$, the actual shift is $zF$, so use the polygon
+for the interval scaled by $F/\ell$. At zero sum take $G=0$.
+For the lower bound on $\E_y|Z+zF|$ at either kind of tie, take
+$u$ the lower endpoint for $|zF|$. The squared mean has lower
+bounds as follows, all affine in $w$ and nondecreasing in $u$,
+\[
+ u^2,\qquad D+u^2/2,\qquad
+ D=w_0/2+\sum_i w_i d_i^2
+\]
+where $d_i$ is the Section~17 partial matching bound on this event.
+For a group with $|y_i|=n_i-2$ take also
+\[
+ [u^2+4w_i/n_i+(n_i-1)(D-w_i d_i^2)]/n_i
+\]
+by the sum of maxima estimate at the end of Section~21 with
+$g^2=D-w_i d_i^2$. For a group with $|y_i|\le1$ use the slice
+estimate there, discarding the other group by Jensen, giving
+$m_{n_i+|y_i|}^2(w_i+w_0+n_i u^2/(n_i+|y_i|))$.
+For each bound take the minimum over the three vertices, then
+the best bound. Round square roots down.
+
+Take $P=A(Y)+B(Y)Z+C H(1-Z^2)$, $C\ge0$. Instead of the safety
+comparison of Section~23, note that
+$\E_y[(1-f) Z^2]\ge-a\E_y[(1-f)Z]=aJ$ on strict rows.
+Consequently, setting $a=0$ on ties,
+\[
+ \E_y fP\ge(A+CH)G+(B+aCH)J-CH\sigma_y^2 .
+\]
+Minimize the first two terms over the vertices of the polygon.
+For the norm, each centered group of weight $k_i$ has
+$R_i=2d-16 k_i^2$, $K_i=\E[HB\,2(p_3-p_1)]$ using that group's
+conditional moments from Section~8. Use zero for the third moment at size
+two. Set $u_i=\max(d,R_i)$, except $u_i=0$ at size two.
+With $\beta_i=1/2$ at sizes two and three, $1$ otherwise, we have
+\[
+\begin{aligned}
+ \E P^2\le{}&\E[A^2+B^2\sigma_y^2+2ACH(1-\sigma_y^2)]+2dC^2\\
+ &+\sum_i w_i[-8 k_i^2 C^2+(u_i-R_i)_+C^2\beta_i+K_i^2/u_i],
+\end{aligned}
+\]
+omitting the ratio at size two. Indeed repeat the expansion in Section~23.
+In each group absorb the cubic sum with $u_i C^2$ times the fourth
+sum and $w_i K_i^2/u_i$. The fourth sum is at most
+$\beta_i w_i^2\le\beta_i w_i$, by expanding for two or three
+centered coefficients. The free bits have zero cubic contribution
+and a nonpositive fourth contribution. The resulting bound in (3)
+is affine in the energy fractions, so check the three vertices.
+All coefficients of $P$ are in billionths with the bases of Section~21.
+Use the target of Section~16. For each sign, two trees cover $|z|\ell\in[0,1]$ and $|z|\ell\in[1,\infty)$. A split in this variable uses the midpoint on finite intervals and twice the lower endpoint on a ray. The other splits bisect the energy triangle.

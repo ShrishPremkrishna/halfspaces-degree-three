@@ -1,0 +1,7 @@
+# Generated proof data: hidden in diffs and left out of the language statistics.
+lean/data/** linguist-generated=true
+lean/replay/build.tsv linguist-generated=true -diff
+lean/replay/build.tsv.gz binary
+paper/*.pdf binary
+flat.csv linguist-generated=true
+drift.csv linguist-generated=true

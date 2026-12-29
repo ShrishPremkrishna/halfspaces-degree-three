@@ -1,0 +1,15 @@
+import JoinStrip1L2G0
+import JoinStrip1L2G1
+import JoinStrip1L2G2
+import JoinStrip1L2G3
+import JoinStrip1L2G4
+import JoinStrip1L2G5
+
+set_option maxRecDepth 32768
+set_option maxHeartbeats 3000000
+
+namespace Halfspace.ThreeLists.JoinStrip1L3G0Z0
+theorem result :
+    Checked production false (boxOf 0xafc84e202bf201) :=
+  (JoinStrip1L2G0Z0.result JoinStrip1L2G1Z0.result JoinStrip1L2G1Z1.result JoinStrip1L2G1Z2.result JoinStrip1L2G1Z3.result JoinStrip1L2G1Z4.result JoinStrip1L2G1Z5.result JoinStrip1L2G1Z6.result JoinStrip1L2G1Z7.result JoinStrip1L2G1Z8.result JoinStrip1L2G1Z9.result JoinStrip1L2G1Z10.result JoinStrip1L2G1Z11.result JoinStrip1L2G1Z12.result JoinStrip1L2G1Z13.result JoinStrip1L2G1Z14.result JoinStrip1L2G1Z15.result (JoinStrip1L2G1Z16.result JoinStrip1L2G2Z0.result JoinStrip1L2G2Z1.result JoinStrip1L2G2Z2.result JoinStrip1L2G2Z3.result JoinStrip1L2G2Z4.result JoinStrip1L2G2Z5.result JoinStrip1L2G2Z6.result JoinStrip1L2G2Z7.result JoinStrip1L2G2Z8.result (JoinStrip1L2G2Z9.result JoinStrip1L2G3Z0.result JoinStrip1L2G3Z1.result JoinStrip1L2G3Z2.result JoinStrip1L2G3Z3.result JoinStrip1L2G3Z4.result JoinStrip1L2G3Z5.result JoinStrip1L2G3Z6.result JoinStrip1L2G3Z7.result JoinStrip1L2G3Z8.result JoinStrip1L2G3Z9.result JoinStrip1L2G3Z10.result JoinStrip1L2G3Z11.result JoinStrip1L2G3Z12.result JoinStrip1L2G3Z13.result JoinStrip1L2G3Z14.result JoinStrip1L2G3Z15.result) JoinStrip1L2G3Z16.result (JoinStrip1L2G3Z17.result JoinStrip1L2G4Z0.result JoinStrip1L2G4Z1.result JoinStrip1L2G4Z2.result JoinStrip1L2G4Z3.result JoinStrip1L2G4Z4.result JoinStrip1L2G4Z5.result JoinStrip1L2G4Z6.result JoinStrip1L2G4Z7.result JoinStrip1L2G4Z8.result JoinStrip1L2G4Z9.result JoinStrip1L2G4Z10.result JoinStrip1L2G4Z11.result) (JoinStrip1L2G4Z12.result JoinStrip1L2G5Z0.result JoinStrip1L2G5Z1.result JoinStrip1L2G5Z2.result JoinStrip1L2G5Z3.result JoinStrip1L2G5Z4.result JoinStrip1L2G5Z5.result JoinStrip1L2G5Z6.result JoinStrip1L2G5Z7.result JoinStrip1L2G5Z8.result JoinStrip1L2G5Z9.result JoinStrip1L2G5Z10.result JoinStrip1L2G5Z11.result JoinStrip1L2G5Z12.result JoinStrip1L2G5Z13.result JoinStrip1L2G5Z14.result)))
+end Halfspace.ThreeLists.JoinStrip1L3G0Z0

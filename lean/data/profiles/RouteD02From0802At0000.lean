@@ -1,0 +1,396 @@
+import RouteBook
+import ScalarWideProof
+import States02D0802To0930
+
+namespace Halfspace.ThreeLists.Route.RouteD02From0802At0000
+open Halfspace.ThreeLists.Slices
+set_option maxHeartbeats 0
+set_option maxRecDepth 65536
+set_option Elab.async false
+
+theorem rows0 : Sweep.Done (decode 3 0x1b160000000000000000000000004c68000000000000000000000000b1e) → Sweep.Done Sweep.States02D0802To0930.input802 := by
+  refine book (ps := [(3,0x1b160000000000000000000000004c68000000000000000000000000b1e)])
+    (qs := [(3,0x1b160000000000000000000000004c68000000000000000000000000b1e)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows1 : Sweep.Done (decode 3 0x1b180000000000000000000000004c70000000000000000000000000b20) → Sweep.Done Sweep.States02D0802To0930.input804 := by
+  refine book (ps := [(3,0x1b180000000000000000000000004c70000000000000000000000000b20)])
+    (qs := [(3,0x1b180000000000000000000000004c70000000000000000000000000b20)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows2 : Sweep.Done (decode 3 0x1b1a0000000000000000000000004c78000000000000000000000000b22) → Sweep.Done Sweep.States02D0802To0930.input806 := by
+  refine book (ps := [(3,0x1b1a0000000000000000000000004c78000000000000000000000000b22)])
+    (qs := [(3,0x1b1a0000000000000000000000004c78000000000000000000000000b22)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows3 : Sweep.Done (decode 3 0x1b1c0000000000000000000000004c80000000000000000000000000b24) → Sweep.Done Sweep.States02D0802To0930.input808 := by
+  refine book (ps := [(3,0x1b1c0000000000000000000000004c80000000000000000000000000b24)])
+    (qs := [(3,0x1b1c0000000000000000000000004c80000000000000000000000000b24)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows4 : Sweep.Done (decode 3 0x1b1e0000000000000000000000004c88000000000000000000000000b26) → Sweep.Done Sweep.States02D0802To0930.input810 := by
+  refine book (ps := [(3,0x1b1e0000000000000000000000004c88000000000000000000000000b26)])
+    (qs := [(3,0x1b1e0000000000000000000000004c88000000000000000000000000b26)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows5 : Sweep.Done (decode 3 0x1b200000000000000000000000004c90000000000000000000000000b28) → Sweep.Done Sweep.States02D0802To0930.input812 := by
+  refine book (ps := [(3,0x1b200000000000000000000000004c90000000000000000000000000b28)])
+    (qs := [(3,0x1b200000000000000000000000004c90000000000000000000000000b28)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows6 : Sweep.Done (decode 3 0x1b220000000000000000000000004c98000000000000000000000000b2a) → Sweep.Done Sweep.States02D0802To0930.input814 := by
+  refine book (ps := [(3,0x1b220000000000000000000000004c98000000000000000000000000b2a)])
+    (qs := [(3,0x1b220000000000000000000000004c98000000000000000000000000b2a)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows7 : Sweep.Done (decode 3 0x1b240000000000000000000000004ca0000000000000000000000000b2c) → Sweep.Done Sweep.States02D0802To0930.input816 := by
+  refine book (ps := [(3,0x1b240000000000000000000000004ca0000000000000000000000000b2c)])
+    (qs := [(3,0x1b240000000000000000000000004ca0000000000000000000000000b2c)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows8 : Sweep.Done (decode 3 0x1b260000000000000000000000004ca8000000000000000000000000b2e) → Sweep.Done Sweep.States02D0802To0930.input818 := by
+  refine book (ps := [(3,0x1b260000000000000000000000004ca8000000000000000000000000b2e)])
+    (qs := [(3,0x1b260000000000000000000000004ca8000000000000000000000000b2e)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows9 : Sweep.Done (decode 3 0x1b280000000000000000000000004cb0000000000000000000000000b30) → Sweep.Done Sweep.States02D0802To0930.input820 := by
+  refine book (ps := [(3,0x1b280000000000000000000000004cb0000000000000000000000000b30)])
+    (qs := [(3,0x1b280000000000000000000000004cb0000000000000000000000000b30)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows10 : Sweep.Done (decode 3 0x1b2a0000000000000000000000004cb8000000000000000000000000b32) → Sweep.Done Sweep.States02D0802To0930.input822 := by
+  refine book (ps := [(3,0x1b2a0000000000000000000000004cb8000000000000000000000000b32)])
+    (qs := [(3,0x1b2a0000000000000000000000004cb8000000000000000000000000b32)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows11 : Sweep.Done (decode 3 0x1b2c0000000000000000000000004cc0000000000000000000000000b34) → Sweep.Done Sweep.States02D0802To0930.input824 := by
+  refine book (ps := [(3,0x1b2c0000000000000000000000004cc0000000000000000000000000b34)])
+    (qs := [(3,0x1b2c0000000000000000000000004cc0000000000000000000000000b34)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows12 : Sweep.Done (decode 3 0x1b2e0000000000000000000000004cc8000000000000000000000000b36) → Sweep.Done Sweep.States02D0802To0930.input826 := by
+  refine book (ps := [(3,0x1b2e0000000000000000000000004cc8000000000000000000000000b36)])
+    (qs := [(3,0x1b2e0000000000000000000000004cc8000000000000000000000000b36)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows13 : Sweep.Done (decode 3 0x1b300000000000000000000000004cd0000000000000000000000000b38) → Sweep.Done Sweep.States02D0802To0930.input828 := by
+  refine book (ps := [(3,0x1b300000000000000000000000004cd0000000000000000000000000b38)])
+    (qs := [(3,0x1b300000000000000000000000004cd0000000000000000000000000b38)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows14 : Sweep.Done (decode 3 0x1b320000000000000000000000004cd8000000000000000000000000b3a) → Sweep.Done Sweep.States02D0802To0930.input830 := by
+  refine book (ps := [(3,0x1b320000000000000000000000004cd8000000000000000000000000b3a)])
+    (qs := [(3,0x1b320000000000000000000000004cd8000000000000000000000000b3a)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows15 : Sweep.Done (decode 3 0x1b340000000000000000000000004ce0000000000000000000000000b3c) → Sweep.Done Sweep.States02D0802To0930.input832 := by
+  refine book (ps := [(3,0x1b340000000000000000000000004ce0000000000000000000000000b3c)])
+    (qs := [(3,0x1b340000000000000000000000004ce0000000000000000000000000b3c)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows16 : Sweep.Done (decode 3 0x1b360000000000000000000000004ce8000000000000000000000000b3e) → Sweep.Done Sweep.States02D0802To0930.input834 := by
+  refine book (ps := [(3,0x1b360000000000000000000000004ce8000000000000000000000000b3e)])
+    (qs := [(3,0x1b360000000000000000000000004ce8000000000000000000000000b3e)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows17 : Sweep.Done (decode 3 0x1b380000000000000000000000004cf0000000000000000000000000b40) → Sweep.Done Sweep.States02D0802To0930.input836 := by
+  refine book (ps := [(3,0x1b380000000000000000000000004cf0000000000000000000000000b40)])
+    (qs := [(3,0x1b380000000000000000000000004cf0000000000000000000000000b40)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows18 : Sweep.Done (decode 3 0x1b3a0000000000000000000000004cf8000000000000000000000000b42) → Sweep.Done Sweep.States02D0802To0930.input838 := by
+  refine book (ps := [(3,0x1b3a0000000000000000000000004cf8000000000000000000000000b42)])
+    (qs := [(3,0x1b3a0000000000000000000000004cf8000000000000000000000000b42)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows19 : Sweep.Done (decode 3 0x1b3c0000000000000000000000004d00000000000000000000000000b44) → Sweep.Done Sweep.States02D0802To0930.input840 := by
+  refine book (ps := [(3,0x1b3c0000000000000000000000004d00000000000000000000000000b44)])
+    (qs := [(3,0x1b3c0000000000000000000000004d00000000000000000000000000b44)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows20 : Sweep.Done (decode 3 0x1b3e0000000000000000000000004d08000000000000000000000000b46) → Sweep.Done Sweep.States02D0802To0930.input842 := by
+  refine book (ps := [(3,0x1b3e0000000000000000000000004d08000000000000000000000000b46)])
+    (qs := [(3,0x1b3e0000000000000000000000004d08000000000000000000000000b46)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows21 : Sweep.Done (decode 3 0x1b400000000000000000000000004d10000000000000000000000000b48) → Sweep.Done Sweep.States02D0802To0930.input844 := by
+  refine book (ps := [(3,0x1b400000000000000000000000004d10000000000000000000000000b48)])
+    (qs := [(3,0x1b400000000000000000000000004d10000000000000000000000000b48)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows22 : Sweep.Done (decode 3 0x1b420000000000000000000000004d18000000000000000000000000b4a) → Sweep.Done Sweep.States02D0802To0930.input846 := by
+  refine book (ps := [(3,0x1b420000000000000000000000004d18000000000000000000000000b4a)])
+    (qs := [(3,0x1b420000000000000000000000004d18000000000000000000000000b4a)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows23 : Sweep.Done (decode 3 0x1b440000000000000000000000004d20000000000000000000000000b4c) → Sweep.Done Sweep.States02D0802To0930.input848 := by
+  refine book (ps := [(3,0x1b440000000000000000000000004d20000000000000000000000000b4c)])
+    (qs := [(3,0x1b440000000000000000000000004d20000000000000000000000000b4c)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows24 : Sweep.Done (decode 3 0x1b460000000000000000000000004d28000000000000000000000000b4e) → Sweep.Done Sweep.States02D0802To0930.input850 := by
+  refine book (ps := [(3,0x1b460000000000000000000000004d28000000000000000000000000b4e)])
+    (qs := [(3,0x1b460000000000000000000000004d28000000000000000000000000b4e)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows25 : Sweep.Done (decode 3 0x1b480000000000000000000000004d30000000000000000000000000b50) → Sweep.Done Sweep.States02D0802To0930.input852 := by
+  refine book (ps := [(3,0x1b480000000000000000000000004d30000000000000000000000000b50)])
+    (qs := [(3,0x1b480000000000000000000000004d30000000000000000000000000b50)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows26 : Sweep.Done (decode 3 0x1b4a0000000000000000000000004d38000000000000000000000000b52) → Sweep.Done Sweep.States02D0802To0930.input854 := by
+  refine book (ps := [(3,0x1b4a0000000000000000000000004d38000000000000000000000000b52)])
+    (qs := [(3,0x1b4a0000000000000000000000004d38000000000000000000000000b52)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows27 : Sweep.Done (decode 3 0x1b4c0000000000000000000000004d40000000000000000000000000b54) → Sweep.Done Sweep.States02D0802To0930.input856 := by
+  refine book (ps := [(3,0x1b4c0000000000000000000000004d40000000000000000000000000b54)])
+    (qs := [(3,0x1b4c0000000000000000000000004d40000000000000000000000000b54)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows28 : Sweep.Done (decode 3 0x1b4e0000000000000000000000004d48000000000000000000000000b56) → Sweep.Done Sweep.States02D0802To0930.input858 := by
+  refine book (ps := [(3,0x1b4e0000000000000000000000004d48000000000000000000000000b56)])
+    (qs := [(3,0x1b4e0000000000000000000000004d48000000000000000000000000b56)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows29 : Sweep.Done (decode 3 0x1b500000000000000000000000004d50000000000000000000000000b58) → Sweep.Done Sweep.States02D0802To0930.input860 := by
+  refine book (ps := [(3,0x1b500000000000000000000000004d50000000000000000000000000b58)])
+    (qs := [(3,0x1b500000000000000000000000004d50000000000000000000000000b58)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows30 : Sweep.Done (decode 3 0x1b520000000000000000000000004d58000000000000000000000000b5a) → Sweep.Done Sweep.States02D0802To0930.input862 := by
+  refine book (ps := [(3,0x1b520000000000000000000000004d58000000000000000000000000b5a)])
+    (qs := [(3,0x1b520000000000000000000000004d58000000000000000000000000b5a)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows31 : Sweep.Done (decode 3 0x1b540000000000000000000000004d60000000000000000000000000b5c) → Sweep.Done Sweep.States02D0802To0930.input864 := by
+  refine book (ps := [(3,0x1b540000000000000000000000004d60000000000000000000000000b5c)])
+    (qs := [(3,0x1b540000000000000000000000004d60000000000000000000000000b5c)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows32 : Sweep.Done (decode 3 0x1b560000000000000000000000004d68000000000000000000000000b5e) → Sweep.Done Sweep.States02D0802To0930.input866 := by
+  refine book (ps := [(3,0x1b560000000000000000000000004d68000000000000000000000000b5e)])
+    (qs := [(3,0x1b560000000000000000000000004d68000000000000000000000000b5e)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows33 : Sweep.Done (decode 3 0x1b580000000000000000000000004d70000000000000000000000000b60) → Sweep.Done Sweep.States02D0802To0930.input868 := by
+  refine book (ps := [(3,0x1b580000000000000000000000004d70000000000000000000000000b60)])
+    (qs := [(3,0x1b580000000000000000000000004d70000000000000000000000000b60)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows34 : Sweep.Done (decode 3 0x1b5a0000000000000000000000004d78000000000000000000000000b62) → Sweep.Done Sweep.States02D0802To0930.input870 := by
+  refine book (ps := [(3,0x1b5a0000000000000000000000004d78000000000000000000000000b62)])
+    (qs := [(3,0x1b5a0000000000000000000000004d78000000000000000000000000b62)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows35 : Sweep.Done (decode 3 0x1b5c0000000000000000000000004d80000000000000000000000000b64) → Sweep.Done Sweep.States02D0802To0930.input872 := by
+  refine book (ps := [(3,0x1b5c0000000000000000000000004d80000000000000000000000000b64)])
+    (qs := [(3,0x1b5c0000000000000000000000004d80000000000000000000000000b64)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows36 : Sweep.Done (decode 3 0x1b5e0000000000000000000000004d88000000000000000000000000b66) → Sweep.Done Sweep.States02D0802To0930.input874 := by
+  refine book (ps := [(3,0x1b5e0000000000000000000000004d88000000000000000000000000b66)])
+    (qs := [(3,0x1b5e0000000000000000000000004d88000000000000000000000000b66)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows37 : Sweep.Done (decode 3 0x1b600000000000000000000000004d90000000000000000000000000b68) → Sweep.Done Sweep.States02D0802To0930.input876 := by
+  refine book (ps := [(3,0x1b600000000000000000000000004d90000000000000000000000000b68)])
+    (qs := [(3,0x1b600000000000000000000000004d90000000000000000000000000b68)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows38 : Sweep.Done (decode 3 0x1b620000000000000000000000004d98000000000000000000000000b6a) → Sweep.Done Sweep.States02D0802To0930.input878 := by
+  refine book (ps := [(3,0x1b620000000000000000000000004d98000000000000000000000000b6a)])
+    (qs := [(3,0x1b620000000000000000000000004d98000000000000000000000000b6a)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows39 : Sweep.Done (decode 3 0x1b640000000000000000000000004da0000000000000000000000000b6c) → Sweep.Done Sweep.States02D0802To0930.input880 := by
+  refine book (ps := [(3,0x1b640000000000000000000000004da0000000000000000000000000b6c)])
+    (qs := [(3,0x1b640000000000000000000000004da0000000000000000000000000b6c)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows40 : Sweep.Done (decode 3 0x1b660000000000000000000000004da8000000000000000000000000b6e) → Sweep.Done Sweep.States02D0802To0930.input882 := by
+  refine book (ps := [(3,0x1b660000000000000000000000004da8000000000000000000000000b6e)])
+    (qs := [(3,0x1b660000000000000000000000004da8000000000000000000000000b6e)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows41 : Sweep.Done (decode 3 0x1b680000000000000000000000004db0000000000000000000000000b70) → Sweep.Done Sweep.States02D0802To0930.input884 := by
+  refine book (ps := [(3,0x1b680000000000000000000000004db0000000000000000000000000b70)])
+    (qs := [(3,0x1b680000000000000000000000004db0000000000000000000000000b70)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows42 : Sweep.Done (decode 3 0x1b6a0000000000000000000000004db8000000000000000000000000b72) → Sweep.Done Sweep.States02D0802To0930.input886 := by
+  refine book (ps := [(3,0x1b6a0000000000000000000000004db8000000000000000000000000b72)])
+    (qs := [(3,0x1b6a0000000000000000000000004db8000000000000000000000000b72)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows43 : Sweep.Done (decode 3 0x1b6c0000000000000000000000004dc0000000000000000000000000b74) → Sweep.Done Sweep.States02D0802To0930.input888 := by
+  refine book (ps := [(3,0x1b6c0000000000000000000000004dc0000000000000000000000000b74)])
+    (qs := [(3,0x1b6c0000000000000000000000004dc0000000000000000000000000b74)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows44 : Sweep.Done (decode 3 0x1b6e0000000000000000000000004dc8000000000000000000000000b76) → Sweep.Done Sweep.States02D0802To0930.input890 := by
+  refine book (ps := [(3,0x1b6e0000000000000000000000004dc8000000000000000000000000b76)])
+    (qs := [(3,0x1b6e0000000000000000000000004dc8000000000000000000000000b76)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows45 : Sweep.Done (decode 3 0x1b700000000000000000000000004dd0000000000000000000000000b78) → Sweep.Done Sweep.States02D0802To0930.input892 := by
+  refine book (ps := [(3,0x1b700000000000000000000000004dd0000000000000000000000000b78)])
+    (qs := [(3,0x1b700000000000000000000000004dd0000000000000000000000000b78)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows46 : Sweep.Done (decode 3 0x1b720000000000000000000000004dd8000000000000000000000000b7a) → Sweep.Done Sweep.States02D0802To0930.input894 := by
+  refine book (ps := [(3,0x1b720000000000000000000000004dd8000000000000000000000000b7a)])
+    (qs := [(3,0x1b720000000000000000000000004dd8000000000000000000000000b7a)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows47 : Sweep.Done (decode 3 0x1b740000000000000000000000004de0000000000000000000000000b7c) → Sweep.Done Sweep.States02D0802To0930.input896 := by
+  refine book (ps := [(3,0x1b740000000000000000000000004de0000000000000000000000000b7c)])
+    (qs := [(3,0x1b740000000000000000000000004de0000000000000000000000000b7c)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows48 : Sweep.Done (decode 3 0x1b760000000000000000000000004de8000000000000000000000000b7e) → Sweep.Done Sweep.States02D0802To0930.input898 := by
+  refine book (ps := [(3,0x1b760000000000000000000000004de8000000000000000000000000b7e)])
+    (qs := [(3,0x1b760000000000000000000000004de8000000000000000000000000b7e)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows49 : Sweep.Done (decode 3 0x1b780000000000000000000000004df0000000000000000000000000b80) → Sweep.Done Sweep.States02D0802To0930.input900 := by
+  refine book (ps := [(3,0x1b780000000000000000000000004df0000000000000000000000000b80)])
+    (qs := [(3,0x1b780000000000000000000000004df0000000000000000000000000b80)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows50 : Sweep.Done (decode 3 0x1b7a0000000000000000000000004df8000000000000000000000000b82) → Sweep.Done Sweep.States02D0802To0930.input902 := by
+  refine book (ps := [(3,0x1b7a0000000000000000000000004df8000000000000000000000000b82)])
+    (qs := [(3,0x1b7a0000000000000000000000004df8000000000000000000000000b82)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows51 : Sweep.Done (decode 3 0x1b7c0000000000000000000000004e00000000000000000000000000b84) → Sweep.Done Sweep.States02D0802To0930.input904 := by
+  refine book (ps := [(3,0x1b7c0000000000000000000000004e00000000000000000000000000b84)])
+    (qs := [(3,0x1b7c0000000000000000000000004e00000000000000000000000000b84)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows52 : Sweep.Done (decode 3 0x1b7e0000000000000000000000004e08000000000000000000000000b86) → Sweep.Done Sweep.States02D0802To0930.input906 := by
+  refine book (ps := [(3,0x1b7e0000000000000000000000004e08000000000000000000000000b86)])
+    (qs := [(3,0x1b7e0000000000000000000000004e08000000000000000000000000b86)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows53 : Sweep.Done (decode 3 0x1b800000000000000000000000004e10000000000000000000000000b88) → Sweep.Done Sweep.States02D0802To0930.input908 := by
+  refine book (ps := [(3,0x1b800000000000000000000000004e10000000000000000000000000b88)])
+    (qs := [(3,0x1b800000000000000000000000004e10000000000000000000000000b88)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows54 : Sweep.Done (decode 3 0x1b820000000000000000000000004e18000000000000000000000000b8a) → Sweep.Done Sweep.States02D0802To0930.input910 := by
+  refine book (ps := [(3,0x1b820000000000000000000000004e18000000000000000000000000b8a)])
+    (qs := [(3,0x1b820000000000000000000000004e18000000000000000000000000b8a)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows55 : Sweep.Done (decode 3 0x1b840000000000000000000000004e20000000000000000000000000b8c) → Sweep.Done Sweep.States02D0802To0930.input912 := by
+  refine book (ps := [(3,0x1b840000000000000000000000004e20000000000000000000000000b8c)])
+    (qs := [(3,0x1b840000000000000000000000004e20000000000000000000000000b8c)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows56 : Sweep.Done (decode 3 0x1b860000000000000000000000004e28000000000000000000000000b8e) → Sweep.Done Sweep.States02D0802To0930.input914 := by
+  refine book (ps := [(3,0x1b860000000000000000000000004e28000000000000000000000000b8e)])
+    (qs := [(3,0x1b860000000000000000000000004e28000000000000000000000000b8e)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows57 : Sweep.Done (decode 3 0x1b880000000000000000000000004e30000000000000000000000000b90) → Sweep.Done Sweep.States02D0802To0930.input916 := by
+  refine book (ps := [(3,0x1b880000000000000000000000004e30000000000000000000000000b90)])
+    (qs := [(3,0x1b880000000000000000000000004e30000000000000000000000000b90)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows58 : Sweep.Done (decode 3 0x1b8a0000000000000000000000004e38000000000000000000000000b92) → Sweep.Done Sweep.States02D0802To0930.input918 := by
+  refine book (ps := [(3,0x1b8a0000000000000000000000004e38000000000000000000000000b92)])
+    (qs := [(3,0x1b8a0000000000000000000000004e38000000000000000000000000b92)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows59 : Sweep.Done (decode 3 0x1b8c0000000000000000000000004e40000000000000000000000000b94) → Sweep.Done Sweep.States02D0802To0930.input920 := by
+  refine book (ps := [(3,0x1b8c0000000000000000000000004e40000000000000000000000000b94)])
+    (qs := [(3,0x1b8c0000000000000000000000004e40000000000000000000000000b94)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows60 : Sweep.Done (decode 3 0x1b8e0000000000000000000000004e48000000000000000000000000b96) → Sweep.Done Sweep.States02D0802To0930.input922 := by
+  refine book (ps := [(3,0x1b8e0000000000000000000000004e48000000000000000000000000b96)])
+    (qs := [(3,0x1b8e0000000000000000000000004e48000000000000000000000000b96)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows61 : Sweep.Done (decode 3 0x1b900000000000000000000000004e50000000000000000000000000b98) → Sweep.Done Sweep.States02D0802To0930.input924 := by
+  refine book (ps := [(3,0x1b900000000000000000000000004e50000000000000000000000000b98)])
+    (qs := [(3,0x1b900000000000000000000000004e50000000000000000000000000b98)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows62 : Sweep.Done (decode 3 0x1b920000000000000000000000004e58000000000000000000000000b9a) → Sweep.Done Sweep.States02D0802To0930.input926 := by
+  refine book (ps := [(3,0x1b920000000000000000000000004e58000000000000000000000000b9a)])
+    (qs := [(3,0x1b920000000000000000000000004e58000000000000000000000000b9a)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+theorem rows63 : Sweep.Done (decode 3 0x1b940000000000000000000000004e60000000000000000000000000b9c) → Sweep.Done Sweep.States02D0802To0930.input928 := by
+  refine book (ps := [(3,0x1b940000000000000000000000004e60000000000000000000000000b9c)])
+    (qs := [(3,0x1b940000000000000000000000004e60000000000000000000000000b9c)]) ?_ (by decide +kernel) (by decide +kernel)
+  refine combine (id) ?_
+  exact stop
+
+#print axioms rows0
+end Halfspace.ThreeLists.Route.RouteD02From0802At0000

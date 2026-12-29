@@ -1,0 +1,123 @@
+import Strip1At00255
+import Strip1At00256
+import Strip1At00257
+import Strip1At00258
+import Strip1At00259
+import Strip1At00260
+import Strip1At00261
+import Strip1At00262
+import Strip1At00263
+
+set_option maxRecDepth 32768
+set_option maxHeartbeats 3000000
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z0
+theorem result :
+    Checked production false (boxOf 0x3db417238f6d05c8e4d211eda134848ad64d2122b5934848ad64d2122b5934848d684d21235a134848d684d21235a141608ed6505823b594b608ed655b323b5956cc8ed655b323b5956cc8ed65945291096514a4425bab291097834a442a60450910b91d7) :=
+  Strip1At00255.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z0
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z1
+theorem result :
+    Checked production false (boxOf 0x4d211723934847b684d211eda134848ad64d2122b5934848ad64d2122b5934848d684d21235a134848d684d21235a141608ed6505823b594b608ed655b323b5956cc8ed655b323b5956cc8ed65945291096514a4425bab291097834a442a60450910b91d7) :=
+  Strip1At00255Z1.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z1
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z2
+theorem result :
+    Checked production false (boxOf 0x134845c8e4d211723934845c8e4d211eda134848ad64d2122b5934848ad64d2122b5934848d684d21235a134848d684d21235a141608ed6505823b594b608ed655b323b5956cc8ed655b323b5956cc8ed65945291096514a4425bab291097834a442a6044e20134858) :=
+  Strip1At00255Z2.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z2
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z3
+theorem result :
+    Checked production false (boxOf 0x134845c8e4d211723934847b684d211eda134848ad64d2122b5934848d684d21235a134848d684d21235a141608ed6505823b5956cca5b055b3296c156cca5b055b3296c156cca5b05945296c16514a5b05bab296c17834a5b0a6044e20134856) :=
+  Strip1At00255Z3.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z3
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z4
+theorem result :
+    Checked production false (boxOf 0x134845c8e4d211723934847b684d212023934848d684d21235a134848d684d21235a141608ed6505823b5956cc8ed655b323b5956cc8ed655b323b5956cc8ed65945291096514a4425bab291098420bc1aa6044e20134854) :=
+  Strip1At00255Z4.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z4
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z5
+theorem result :
+    Checked production false (boxOf 0x134845c8e4d211723934847b684d212023934848d684d21235a134848d684d21235a141608ed6505823b5956cc8ed655b323b5956cc8ed655b323b596514ab6659452ad996514ab665bab2ad998420ab66a6044e20134854) :=
+  Strip1At00255Z5.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z5
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z6
+theorem result :
+    Checked production false (boxOf 0x4d211723934847b684d21202393484808e4d21235a134848d684d21235a141608ed6505823b5956cc8ed655b323b5956cc8ed655b323b5965148ed65945291096514a4425e0d2dd598420b756a6044e20134853) :=
+  Strip1At00255Z6.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z6
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z7
+theorem result :
+    Checked production false (boxOf 0x4d211723934845c8e4d21202393484808e4d212023934848d684d21235a141608ed6505823b5956cc8ed655b323b5956cc8ed659452ad996514ab6659452ad996514ab665e0d2ad998420ab66a6044e20134853) :=
+  Strip1At00255Z7.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z7
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z8
+theorem result :
+    Checked production false (boxOf 0x134845c8e4d21202393484808e4d21202393484808e4d212023941608ed6505823b5956cc8ed655b323b596514ab6659452ad996514ab6659452ad996514ab665e0d2ad998420ab66a6044e20134852) :=
+  Strip1At00255Z8.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z8
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z9
+theorem result :
+    Checked production false (boxOf 0x134845c8e4d21202393484808e4d21202393484808e4d212023941608ed6505823b5956cc8ed655b323b5965148ed6594523b5965148ed65945291096514a44261082f0698420bc1aa6044e20134852) :=
+  Strip1At00255Z9.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z9
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z10
+theorem result :
+    Checked production false (boxOf 0x134845c8e4d21202393484808e4d21202393484808e4d212023941608ed6505823b5956cc8ed659452ad996514ab6659452ad996514ab6659452ad996514ab6661082ad998420ab66a6044e20134852) :=
+  Strip1At00255Z10.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z10
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z11
+theorem result :
+    Checked production false (boxOf 0x134845c8e4d21202393484808e4d21202393484808e4d212023941608ed6505823b596514ab6659452ad996514ab6659452ad996514ab6659452ad996514ab6661082ad998420ab66a6044e20134852) :=
+  Strip1At00255Z11.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z11
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z12
+theorem result :
+    Checked production false (boxOf 0x5058202394160808e5058202394160808e50582690941609a4250582690965149a4259452690965149a4259452690965149a425945291096514a4426108291098420a442a6044e20141611) :=
+  Strip1At00255Z12.result
+end Halfspace.ThreeLists.JoinStrip1L0G31Z12
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z13
+theorem result :
+    Checked production false (boxOf 0x14884628e52211ac8165146b2059451ac8165148ed65945282c16514a0b05945282c16514a0b05945282c16514a0b05945291096514a4426108291098420a442a6044e20148850) :=
+  (Strip1At00255Z13.result Strip1At00256.result Strip1At00256Z1.result)
+end Halfspace.ThreeLists.JoinStrip1L0G31Z13
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z14
+theorem result :
+    Checked production false (boxOf 0x5945291096514a4425945291096514a4425945291096514a4425945291096514a4425945291096514a4425945291096514a4426108291098420a442a6044e2016514f) :=
+  (Strip1At00256Z2.result Strip1At00257.result Strip1At00257Z1.result Strip1At00257Z2.result Strip1At00257Z3.result Strip1At00257Z4.result Strip1At00257Z5.result Strip1At00257Z6.result)
+end Halfspace.ThreeLists.JoinStrip1L0G31Z14
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z15
+theorem result :
+    Checked production false (boxOf 0x59451ac8165146b2059451ac8165148ed6594523b5965148ed6594523b5965148ed65945291096514a4426108291098420a442afc8530216514d) :=
+  (Strip1At00257Z7.result Strip1At00258.result Strip1At00258Z1.result Strip1At00258Z2.result Strip1At00258Z3.result Strip1At00258Z4.result Strip1At00258Z5.result)
+end Halfspace.ThreeLists.JoinStrip1L0G31Z15
+
+namespace Halfspace.ThreeLists.JoinStrip1L0G31Z16
+theorem result
+    (h0101111100111100111110100011 : Checked production false (boxOf 0x37e419268df90649a44501bf2111406fc844501f0d111407c344da01f0d1749cb28a5d272ca298420b28aa410510e0df90b))
+    (h01011111001111001111101001 : Checked production false (boxOf 0xdf9053d645dd1bf2117746fc845dd1f0d12a1488a04da022281749cb28a5d272ca298420b28aa41050140df90a))
+    (h0101111100111100111110101 : Checked production false (boxOf 0xdf9053d645dd1bf2117746fc845dd1f0d12a147c344da01f0d18420b28a61082e9398420ba4ea41050140df90a))
+    (h010111110011110011111011 : Checked production false (boxOf 0xdf9053d645dd1bf2117746fc845dd1f0d13680950a4da0254298420b28a61082ca298420b28aa41050140df90a))
+    (h0101111100111100111111 : Checked production false (boxOf 0x117746fc845dd1bf2117746fc845dd1f0d136807c344da01f0d18420b28a61082ca298420b28aa4104e2011774a))
+    (h0101111100111101 : Checked production false (boxOf 0x45dd1f0d136807c344da01f0d18420b28a61082ca298420b28aabe05208117747))
+    (h010111110011111 : Checked production false (boxOf 0x4da022ee936808bba4da022ee98420b28a61082ca298420b28aabe04e20136807))
+    (h0101111101 : Checked production false (boxOf 0x4da01d1c18420b28a61082ca298420b28aafc855f0136805))
+    (h010111111 : Checked production false (boxOf 0x610826d018420b28a61082ca298420b28aafc84e20184205)) :
+    Checked production false (boxOf 0x18420b28a61082ca298420b28aafc84e20184204) :=
+  (Strip1At00258Z6.result Strip1At00259.result Strip1At00259Z1.result Strip1At00259Z2.result Strip1At00259Z3.result (Strip1At00259Z4.result Strip1At00260.result Strip1At00260Z1.result Strip1At00260Z2.result Strip1At00260Z3.result Strip1At00260Z4.result Strip1At00260Z5.result Strip1At00260Z6.result Strip1At00260Z7.result Strip1At00260Z8.result Strip1At00260Z9.result (Strip1At00260Z10.result Strip1At00261.result Strip1At00261Z1.result Strip1At00261Z2.result) Strip1At00261Z3.result (Strip1At00261Z4.result Strip1At00262.result Strip1At00262Z1.result Strip1At00262Z2.result (Strip1At00262Z3.result Strip1At00263.result Strip1At00263Z1.result Strip1At00263Z2.result Strip1At00263Z3.result Strip1At00263Z4.result Strip1At00263Z5.result Strip1At00263Z6.result Strip1At00263Z7.result) Strip1At00263Z8.result Strip1At00263Z9.result (Strip1At00263Z10.result h0101111100111100111110100011 h01011111001111001111101001 h0101111100111100111110101 h010111110011110011111011 h0101111100111100111111 h0101111100111101 h010111110011111)) h0101111101 h010111111))
+end Halfspace.ThreeLists.JoinStrip1L0G31Z16
