@@ -39,6 +39,7 @@ Once the Lean packages are installed, `make check` looks up every name of the ta
 | "the bound is sharp" | | | cited, not in the join |
 | The Gaussian sum at cutoff three is 2/π+1/(3π) | | | cited (arithmetic of the line before) |
 | Why stop at degree three | | | cited: Gotsman and Linial in O'Donnell, Theorem 5.9; Eriksson's paper on noise sensitivity, (8) in Section 4.3, which also follows from W₁ > 2/π since 10/π > 61/20; our paper on high degrees, Theorem 1.1; Gopi, Conjecture 3; Kamath, Kumar and Manurangsi, Conjecture 1; Keller and Klein, Theorem 1.3; Ky and Dang, Conjectures 1 and 4; Turturean, Theorem 1.1 |
+| For every odd n ≥ 5 there are halfspaces with W₀ = W₂ = 0 and W₁ smaller than for majority on n bits | | | cited: Gopi, Section 3.2, the example for n = 5 and Theorem 11 for n > 5. His examples are odd functions, so W₀ = W₂ = 0 |
 | Threshold moved to s−bη keeps every value and makes the form strict | `Y.remove_ties` | Affine | equal (as existence of a strict threshold t) |
 | f*(X₀,X)=X₀f(X₀X)=sgn(a·X−tX₀) | `Three.lift`, `Three.lift_form` | Lift | equal |
 | X_A goes to X₀^{1+\|A\|}X_A; even degrees up by one, odd fixed | `Three.coeff_lift_shift`, `Three.coeff_lift_insert` | Lift | equal |
